@@ -1361,10 +1361,11 @@ https://www.wowhead.com/forever/spell=1241590
 school    physical
 attrs     passive
 labels    20
+proc      hears PROC_FLAG_DEAL_MELEE_ABILITY, PROC_FLAG_DEAL_HARMFUL_ABILITY; 0% chance, from effect 1
 refs      14181 Relentless Strikes Effect
 
-effect 1  casts 14181 Relentless Strikes Effect when the target is hit from family 8 mask 0x3e0000,0x0,0x4000004
-          E_APPLY_AURA A_ADD_TARGET_TRIGGER base=0 sp=1 trigger=14181 perResource=20 family=8 mask=0x3e0000,0x0,0x4000004 target=[1,0]
+effect 1  a dummy aura
+          E_APPLY_AURA A_DUMMY base=0 sp=1 trigger=14181 perResource=20 target=[1,0]
 tooltip   Your finishing moves have a $m1% chance per Combo Point to restore $14181s1 Energy.
 
 https://www.wowhead.com/forever/spell=14179
