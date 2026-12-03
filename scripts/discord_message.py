@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Writes the Discord webhook messages for one update: the pull request's title and link, the build and
 hotfix lines, and each spell and item change linked to Wowhead with what changed below it, read from the
-update folder's CHANGES.md, spells.diff and items-changed.diff.
+update folder's CHANGES.md, spells.diff and items-changed.diff, then each changed row of the other tables
+(ExpectedStat, talent trees, maps and the rest export_tables.py writes) from tables.diff, unlinked.
 
     discord_message.py <update folder> <title> <pull request url> <CHANGES.md url> <out dir>
 
@@ -46,6 +47,13 @@ ENTRY = re.compile(r"^- (added|removed|changed) (\d+) (.+?)(?: \(Rank \d+\))?(?:
 MARKS = dict(zip(("added", "removed", "changed"),
                  (os.environ.get("DISCORD_MARKS") or "🟢,🔴,🟠").split(",")))
 TEXT_FIELDS = {"tooltip", "aura", "vars", "text"}
+# Table columns a new row leaves at nothing, which its summary leaves out, as it does a multiplier
+# column (named ...Mod) left at 1.
+UNSET = {"0", "-1", "", "[0,0]", "[0,0,0,0]"}
+# A table with more changed rows than this shows each changed column once, with its row count, instead
+# of a line per row (a level table moves all its rows at once), and the change when every row took the
+# same one: one old and new value, or one factor.
+ROWS_LISTED = 8
 # Fields a reader learns nothing from: the spells a card names, its label ids, its Wowhead link.
 SKIPPED_FIELDS = {"refs", "labels", "https"}
 TWO_WORD_FIELDS = {("stance", "exclude"), ("caster", "aura")}
@@ -73,11 +81,26 @@ def split_field(body):
 
 def changed_fields(path):
     """Each card's changed fields from a diff of cards: {id: {field: (old lines, new lines)}}."""
+    return diff_fields(open(path) if os.path.exists(path) else [])
+
+
+def table_fields(path):
+    """tables.diff's changed fields per table, as changed_fields gives them: a row id is unique only
+    inside its table. {table: {id: {field: (old lines, new lines)}}}."""
+    tables = collections.defaultdict(list)
+    table = None
+    for line in open(path) if os.path.exists(path) else []:
+        if line.startswith("# "):
+            table = line[2:].strip()
+        elif table:
+            tables[table].append(line)
+    return {table: diff_fields(lines) for table, lines in tables.items()}
+
+
+def diff_fields(lines):
     fields = collections.defaultdict(lambda: collections.defaultdict(lambda: ([], [])))
-    if not os.path.exists(path):
-        return fields
     card, field = None, None
-    for line in open(path):
+    for line in lines:
         line = line.rstrip("\n")
         if line.startswith("+++ ") or line.startswith("@@") or line.startswith("# "):
             continue
@@ -189,6 +212,26 @@ def describe(field, old, new):
     return field
 
 
+def common_change(rows):
+    """", `old → new`" when every row moved from one value to one other, ", `×f`" when every row's
+    number moved by one factor (whole numbers rounded after it), else nothing."""
+    pairs = {(tuple(old), tuple(new)) for _, old, new in rows}
+    if len(pairs) == 1:
+        (old, new), = pairs
+        if len(old) == len(new) == 1:
+            return f", `{old[0]} → {new[0]}`"
+    try:
+        values = [(float(old[0]), float(new[0])) for _, old, new in rows if len(old) == len(new) == 1 and float(old[0])]
+    except ValueError:
+        return ""
+    if len(values) != len(rows):
+        return ""
+    factor = float(f"{sorted(n / o for o, n in values)[len(values) // 2]:.3g}")
+    if all(abs(n - o * factor) <= max(0.5, 1e-4 * abs(n)) for o, n in values):
+        return f", `×{factor:g}`"
+    return ""
+
+
 def block_for(body, kind_url, diff, added_cards):
     """Each spell or item once, its ranks collapsed, in the order CHANGES.md lists them: its linked
     line and, for a changed one, its changed fields."""
@@ -199,11 +242,15 @@ def block_for(body, kind_url, diff, added_cards):
             seen.setdefault((m.group(1), m.group(3)), []).append(m.group(2))
     entries = []
     for (kind, name), ids in seen.items():
-        line = f"{MARKS[kind]} [{name}](https://www.wowhead.com/forever/{kind_url}={ids[-1]})" + (f" ×{len(ids)}" if len(ids) > 1 else "")
+        plain = f"{MARKS[kind]} {name}" + (f" ×{len(ids)}" if len(ids) > 1 else "")
+        line = f"{MARKS[kind]} [{name}](https://www.wowhead.com/forever/{kind_url}={ids[-1]})" + (f" ×{len(ids)}" if len(ids) > 1 else "") if kind_url else plain
         subs = []
         if kind == "added":
             card = added_cards.get(ids[-1]) or {field: new for field, (_, new) in diff.get(ids[-1], {}).items()}
-            subs = summary(card, ADDED_FIELDS[kind_url])
+            # A new table row shows its columns that are set, in the table's order.
+            keys = ADDED_FIELDS[kind_url] if kind_url else [f for f, v in card.items() if f != "name" and v and v[0] not in UNSET
+                                                            and not (f.endswith("Mod") and v[0] == "1")]
+            subs = summary(card, keys)
         if kind == "changed":
             fields = collections.OrderedDict()
             for i in ids:
@@ -213,7 +260,6 @@ def block_for(body, kind_url, diff, added_cards):
             texts = [field for field, shown in fields.items() if not shown]
             if texts:
                 subs.append(", ".join(texts))
-        plain = f"{MARKS[kind]} {name}" + (f" ×{len(ids)}" if len(ids) > 1 else "")
         entries.append((line, subs, plain))
     return entries
 
@@ -291,6 +337,27 @@ if item_entries:
     m = re.match(r"(\d+) added, (\d+) removed, (\d+) changed", items.strip())
     counts = ", ".join(f"{n} {word}" for n, word in zip(m.groups(), ("added", "removed", "changed")) if n != "0") if m else ""
     blocks.append(("Items", counts, item_entries))
+table_diff = table_fields(os.path.join(folder, "tables.diff"))
+for m in re.finditer(r"^### (.+?): (\d+) added, (\d+) removed, (\d+) changed\n(.*?)(?=^### |\Z)", section("Tables"), re.S | re.M):
+    table, added, removed, changed, body = m.groups()
+    counts = ", ".join(f"{n} {word}" for n, word in ((added, "added"), (removed, "removed"), (changed, "changed")) if n != "0")
+    diff = table_diff.get(table, {})
+    # CHANGES.md names a table's changed rows only up to ROWS_LISTED; tables.diff holds them all.
+    listed = [m for m in map(ENTRY.match, body.splitlines()) if m and not re.match(r"\d+ rows: ", m.group(2) + " " + m.group(3))]
+    entries = block_for("\n".join(m.group(0) for m in listed), None, diff, {})
+    new_or_gone = {m.group(2) for m in listed if m.group(1) != "changed"}
+    changed_ids = [i for i in diff if i not in new_or_gone]
+    if len(changed_ids) > ROWS_LISTED:
+        columns = collections.OrderedDict()
+        for i in changed_ids:
+            for field, (old, new) in diff.get(i, {}).items():
+                columns.setdefault(field, []).append((i, old, new))
+        subs = []
+        for field, rows in columns.items():
+            subs.append(f"{field}: {len(rows)} rows" + common_change(rows))
+        entries = [e for e in entries if not e[2].startswith(MARKS["changed"])]
+        entries.append((f"{MARKS['changed']} {len(changed_ids)} rows", subs, f"{MARKS['changed']} {len(changed_ids)} rows"))
+    blocks.append((table, counts, entries))
 
 # The most detailed level whose every entry fits; past the most compact one the rest is counted.
 if blocks:
@@ -303,7 +370,7 @@ if blocks:
         messages, left = pack(render(blocks, level))
     print(f"detail level {level}, {len(messages)} message(s), {left} entries not listed", file=sys.stderr)
 else:
-    messages, left = pack([("head", "No class spell or item changed.", "")])
+    messages, left = pack([("head", "No class spell, item or table changed.", "")])
 messages[-1][-1].append(f"\n[CHANGES.md]({changes_url})" + (f": {left} more not listed here" if left else ""))
 
 kind = title.split(":", 1)[0]

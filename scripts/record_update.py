@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Records one Forever update in the repository: diffs a fresh export against the files committed
-now, writes what changed to its own folder under patches/<version>/, then replaces spells/ and
-items/ with the export and moves state.json on.
+now, writes what changed to its own folder under patches/<version>/, then replaces spells/, items/
+and tables/ with the export and moves state.json on.
 
     record_update.py --repo . --export <dir> --product wowf --version 1.60.1.70009 --build 70009 \
         --pushes pushes.txt --hotfixes "applied, 4343 pushes (36624 entries)" --forever <sha> [--body <file>]
@@ -9,7 +9,9 @@ items/ with the export and moves state.json on.
 pushes.txt is dbcache_info.py's list of the hotfix pushes in the cache the export applied (empty only
 when no cache applied); it replaces hotfix-pushes.txt, and the pushes it adds are the update's hotfixes.
 
-<dir> holds spells/<class>/<spec>.txt (split_spells.py) and items/items.txt (export_items.py).
+<dir> holds spells/<class>/<spec>.txt (split_spells.py), items/items.txt (export_items.py) and
+tables/<table>.txt (export_tables.py). A table with no file in tables/ yet is a baseline: its rows are
+recorded and the update lists no change for it.
 
 The folder is patches/<version>/patch for the first update seen on a version, hotfix-<push> for a
 later one with new hotfix pushes (hotfix-<lowest new push>+<n> when there are n more), and resync-<date> for a run forced without either moving (a change in
@@ -26,6 +28,8 @@ import shutil
 import sys
 
 SEPARATOR = "=======\n"
+# A table with more changed rows than this lists the columns that changed, not every row.
+ROWS_LISTED = 8
 # GitHub refuses a pull request body over 65536 characters.
 BODY_LIMIT = 60000
 
@@ -71,6 +75,14 @@ def compare(old, new):
     removed = [old[k] for k in old if k not in new]
     changed = [(old[k], new[k]) for k in new if k in old and old[k] != new[k]]
     return added, removed, changed
+
+
+def changed_columns(before, after):
+    """The columns of a table row whose value moved, in the row's order."""
+    def columns(card):
+        return {words[0]: words[1:] for words in (line.split(None, 1) for line in card.splitlines()[1:]) if words}
+    old = columns(before)
+    return [column for column, value in columns(after).items() if old.get(column) != value]
 
 
 def card_diff(before, after):
@@ -171,6 +183,35 @@ def main():
     if first:
         items_added = items_removed = items_changed = []
 
+    # Tables no spell or item card shows, table by table.
+    table_diffs, table_summary, baselines = [], [], []
+    old_tables = os.path.join(args.repo, "tables")
+    new_tables = os.path.join(args.export, "tables")
+    for file in sorted(os.listdir(new_tables)) if os.path.isdir(new_tables) else []:
+        table = file[:-4]
+        if not os.path.exists(os.path.join(old_tables, file)):
+            baselines.append(table)
+            continue
+        added, removed, changed = compare(read_cards(os.path.join(old_tables, file)), read_cards(os.path.join(new_tables, file)))
+        if first or not (added or removed or changed):
+            continue
+        table_summary.append(f"### {table}: {len(added)} added, {len(removed)} removed, {len(changed)} changed")
+        table_summary += [f"- added {heading(c)}" for c in added]
+        table_summary += [f"- removed {heading(c)}" for c in removed]
+        if len(changed) > ROWS_LISTED:
+            columns = {}
+            for b, a in changed:
+                for column in changed_columns(b, a):
+                    columns[column] = columns.get(column, 0) + 1
+            table_summary.append(f"- changed {len(changed)} rows: " + ", ".join(f"{c} ({n})" for c, n in columns.items()))
+        else:
+            table_summary += [f"- changed {heading(a)}" for _, a in changed]
+        table_summary.append("")
+        table_diffs += [f"# {table}\n"]
+        table_diffs += [card_diff("", c) for c in added]
+        table_diffs += [card_diff(c, "") for c in removed]
+        table_diffs += [card_diff(b, a) for b, a in changed]
+
     lines.append("## Spells")
     lines.append("")
     lines += summary or ["No class spell changed.", ""]
@@ -185,6 +226,13 @@ def main():
     else:
         lines.append("No item changed.")
     lines.append("")
+    if os.path.isdir(new_tables):
+        lines.append("## Tables")
+        lines.append("")
+        lines += table_summary or ["No other table changed.", ""]
+        if baselines and not first:
+            lines.append(f"First export of {', '.join(baselines)}: recorded as the baseline, nothing to compare yet.")
+            lines.append("")
 
     files = {}
     if spell_diffs:
@@ -195,6 +243,8 @@ def main():
         files["items-removed.txt"] = SEPARATOR.join(items_removed)
     if items_changed:
         files["items-changed.diff"] = "".join(card_diff(b, a) for b, a in items_changed)
+    if table_diffs:
+        files["tables.diff"] = "".join(table_diffs)
     if files:
         lines.append("## Files")
         lines.append("")
@@ -211,6 +261,9 @@ def main():
     shutil.copytree(new_dir, old_dir)
     os.makedirs(os.path.join(args.repo, "items"), exist_ok=True)
     shutil.copy(os.path.join(args.export, "items", "items.txt"), os.path.join(args.repo, "items", "items.txt"))
+    if os.path.isdir(new_tables):
+        shutil.rmtree(old_tables, ignore_errors=True)
+        shutil.copytree(new_tables, old_tables)
     shutil.copy(args.pushes, os.path.join(args.repo, "hotfix-pushes.txt"))
     with open(state_path, "w") as f:
         json.dump({"version": args.version, "build": int(args.build), "pushes": len(pushes), "date": today,
