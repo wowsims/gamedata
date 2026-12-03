@@ -3,11 +3,13 @@
 What changes in each WoW Classic Forever build and hotfix, read straight from the client data.
 
 A scheduled workflow checks Blizzard's CDN and the latest hotfix cache every 30 minutes. When either
-one moves, it exports every class spell and every item, diffs them against the last export, and opens
+one moves, it exports every class spell, every item and the other tables forever reads (ExpectedStat,
+talent trees, maps and more), diffs them against the last export, and opens
 and merges a pull request. **Each merged pull request is one update**, and its description lists what
 changed. Each patch and hotfix is also posted to Discord through the `DISCORD_WEBHOOK_URL` secret:
 `scripts/discord_message.py` lists every spell and item change with its Wowhead link and the fields
-that changed. The repository variable `DISCORD_MARKS` can swap its 🟢 🔴 🟠 markers for three of the
+that changed, then each changed table row (or, for a table that moved more than 8 rows, each changed
+column with its row count). The repository variable `DISCORD_MARKS` can swap its 🟢 🔴 🟠 markers for three of the
 server's own emoji, as `<:added:id>,<:removed:id>,<:changed:id>`.
 
 ## Layout
@@ -19,6 +21,7 @@ spells/<class>/
     pets.txt              pet abilities (hunter, warlock)
     other.txt             the rest: set bonuses, item procs, NPC and leftover spells
 items/items.txt           every item in the client, one card per item (collapsed in pull requests)
+tables/<table>.txt        the other tables forever reads, one card per row (collapsed in pull requests)
 patches/<version>/
     patch/                the first export on this build
     hotfix-<push>/        a later export with new hotfix pushes (hotfix-<lowest>+<n> for several)
@@ -28,6 +31,7 @@ patches/<version>/
         items.txt         the cards of the items this update added
         items-removed.txt the removed items' cards
         items-changed.diff each changed item as a diff of its card
+        tables.diff       each added, removed or changed table row as a diff of its card
 state.json                the build of the last export
 hotfix-pushes.txt         every hotfix push the last export applied: `<push id> <entries>` per line
 ```
@@ -54,6 +58,13 @@ placed spell that triggers it. Anything none of those places is in `other.txt`.
   and hand triggers, so a card states only what the game files state, and a change forever makes to one
   of them is not an update here. `scripts/split_spells.py` adds the tooltip, aura tooltip and
   description variables as the database stores them, `$` tokens unrendered.
+- **Tables:** `scripts/export_tables.py` over the same database writes the tables in its `TABLES`
+  list: the ones forever reads that no spell or item card shows, such as creature and player base values
+  (`ExpectedStat`, `ExpectedStatMod`, `PlayerExpectedStat`), talent trees, item bonuses, armor tables,
+  enchants, maps, difficulties and zones, and `ContentTuning` with `ContentTuningXExpected`, which say
+  where an `ExpectedStatMod` applies. A card is the row's columns as the database stores them. A table
+  new to the list is recorded as a baseline the first time, with nothing to compare. Spell rows no class
+  card shows (item procs, creature spells) are in neither the cards nor these tables.
 - **Items:** `scripts/export_items.py` over the same database. Stats come from the item's stat
   allocation and the `RandPropPoints` budget for its item level, quality and slot, and weapon damage
   comes from the `ItemDamage*` tables, as the client computes them. Base armor is not computed.
@@ -72,6 +83,7 @@ go run ./tools/database/gen_spelldata -everyClassSpell -unchecked   # rewrites t
 go run ./tools/spelldata -dump /tmp/dump
 python3 ../gamedata/scripts/split_spells.py . tools/database/wowsims.db /tmp/dump /tmp/export/spells
 python3 ../gamedata/scripts/export_items.py tools/database/wowsims.db /tmp/export/items/items.txt
+python3 ../gamedata/scripts/export_tables.py tools/database/wowsims.db /tmp/export/tables
 cd ../gamedata
 python3 scripts/record_update.py --repo . --export /tmp/export --version <version> --build <build> \
     --product wowf --pushes <pushes.txt from scripts/dbcache_info.py> --hotfixes "<how>" --forever <sha>
