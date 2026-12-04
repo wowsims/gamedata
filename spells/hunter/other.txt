@@ -10,13 +10,13 @@ tooltip   Increases your attack speed and casting speed by $s1%.
 
 https://www.wowhead.com/forever/spell=1300945
 =======
-1301012 1.60.0 - Item - Tier 1 - Hunter 3P Bonus - Frost and Freezing Trap
+1301012 1.60.0 - Item - Tier 1 - Hunter 3P Bonus - Traps
 school    physical
 attrs     passive
 
-effect 1  SPELLMOD_COOLDOWN -3 s on family 9 mask 0x0,0x0,0x4040000
-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-3000 misc=11 family=9 mask=0x0,0x0,0x4040000 target=[1,0]
-tooltip   Reduces the cooldown of your Frost Trap and Freezing Trap abilities by ${$m1/-1000} sec.
+effect 1  SPELLMOD_COOLDOWN -3 s on family 9 mask 0x80
+          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-3000 misc=11 family=9 mask=0x80 target=[1,0]
+tooltip   Reduces the cooldown of your Trap abilities by ${$m1/-1000} sec.
 
 https://www.wowhead.com/forever/spell=1301012
 =======
@@ -26,7 +26,7 @@ attrs     passive
 
 effect 1  unrecognised shape
           E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=36 misc=1 target=[1,0]
-tooltip   +$s1 Attack Power against Beasts.
+tooltip   Increases Attack Power against Beasts by $s1.
 
 https://www.wowhead.com/forever/spell=1301078
 =======

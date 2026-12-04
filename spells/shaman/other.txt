@@ -30,13 +30,13 @@ tooltip   Increases damage done by your spells and effects by up to $s1 when fig
 
 https://www.wowhead.com/forever/spell=1301092
 =======
-1301711 1.60.0 - Item - Tier 1 - Shaman - Elemental 5P Bonus - Lava Burst
+1301711 1.60.0 - Item - Tier 1 - Shaman - Elemental 5P Bonus - Lightning Mastery
 school    physical
 attrs     passive
 
-effect 1  SPELLMOD_COOLDOWN -1 s on family 11 mask 0x0,0x1000
-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-1000 misc=11 family=11 mask=0x0,0x1000 target=[1,0]
-tooltip   Reduces the cooldown of your Lava Burst spell by ${$m1/-1000} sec.
+effect 1  SPELLMOD_COOLDOWN -30 s on family 11 mask 0x0,0x4000
+          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-30000 misc=11 family=11 mask=0x0,0x4000 target=[1,0]
+tooltip   Reduces the cooldown of your Lightning Mastery spell by ${$m1/-1000} sec.
 
 https://www.wowhead.com/forever/spell=1301711
 =======
@@ -68,7 +68,7 @@ attrs     passive
 
 effect 1  unrecognised shape
           E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=36 misc=8 target=[1,0]
-tooltip   +$s1 Attack Power against Elementals.
+tooltip   Increases Attack Power against Elementals by $s1.
 
 https://www.wowhead.com/forever/spell=1301090
 =======
@@ -88,7 +88,7 @@ attrs     passive
 
 effect 1  +10 spirit
           E_APPLY_AURA A_MOD_STAT base=10 misc=4 target=[1,0]
-tooltip   Increased Spirit +$s1
+tooltip   Increases Spirit by $s1.
 
 https://www.wowhead.com/forever/spell=1300960
 =======
