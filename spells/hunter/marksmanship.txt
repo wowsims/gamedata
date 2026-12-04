@@ -157,8 +157,8 @@ range     8-35 yd
 equip     needs a bow, gun or crossbow
 labels    23
 
-effect 1  25 arcane damage to the enemy
-          E_SCHOOL_DAMAGE base=25 target=[6,0]
+effect 1  18 arcane damage to the enemy
+          E_SCHOOL_DAMAGE base=18 target=[6,0]
 tooltip   An instant shot that causes $s1 Arcane damage.
 
 https://www.wowhead.com/forever/spell=3044
@@ -174,8 +174,8 @@ range     8-35 yd
 equip     needs a bow, gun or crossbow
 labels    23
 
-effect 1  35 arcane damage to the enemy
-          E_SCHOOL_DAMAGE base=35 target=[6,0]
+effect 1  25 arcane damage to the enemy
+          E_SCHOOL_DAMAGE base=25 target=[6,0]
 tooltip   An instant shot that causes $s1 Arcane damage.
 
 https://www.wowhead.com/forever/spell=14281
@@ -191,8 +191,8 @@ range     8-35 yd
 equip     needs a bow, gun or crossbow
 labels    23
 
-effect 1  50 arcane damage to the enemy
-          E_SCHOOL_DAMAGE base=50 target=[6,0]
+effect 1  35 arcane damage to the enemy
+          E_SCHOOL_DAMAGE base=35 target=[6,0]
 tooltip   An instant shot that causes $s1 Arcane damage.
 
 https://www.wowhead.com/forever/spell=14282
@@ -208,8 +208,8 @@ range     8-35 yd
 equip     needs a bow, gun or crossbow
 labels    23
 
-effect 1  85 arcane damage to the enemy
-          E_SCHOOL_DAMAGE base=85 target=[6,0]
+effect 1  60 arcane damage to the enemy
+          E_SCHOOL_DAMAGE base=60 target=[6,0]
 tooltip   An instant shot that causes $s1 Arcane damage.
 
 https://www.wowhead.com/forever/spell=14283
@@ -225,8 +225,8 @@ range     8-35 yd
 equip     needs a bow, gun or crossbow
 labels    23
 
-effect 1  120 arcane damage to the enemy
-          E_SCHOOL_DAMAGE base=120 target=[6,0]
+effect 1  84 arcane damage to the enemy
+          E_SCHOOL_DAMAGE base=84 target=[6,0]
 tooltip   An instant shot that causes $s1 Arcane damage.
 
 https://www.wowhead.com/forever/spell=14284
@@ -242,8 +242,8 @@ range     8-35 yd
 equip     needs a bow, gun or crossbow
 labels    23
 
-effect 1  175 arcane damage to the enemy
-          E_SCHOOL_DAMAGE base=175 target=[6,0]
+effect 1  122 arcane damage to the enemy
+          E_SCHOOL_DAMAGE base=122 target=[6,0]
 tooltip   An instant shot that causes $s1 Arcane damage.
 
 https://www.wowhead.com/forever/spell=14285
@@ -259,8 +259,8 @@ range     8-35 yd
 equip     needs a bow, gun or crossbow
 labels    23
 
-effect 1  220 arcane damage to the enemy
-          E_SCHOOL_DAMAGE base=220 target=[6,0]
+effect 1  154 arcane damage to the enemy
+          E_SCHOOL_DAMAGE base=154 target=[6,0]
 tooltip   An instant shot that causes $s1 Arcane damage.
 
 https://www.wowhead.com/forever/spell=14286
@@ -276,8 +276,8 @@ range     8-35 yd
 equip     needs a bow, gun or crossbow
 labels    23
 
-effect 1  280 arcane damage to the enemy
-          E_SCHOOL_DAMAGE base=280 target=[6,0]
+effect 1  196 arcane damage to the enemy
+          E_SCHOOL_DAMAGE base=196 target=[6,0]
 tooltip   An instant shot that causes $s1 Arcane damage.
 
 https://www.wowhead.com/forever/spell=14287
@@ -714,7 +714,7 @@ labels    23
 effect 1  unrecognised shape
           E_APPLY_AURA A_MOD_STALKED base=0 amplitude=1 target=[25,0]
 effect 2  unrecognised shape
-          E_APPLY_AURA A_RANGED_ATTACK_POWER_ATTACKER_BONUS base=26 target=[6,0]
+          E_APPLY_AURA A_RANGED_ATTACK_POWER_ATTACKER_BONUS base=15 target=[6,0]
 tooltip   Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by $s2.  In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible.  The target also appears on the mini-map.  Lasts for $d.
 aura      All attackers gain $s2 Ranged Attack Power against this target.
 
@@ -731,7 +731,7 @@ labels    23
 effect 1  unrecognised shape
           E_APPLY_AURA A_MOD_STALKED base=0 amplitude=1 target=[25,0]
 effect 2  unrecognised shape
-          E_APPLY_AURA A_RANGED_ATTACK_POWER_ATTACKER_BONUS base=59 target=[6,0]
+          E_APPLY_AURA A_RANGED_ATTACK_POWER_ATTACKER_BONUS base=35 target=[6,0]
 tooltip   Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by $s2.  In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible.  The target also appears on the mini-map.  Lasts for $d.
 aura      All attackers gain $s2 Ranged Attack Power against this target.
 
@@ -748,7 +748,7 @@ labels    23
 effect 1  unrecognised shape
           E_APPLY_AURA A_MOD_STALKED base=0 amplitude=1 target=[25,0]
 effect 2  unrecognised shape
-          E_APPLY_AURA A_RANGED_ATTACK_POWER_ATTACKER_BONUS base=98 target=[6,0]
+          E_APPLY_AURA A_RANGED_ATTACK_POWER_ATTACKER_BONUS base=60 target=[6,0]
 tooltip   Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by $s2.  In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible.  The target also appears on the mini-map.  Lasts for $d.
 aura      All attackers gain $s2 Ranged Attack Power against this target.
 
@@ -765,7 +765,7 @@ labels    23
 effect 1  unrecognised shape
           E_APPLY_AURA A_MOD_STALKED base=0 amplitude=1 target=[25,0]
 effect 2  unrecognised shape
-          E_APPLY_AURA A_RANGED_ATTACK_POWER_ATTACKER_BONUS base=143 target=[6,0]
+          E_APPLY_AURA A_RANGED_ATTACK_POWER_ATTACKER_BONUS base=90 target=[6,0]
 tooltip   Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by $s2.  In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible.  The target also appears on the mini-map.  Lasts for $d.
 aura      All attackers gain $s2 Ranged Attack Power against this target.
 
@@ -901,10 +901,10 @@ stack     up to 1
 attrs     passive
 labels    23
 
-effect 1  +20% every school damage done
-          E_APPLY_AURA A_MOD_DAMAGE_PERCENT_DONE base=20 misc=127 target=[1,0]
-effect 2  a dummy aura holding 20
-          E_APPLY_AURA A_DUMMY base=20 target=[1,0]
+effect 1  +15% every school damage done
+          E_APPLY_AURA A_MOD_DAMAGE_PERCENT_DONE base=15 misc=127 target=[1,0]
+effect 2  a dummy aura holding 15
+          E_APPLY_AURA A_DUMMY base=15 target=[1,0]
 tooltip   You deal $s2% increased damage with all attacks while you do not have an active pet.
 
 https://www.wowhead.com/forever/spell=415370
@@ -1531,8 +1531,8 @@ gcd       1.5 s
 cost      325 mana
 labels    23
 
-effect 1  raid aura: +50 ranged attack power
-          E_APPLY_AREA_AURA_RAID A_MOD_RANGED_ATTACK_POWER base=50 radius=45 target=[1,0]
+effect 1  raid aura: +45 ranged attack power
+          E_APPLY_AREA_AURA_RAID A_MOD_RANGED_ATTACK_POWER base=45 radius=45 target=[1,0]
 tooltip   Increases the Ranged Attack Power of party or raid members within $a1 yards by $s1. Lasts $d.
 aura      Ranged Attack Power increased by $w1.
 
@@ -1545,8 +1545,8 @@ gcd       1.5 s
 cost      425 mana
 labels    23
 
-effect 1  raid aura: +75 ranged attack power
-          E_APPLY_AREA_AURA_RAID A_MOD_RANGED_ATTACK_POWER base=75 radius=45 target=[1,0]
+effect 1  raid aura: +65 ranged attack power
+          E_APPLY_AREA_AURA_RAID A_MOD_RANGED_ATTACK_POWER base=65 radius=45 target=[1,0]
 tooltip   Increases the Ranged Attack Power of party or raid members within $a1 yards by $s1. Lasts $d.
 aura      Ranged Attack Power increased by $w1.
 
@@ -1559,8 +1559,8 @@ gcd       1.5 s
 cost      525 mana
 labels    23
 
-effect 1  raid aura: +100 ranged attack power
-          E_APPLY_AREA_AURA_RAID A_MOD_RANGED_ATTACK_POWER base=100 radius=45 target=[1,0]
+effect 1  raid aura: +90 ranged attack power
+          E_APPLY_AREA_AURA_RAID A_MOD_RANGED_ATTACK_POWER base=90 radius=45 target=[1,0]
 tooltip   Increases the Ranged Attack Power of party or raid members within $a1 yards by $s1. Lasts $d.
 aura      Ranged Attack Power increased by $w1.
 
@@ -1573,8 +1573,8 @@ gcd       1.5 s
 cost      180 mana
 labels    23
 
-effect 1  raid aura: +20 ranged attack power
-          E_APPLY_AREA_AURA_RAID A_MOD_RANGED_ATTACK_POWER base=20 radius=45 target=[1,0]
+effect 1  raid aura: +15 ranged attack power
+          E_APPLY_AREA_AURA_RAID A_MOD_RANGED_ATTACK_POWER base=15 radius=45 target=[1,0]
 tooltip   Increases the Ranged Attack Power of party or raid members within $a1 yds by $s1.
 aura      Ranged Attack Power increased by $w1.
 
@@ -1587,8 +1587,8 @@ gcd       1.5 s
 cost      245 mana
 labels    23
 
-effect 1  raid aura: +35 ranged attack power
-          E_APPLY_AREA_AURA_RAID A_MOD_RANGED_ATTACK_POWER base=35 radius=45 target=[1,0]
+effect 1  raid aura: +30 ranged attack power
+          E_APPLY_AREA_AURA_RAID A_MOD_RANGED_ATTACK_POWER base=30 radius=45 target=[1,0]
 tooltip   Increases the Ranged Attack Power of party or raid members within $a1 yds by $s1.
 aura      Ranged Attack Power increased by $w1.
 
@@ -1655,6 +1655,7 @@ https://www.wowhead.com/forever/spell=14280
 school    arcane
 defense   ranged
 duration  6 s
+cooldown  30 s (category)
 gcd       1.5 s
 cost      350 mana
 range     35 yd
@@ -1677,6 +1678,7 @@ https://www.wowhead.com/forever/spell=1510
 school    arcane
 defense   ranged
 duration  6 s
+cooldown  30 s (category)
 gcd       1.5 s
 cost      420 mana
 range     35 yd
@@ -1699,6 +1701,7 @@ https://www.wowhead.com/forever/spell=14294
 school    arcane
 defense   ranged
 duration  6 s
+cooldown  30 s (category)
 gcd       1.5 s
 cost      490 mana
 range     35 yd
