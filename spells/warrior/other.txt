@@ -37,27 +37,27 @@ attrs     passive
 
 effect 1  unrecognised shape
           E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=36 misc=64 target=[1,0]
-tooltip   +$s1 Attack Power against Humanoids.
+tooltip   Increases Attack Power against Humanoids by $s1.
 
 https://www.wowhead.com/forever/spell=1301095
 =======
-1301721 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 5P Bonus - Recklessness
+1301721 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 5P Bonus - Bloodrage
 school    physical
 attrs     passive
 
-effect 1  SPELLMOD_COOLDOWN -30 s on family 4 mask 0x10
-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-30000 misc=11 family=4 mask=0x10 target=[1,0]
-tooltip   Reduces the cooldown of your Recklessness ability by ${$m1/-1000} sec.
+effect 1  SPELLMOD_COOLDOWN -30 s on family 4 mask 0x100
+          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-30000 misc=11 family=4 mask=0x100 target=[1,0]
+tooltip   Reduces the cooldown of your Bloodrage ability by ${$m1/-1000} sec.
 
 https://www.wowhead.com/forever/spell=1301721
 =======
-1301071 1.60.0 - Item - Tier 1 - Warrior - Protection 3P Bonus - Intervene
+1301071 1.60.0 - Item - Tier 1 - Warrior - Protection 3P Bonus - Challenging Shout
 school    physical
 attrs     passive
 
-effect 1  SPELLMOD_COOLDOWN -10 s on family 4 mask 0x0,0x10000
-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-10000 misc=11 family=4 mask=0x0,0x10000 target=[1,0]
-tooltip   Reduces the cooldown of your Intervene ability by ${$m1/-1000} sec.
+effect 1  SPELLMOD_COOLDOWN -300 s on family 4 mask 0x80000
+          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-300000 misc=11 family=4 mask=0x80000 target=[1,0]
+tooltip   Reduces the cooldown of your Challenging Shout ability by ${$m1/-1000} sec.
 
 https://www.wowhead.com/forever/spell=1301071
 =======
@@ -71,13 +71,13 @@ tooltip   Reduces the chance for your melee attacks to be Dodged or Parried by $
 
 https://www.wowhead.com/forever/spell=1301096
 =======
-1301722 1.60.0 - Item - Tier 1 - Warrior - Protection 5P Bonus - Shield Wall
+1301722 1.60.0 - Item - Tier 1 - Warrior - Protection 5P Bonus - Last Stand
 school    physical
 attrs     passive
 
-effect 1  SPELLMOD_COOLDOWN -30 s on family 4 mask 0x2000
-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-30000 misc=11 family=4 mask=0x2000 target=[1,0]
-tooltip   Reduces the cooldown of your Shield Wall ability by ${$m1/-1000} sec.
+effect 1  SPELLMOD_COOLDOWN -60 s on family 4 mask 0x0,0x80000
+          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-60000 misc=11 family=4 mask=0x0,0x80000 target=[1,0]
+tooltip   Reduces the cooldown of your Last Stand ability by ${$m1/-1000} sec.
 
 https://www.wowhead.com/forever/spell=1301722
 =======

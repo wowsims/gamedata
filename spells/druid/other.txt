@@ -84,7 +84,7 @@ attrs     passive
 
 effect 1  unrecognised shape
           E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=36 misc=4 target=[1,0]
-tooltip   +$s1 Attack Power against Demons.
+tooltip   Increases Attack Power against Demons by $s1.
 
 https://www.wowhead.com/forever/spell=1301075
 =======
@@ -105,20 +105,17 @@ attrs     passive
 
 effect 1  +7 to skill 95
           E_APPLY_AURA A_MOD_SKILL base=7 misc=95 target=[1,0]
-tooltip   Increased Defense +$s1
+tooltip   Increases Defense by $s1.
 
 https://www.wowhead.com/forever/spell=1300942
 =======
-1301005 1.60.0 - Item - Tier 1 - Druid - Guardian 3P Bonus - Rebirth
+1301005 1.60.0 - Item - Tier 1 - Druid - Guardian 3P Bonus - Challenging Roar
 school    physical
-stance    Bear
 attrs     passive
 
-effect 1  SPELLMOD_CASTING_TIME -2 s on family 7 mask 0x10000000
-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-2000 misc=10 family=7 mask=0x10000000 target=[1,0]
-effect 2  unrecognised shape
-          E_APPLY_AURA A_MOD_IGNORE_SHAPESHIFT base=0 family=7 mask=0x10000000 target=[1,0]
-tooltip   Your Rebirth spell is now castable in Bear Form and Dire Bear Form and its cast time is reduced by ${$m1/-1000}.1 sec while you are in Bear Form or Dire Bear Form.
+effect 1  SPELLMOD_COOLDOWN -300 s on family 7 mask 0x0,0x0,0x1
+          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-300000 misc=11 family=7 mask=0x0,0x0,0x1 target=[1,0]
+tooltip   Reduces the cooldown on your Challenging Roar ability by ${$m1/-1000} sec.
 
 https://www.wowhead.com/forever/spell=1301005
 =======
@@ -132,14 +129,13 @@ tooltip   Reduces the chance for your melee attacks to be Dodged or Parried by $
 
 https://www.wowhead.com/forever/spell=1301076
 =======
-1301249 1.60.0 - Item - Tier 1 - Druid - Guardian 5P Bonus - Berserk
+1301249 1.60.0 - Item - Tier 1 - Druid - Guardian 5P Bonus - Barkskin
 school    physical
-stance    Cat
 attrs     passive
 
-effect 1  SPELLMOD_COOLDOWN -15 s on family 7 mask 0x0,0x0,0x40
-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-15000 misc=11 family=7 mask=0x0,0x0,0x40 target=[1,0]
-tooltip   Reduces the cooldown of your Berserk ability by ${$m1/-1000}.1 sec.
+effect 1  SPELLMOD_COOLDOWN -20 s on family 7 mask 0x0,0x40000
+          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-20000 misc=11 family=7 mask=0x0,0x40000 target=[1,0]
+tooltip   Reduces the cooldown of your Barkskin ability by ${$m1/-1000} sec.
 
 https://www.wowhead.com/forever/spell=1301249
 =======
@@ -149,17 +145,19 @@ attrs     passive
 
 effect 1  +10 spirit
           E_APPLY_AURA A_MOD_STAT base=10 misc=4 target=[1,0]
-tooltip   Increased Spirit +$s1
+tooltip   Increases Spirit by $s1.
 
 https://www.wowhead.com/forever/spell=1300943
 =======
-1301006 1.60.0 - Item - Tier 1 - Druid - Restoration 3P Bonus - Barkskin
+1301006 1.60.0 - Item - Tier 1 - Druid - Restoration 3P Bonus - Rebirth
 school    physical
 attrs     passive
 
-effect 1  SPELLMOD_COOLDOWN -10 s on family 7 mask 0x0,0x40000
-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-10000 misc=11 family=7 mask=0x0,0x40000 target=[1,0]
-tooltip   Reduces the cooldown of your Barkskin spell by ${$m1/-1000} sec.
+effect 1  SPELLMOD_RANGE +15 on family 7 mask 0x10000000
+          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=15 misc=5 family=7 mask=0x10000000 target=[1,0]
+effect 2  SPELLMOD_COST -50% on family 7 mask 0x10000000
+          E_APPLY_AURA A_ADD_PCT_MODIFIER base=-50 misc=14 family=7 mask=0x10000000 target=[1,0]
+tooltip   Increases the range of your Rebirth spell by $s1 yards and reduces its Mana cost by $s2%.
 
 https://www.wowhead.com/forever/spell=1301006
 =======
@@ -192,7 +190,7 @@ attrs     passive
 
 effect 1  unrecognised shape
           E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=36 misc=32 target=[1,0]
-tooltip   +$s1 Attack Power against Undead.
+tooltip   Increases Attack Power against Undead by $s1.
 
 https://www.wowhead.com/forever/spell=1301084
 =======
@@ -202,7 +200,7 @@ attrs     passive
 
 effect 1  +7 to skill 95
           E_APPLY_AURA A_MOD_SKILL base=7 misc=95 target=[1,0]
-tooltip   Increased Defense +$s1
+tooltip   Increases Defense by $s1.
 
 https://www.wowhead.com/forever/spell=1300970
 =======

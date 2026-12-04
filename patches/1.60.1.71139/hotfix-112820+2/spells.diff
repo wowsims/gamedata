@@ -1,0 +1,335 @@
+# druid
+--- 1301075 1.60.0 - Item - Tier 1 - Druid - Feral 4P Bonus - AP vs. Demons
++++ 1301075 1.60.0 - Item - Tier 1 - Druid - Feral 4P Bonus - AP vs. Demons
+@@ -1,9 +1,9 @@
+ 1301075 1.60.0 - Item - Tier 1 - Druid - Feral 4P Bonus - AP vs. Demons
+ school    physical
+ attrs     passive
+ 
+ effect 1  unrecognised shape
+           E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=36 misc=4 target=[1,0]
+-tooltip   +$s1 Attack Power against Demons.
++tooltip   Increases Attack Power against Demons by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1301075
+--- 1300942 1.60.0 - Item - Tier 1 - Druid - Guardian 2P Bonus - Defense
++++ 1300942 1.60.0 - Item - Tier 1 - Druid - Guardian 2P Bonus - Defense
+@@ -1,9 +1,9 @@
+ 1300942 1.60.0 - Item - Tier 1 - Druid - Guardian 2P Bonus - Defense
+ school    physical
+ attrs     passive
+ 
+ effect 1  +7 to skill 95
+           E_APPLY_AURA A_MOD_SKILL base=7 misc=95 target=[1,0]
+-tooltip   Increased Defense +$s1
++tooltip   Increases Defense by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1300942
+--- 1301005 1.60.0 - Item - Tier 1 - Druid - Guardian 3P Bonus - Challenging Roar
++++ 1301005 1.60.0 - Item - Tier 1 - Druid - Guardian 3P Bonus - Challenging Roar
+@@ -1,12 +1,9 @@
+-1301005 1.60.0 - Item - Tier 1 - Druid - Guardian 3P Bonus - Rebirth
++1301005 1.60.0 - Item - Tier 1 - Druid - Guardian 3P Bonus - Challenging Roar
+ school    physical
+-stance    Bear
+ attrs     passive
+ 
+-effect 1  SPELLMOD_CASTING_TIME -2 s on family 7 mask 0x10000000
+-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-2000 misc=10 family=7 mask=0x10000000 target=[1,0]
+-effect 2  unrecognised shape
+-          E_APPLY_AURA A_MOD_IGNORE_SHAPESHIFT base=0 family=7 mask=0x10000000 target=[1,0]
+-tooltip   Your Rebirth spell is now castable in Bear Form and Dire Bear Form and its cast time is reduced by ${$m1/-1000}.1 sec while you are in Bear Form or Dire Bear Form.
++effect 1  SPELLMOD_COOLDOWN -300 s on family 7 mask 0x0,0x0,0x1
++          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-300000 misc=11 family=7 mask=0x0,0x0,0x1 target=[1,0]
++tooltip   Reduces the cooldown on your Challenging Roar ability by ${$m1/-1000} sec.
+ 
+ https://www.wowhead.com/forever/spell=1301005
+--- 1301249 1.60.0 - Item - Tier 1 - Druid - Guardian 5P Bonus - Barkskin
++++ 1301249 1.60.0 - Item - Tier 1 - Druid - Guardian 5P Bonus - Barkskin
+@@ -1,10 +1,9 @@
+-1301249 1.60.0 - Item - Tier 1 - Druid - Guardian 5P Bonus - Berserk
++1301249 1.60.0 - Item - Tier 1 - Druid - Guardian 5P Bonus - Barkskin
+ school    physical
+-stance    Cat
+ attrs     passive
+ 
+-effect 1  SPELLMOD_COOLDOWN -15 s on family 7 mask 0x0,0x0,0x40
+-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-15000 misc=11 family=7 mask=0x0,0x0,0x40 target=[1,0]
+-tooltip   Reduces the cooldown of your Berserk ability by ${$m1/-1000}.1 sec.
++effect 1  SPELLMOD_COOLDOWN -20 s on family 7 mask 0x0,0x40000
++          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-20000 misc=11 family=7 mask=0x0,0x40000 target=[1,0]
++tooltip   Reduces the cooldown of your Barkskin ability by ${$m1/-1000} sec.
+ 
+ https://www.wowhead.com/forever/spell=1301249
+--- 1300943 1.60.0 - Item - Tier 1 - Druid - Restoration 2P Bonus - Spirit
++++ 1300943 1.60.0 - Item - Tier 1 - Druid - Restoration 2P Bonus - Spirit
+@@ -1,9 +1,9 @@
+ 1300943 1.60.0 - Item - Tier 1 - Druid - Restoration 2P Bonus - Spirit
+ school    physical
+ attrs     passive
+ 
+ effect 1  +10 spirit
+           E_APPLY_AURA A_MOD_STAT base=10 misc=4 target=[1,0]
+-tooltip   Increased Spirit +$s1
++tooltip   Increases Spirit by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1300943
+--- 1301006 1.60.0 - Item - Tier 1 - Druid - Restoration 3P Bonus - Rebirth
++++ 1301006 1.60.0 - Item - Tier 1 - Druid - Restoration 3P Bonus - Rebirth
+@@ -1,9 +1,11 @@
+-1301006 1.60.0 - Item - Tier 1 - Druid - Restoration 3P Bonus - Barkskin
++1301006 1.60.0 - Item - Tier 1 - Druid - Restoration 3P Bonus - Rebirth
+ school    physical
+ attrs     passive
+ 
+-effect 1  SPELLMOD_COOLDOWN -10 s on family 7 mask 0x0,0x40000
+-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-10000 misc=11 family=7 mask=0x0,0x40000 target=[1,0]
+-tooltip   Reduces the cooldown of your Barkskin spell by ${$m1/-1000} sec.
++effect 1  SPELLMOD_RANGE +15 on family 7 mask 0x10000000
++          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=15 misc=5 family=7 mask=0x10000000 target=[1,0]
++effect 2  SPELLMOD_COST -50% on family 7 mask 0x10000000
++          E_APPLY_AURA A_ADD_PCT_MODIFIER base=-50 misc=14 family=7 mask=0x10000000 target=[1,0]
++tooltip   Increases the range of your Rebirth spell by $s1 yards and reduces its Mana cost by $s2%.
+ 
+ https://www.wowhead.com/forever/spell=1301006
+--- 1301084 1.60.0 - Item - Tier 1 - Paladin - Retribution 4P Bonus - AP vs. Undead
++++ 1301084 1.60.0 - Item - Tier 1 - Paladin - Retribution 4P Bonus - AP vs. Undead
+@@ -1,9 +1,9 @@
+ 1301084 1.60.0 - Item - Tier 1 - Paladin - Retribution 4P Bonus - AP vs. Undead
+ school    physical
+ attrs     passive
+ 
+ effect 1  unrecognised shape
+           E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=36 misc=32 target=[1,0]
+-tooltip   +$s1 Attack Power against Undead.
++tooltip   Increases Attack Power against Undead by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1301084
+--- 1300970 1.60.0 - Item - Tier 1 - Warrior - Protection 2P Bonus - Defense
++++ 1300970 1.60.0 - Item - Tier 1 - Warrior - Protection 2P Bonus - Defense
+@@ -1,9 +1,9 @@
+ 1300970 1.60.0 - Item - Tier 1 - Warrior - Protection 2P Bonus - Defense
+ school    physical
+ attrs     passive
+ 
+ effect 1  +7 to skill 95
+           E_APPLY_AURA A_MOD_SKILL base=7 misc=95 target=[1,0]
+-tooltip   Increased Defense +$s1
++tooltip   Increases Defense by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1300970
+# hunter
+--- 1301012 1.60.0 - Item - Tier 1 - Hunter 3P Bonus - Traps
++++ 1301012 1.60.0 - Item - Tier 1 - Hunter 3P Bonus - Traps
+@@ -1,9 +1,9 @@
+-1301012 1.60.0 - Item - Tier 1 - Hunter 3P Bonus - Frost and Freezing Trap
++1301012 1.60.0 - Item - Tier 1 - Hunter 3P Bonus - Traps
+ school    physical
+ attrs     passive
+ 
+-effect 1  SPELLMOD_COOLDOWN -3 s on family 9 mask 0x0,0x0,0x4040000
+-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-3000 misc=11 family=9 mask=0x0,0x0,0x4040000 target=[1,0]
+-tooltip   Reduces the cooldown of your Frost Trap and Freezing Trap abilities by ${$m1/-1000} sec.
++effect 1  SPELLMOD_COOLDOWN -3 s on family 9 mask 0x80
++          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-3000 misc=11 family=9 mask=0x80 target=[1,0]
++tooltip   Reduces the cooldown of your Trap abilities by ${$m1/-1000} sec.
+ 
+ https://www.wowhead.com/forever/spell=1301012
+--- 1301078 1.60.0 - Item - Tier 1 - Hunter 4P Bonus - AP vs. Beasts
++++ 1301078 1.60.0 - Item - Tier 1 - Hunter 4P Bonus - AP vs. Beasts
+@@ -1,9 +1,9 @@
+ 1301078 1.60.0 - Item - Tier 1 - Hunter 4P Bonus - AP vs. Beasts
+ school    physical
+ attrs     passive
+ 
+ effect 1  unrecognised shape
+           E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=36 misc=1 target=[1,0]
+-tooltip   +$s1 Attack Power against Beasts.
++tooltip   Increases Attack Power against Beasts by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1301078
+# mage
+--- 1301488 1.60.0 - Item - Tier 1 - Mage 5P Bonus - Arcane Power, Combustion, Fingers of Frost
++++ 1301488 1.60.0 - Item - Tier 1 - Mage 5P Bonus - Arcane Power, Combustion, Fingers of Frost
+@@ -1,13 +1,13 @@
+-1301488 1.60.0 - Item - Tier 1 - Mage 5P Bonus - Frostfire Bolt
++1301488 1.60.0 - Item - Tier 1 - Mage 5P Bonus - Arcane Power, Combustion, Fingers of Frost
+ school    physical
+ attrs     passive
+ 
+-effect 1  a dummy aura holding 10
+-          E_APPLY_AURA A_DUMMY base=10 target=[1,0]
+-effect 2  a dummy aura holding 10
+-          E_APPLY_AURA A_DUMMY base=10 target=[1,0]
+-effect 3  a dummy aura holding 10
+-          E_APPLY_AURA A_DUMMY base=10 target=[1,0]
+-tooltip   Your Frostfire Bolt spell has a $s1% increased chance to trigger Missile Barrage, gains $s2% increased critical strike chance while your Combustion spell is active, and has a $s3% increased chance to trigger Fingers of Frost.
++effect 1  SPELLMOD_COOLDOWN -60 s on family 3 mask 0x0,0x80000
++          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-60000 misc=11 family=3 mask=0x0,0x80000 target=[1,0]
++effect 2  SPELLMOD_CHARGES +1 on family 3 mask 0x0,0x4000000
++          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=1 misc=4 family=3 mask=0x0,0x4000000 target=[1,0]
++effect 3  SPELLMOD_EFFECT2 +5 on family 3 mask 0x0,0x0,0x0,0x40000000
++          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=5 misc=12 family=3 mask=0x0,0x0,0x0,0x40000000 target=[1,0]
++tooltip   Reduces the cooldown on Arcane Power by ${$m1/-1000} sec, causes Combustion to last until you have dealt ${3+$m2} critical strikes, and increases your chance to trigger Fingers of Frost by $s3%.
+ 
+ https://www.wowhead.com/forever/spell=1301488
+# paladin
+--- 1300948 1.60.0 - Item - Tier 1 - Paladin - Holy 2P Bonus - Spirit
++++ 1300948 1.60.0 - Item - Tier 1 - Paladin - Holy 2P Bonus - Spirit
+@@ -1,9 +1,9 @@
+ 1300948 1.60.0 - Item - Tier 1 - Paladin - Holy 2P Bonus - Spirit
+ school    physical
+ attrs     passive
+ 
+ effect 1  +10 spirit
+           E_APPLY_AURA A_MOD_STAT base=10 misc=4 target=[1,0]
+-tooltip   Increased Spirit +$s1
++tooltip   Increases Spirit by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1300948
+--- 1300949 1.60.0 - Item - Tier 1 - Paladin - Protection 2P Bonus - Defense
++++ 1300949 1.60.0 - Item - Tier 1 - Paladin - Protection 2P Bonus - Defense
+@@ -1,9 +1,9 @@
+ 1300949 1.60.0 - Item - Tier 1 - Paladin - Protection 2P Bonus - Defense
+ school    physical
+ attrs     passive
+ 
+ effect 1  +7 to skill 95
+           E_APPLY_AURA A_MOD_SKILL base=7 misc=95 target=[1,0]
+-tooltip   Increased Defense +$s1
++tooltip   Increases Defense by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1300949
+# priest
+--- 1300954 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 2P Bonus - Spirit
++++ 1300954 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 2P Bonus - Spirit
+@@ -1,9 +1,9 @@
+ 1300954 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 2P Bonus - Spirit
+ school    physical
+ attrs     passive
+ 
+ effect 1  +10 spirit
+           E_APPLY_AURA A_MOD_STAT base=10 misc=4 target=[1,0]
+-tooltip   Increased Spirit +$s1
++tooltip   Increases Spirit by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1300954
+# rogue
+--- 1301088 1.60.0 - Item - Tier 1 - Rogue 4P Bonus - AP vs. Humanoids
++++ 1301088 1.60.0 - Item - Tier 1 - Rogue 4P Bonus - AP vs. Humanoids
+@@ -1,9 +1,9 @@
+ 1301088 1.60.0 - Item - Tier 1 - Rogue 4P Bonus - AP vs. Humanoids
+ school    physical
+ attrs     passive
+ 
+ effect 1  unrecognised shape
+           E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=36 misc=64 target=[1,0]
+-tooltip   +$s1 Attack Power against Humanoids.
++tooltip   Increases Attack Power against Humanoids by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1301088
+# shaman
+--- 1301711 1.60.0 - Item - Tier 1 - Shaman - Elemental 5P Bonus - Lightning Mastery
++++ 1301711 1.60.0 - Item - Tier 1 - Shaman - Elemental 5P Bonus - Lightning Mastery
+@@ -1,9 +1,9 @@
+-1301711 1.60.0 - Item - Tier 1 - Shaman - Elemental 5P Bonus - Lava Burst
++1301711 1.60.0 - Item - Tier 1 - Shaman - Elemental 5P Bonus - Lightning Mastery
+ school    physical
+ attrs     passive
+ 
+-effect 1  SPELLMOD_COOLDOWN -1 s on family 11 mask 0x0,0x1000
+-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-1000 misc=11 family=11 mask=0x0,0x1000 target=[1,0]
+-tooltip   Reduces the cooldown of your Lava Burst spell by ${$m1/-1000} sec.
++effect 1  SPELLMOD_COOLDOWN -30 s on family 11 mask 0x0,0x4000
++          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-30000 misc=11 family=11 mask=0x0,0x4000 target=[1,0]
++tooltip   Reduces the cooldown of your Lightning Mastery spell by ${$m1/-1000} sec.
+ 
+ https://www.wowhead.com/forever/spell=1301711
+--- 1301090 1.60.0 - Item - Tier 1 - Shaman - Enhancement 4P Bonus - AP vs. Elementals
++++ 1301090 1.60.0 - Item - Tier 1 - Shaman - Enhancement 4P Bonus - AP vs. Elementals
+@@ -1,9 +1,9 @@
+ 1301090 1.60.0 - Item - Tier 1 - Shaman - Enhancement 4P Bonus - AP vs. Elementals
+ school    physical
+ attrs     passive
+ 
+ effect 1  unrecognised shape
+           E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=36 misc=8 target=[1,0]
+-tooltip   +$s1 Attack Power against Elementals.
++tooltip   Increases Attack Power against Elementals by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1301090
+--- 1300960 1.60.0 - Item - Tier 1 - Shaman - Restoration 2P Bonus - Spirit
++++ 1300960 1.60.0 - Item - Tier 1 - Shaman - Restoration 2P Bonus - Spirit
+@@ -1,9 +1,9 @@
+ 1300960 1.60.0 - Item - Tier 1 - Shaman - Restoration 2P Bonus - Spirit
+ school    physical
+ attrs     passive
+ 
+ effect 1  +10 spirit
+           E_APPLY_AURA A_MOD_STAT base=10 misc=4 target=[1,0]
+-tooltip   Increased Spirit +$s1
++tooltip   Increases Spirit by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1300960
+# warrior
+--- 1301095 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 4P Bonus - AP vs. Humanoids
++++ 1301095 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 4P Bonus - AP vs. Humanoids
+@@ -1,9 +1,9 @@
+ 1301095 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 4P Bonus - AP vs. Humanoids
+ school    physical
+ attrs     passive
+ 
+ effect 1  unrecognised shape
+           E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=36 misc=64 target=[1,0]
+-tooltip   +$s1 Attack Power against Humanoids.
++tooltip   Increases Attack Power against Humanoids by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1301095
+--- 1301721 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 5P Bonus - Bloodrage
++++ 1301721 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 5P Bonus - Bloodrage
+@@ -1,9 +1,9 @@
+-1301721 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 5P Bonus - Recklessness
++1301721 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 5P Bonus - Bloodrage
+ school    physical
+ attrs     passive
+ 
+-effect 1  SPELLMOD_COOLDOWN -30 s on family 4 mask 0x10
+-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-30000 misc=11 family=4 mask=0x10 target=[1,0]
+-tooltip   Reduces the cooldown of your Recklessness ability by ${$m1/-1000} sec.
++effect 1  SPELLMOD_COOLDOWN -30 s on family 4 mask 0x100
++          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-30000 misc=11 family=4 mask=0x100 target=[1,0]
++tooltip   Reduces the cooldown of your Bloodrage ability by ${$m1/-1000} sec.
+ 
+ https://www.wowhead.com/forever/spell=1301721
+--- 1301071 1.60.0 - Item - Tier 1 - Warrior - Protection 3P Bonus - Challenging Shout
++++ 1301071 1.60.0 - Item - Tier 1 - Warrior - Protection 3P Bonus - Challenging Shout
+@@ -1,9 +1,9 @@
+-1301071 1.60.0 - Item - Tier 1 - Warrior - Protection 3P Bonus - Intervene
++1301071 1.60.0 - Item - Tier 1 - Warrior - Protection 3P Bonus - Challenging Shout
+ school    physical
+ attrs     passive
+ 
+-effect 1  SPELLMOD_COOLDOWN -10 s on family 4 mask 0x0,0x10000
+-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-10000 misc=11 family=4 mask=0x0,0x10000 target=[1,0]
+-tooltip   Reduces the cooldown of your Intervene ability by ${$m1/-1000} sec.
++effect 1  SPELLMOD_COOLDOWN -300 s on family 4 mask 0x80000
++          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-300000 misc=11 family=4 mask=0x80000 target=[1,0]
++tooltip   Reduces the cooldown of your Challenging Shout ability by ${$m1/-1000} sec.
+ 
+ https://www.wowhead.com/forever/spell=1301071
+--- 1301722 1.60.0 - Item - Tier 1 - Warrior - Protection 5P Bonus - Last Stand
++++ 1301722 1.60.0 - Item - Tier 1 - Warrior - Protection 5P Bonus - Last Stand
+@@ -1,9 +1,9 @@
+-1301722 1.60.0 - Item - Tier 1 - Warrior - Protection 5P Bonus - Shield Wall
++1301722 1.60.0 - Item - Tier 1 - Warrior - Protection 5P Bonus - Last Stand
+ school    physical
+ attrs     passive
+ 
+-effect 1  SPELLMOD_COOLDOWN -30 s on family 4 mask 0x2000
+-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-30000 misc=11 family=4 mask=0x2000 target=[1,0]
+-tooltip   Reduces the cooldown of your Shield Wall ability by ${$m1/-1000} sec.
++effect 1  SPELLMOD_COOLDOWN -60 s on family 4 mask 0x0,0x80000
++          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-60000 misc=11 family=4 mask=0x0,0x80000 target=[1,0]
++tooltip   Reduces the cooldown of your Last Stand ability by ${$m1/-1000} sec.
+ 
+ https://www.wowhead.com/forever/spell=1301722

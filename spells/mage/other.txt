@@ -30,17 +30,17 @@ tooltip   Increases damage done by your spells and effects by up to $s1 when fig
 
 https://www.wowhead.com/forever/spell=1301079
 =======
-1301488 1.60.0 - Item - Tier 1 - Mage 5P Bonus - Frostfire Bolt
+1301488 1.60.0 - Item - Tier 1 - Mage 5P Bonus - Arcane Power, Combustion, Fingers of Frost
 school    physical
 attrs     passive
 
-effect 1  a dummy aura holding 10
-          E_APPLY_AURA A_DUMMY base=10 target=[1,0]
-effect 2  a dummy aura holding 10
-          E_APPLY_AURA A_DUMMY base=10 target=[1,0]
-effect 3  a dummy aura holding 10
-          E_APPLY_AURA A_DUMMY base=10 target=[1,0]
-tooltip   Your Frostfire Bolt spell has a $s1% increased chance to trigger Missile Barrage, gains $s2% increased critical strike chance while your Combustion spell is active, and has a $s3% increased chance to trigger Fingers of Frost.
+effect 1  SPELLMOD_COOLDOWN -60 s on family 3 mask 0x0,0x80000
+          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-60000 misc=11 family=3 mask=0x0,0x80000 target=[1,0]
+effect 2  SPELLMOD_CHARGES +1 on family 3 mask 0x0,0x4000000
+          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=1 misc=4 family=3 mask=0x0,0x4000000 target=[1,0]
+effect 3  SPELLMOD_EFFECT2 +5 on family 3 mask 0x0,0x0,0x0,0x40000000
+          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=5 misc=12 family=3 mask=0x0,0x0,0x0,0x40000000 target=[1,0]
+tooltip   Reduces the cooldown on Arcane Power by ${$m1/-1000} sec, causes Combustion to last until you have dealt ${3+$m2} critical strikes, and increases your chance to trigger Fingers of Frost by $s3%.
 
 https://www.wowhead.com/forever/spell=1301488
 =======
