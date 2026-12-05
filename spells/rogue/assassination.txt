@@ -338,7 +338,7 @@ attrs     refund on miss
 labels    20
 
 effect 1  1–5 physical damage to the enemy
-          E_SCHOOL_DAMAGE base=3 variance=1.3333334 sp=1 perResource=5 target=[6,0]
+          E_SCHOOL_DAMAGE base=3 variance=1.3333334 sp=1 perResource=6 target=[6,0]
 effect 2  a dummy effect to the caster
           E_DUMMY base=0 target=[1,0]
 tooltip   Finishing move that causes damage per combo point, increased by Attack Power:
@@ -364,8 +364,8 @@ equip     needs a melee weapon in the main hand
 attrs     refund on miss
 labels    20
 
-effect 1  3–11 physical damage to the enemy
-          E_SCHOOL_DAMAGE base=7 variance=1.1428572 sp=1 perResource=11 target=[6,0]
+effect 1  3–13 physical damage to the enemy
+          E_SCHOOL_DAMAGE base=8 variance=1.1428572 sp=1 perResource=12 target=[6,0]
 effect 2  a dummy effect to the caster
           E_DUMMY base=0 target=[1,0]
 tooltip   Finishing move that causes damage per combo point, increased by Attack Power:
@@ -391,8 +391,8 @@ equip     needs a melee weapon in the main hand
 attrs     refund on miss
 labels    20
 
-effect 1  6–20 physical damage to the enemy
-          E_SCHOOL_DAMAGE base=13 variance=1.0769231 sp=1 perResource=19 target=[6,0]
+effect 1  6–22 physical damage to the enemy
+          E_SCHOOL_DAMAGE base=14 variance=1.0769231 sp=1 perResource=21 target=[6,0]
 effect 2  a dummy effect to the caster
           E_DUMMY base=0 target=[1,0]
 tooltip   Finishing move that causes damage per combo point, increased by Attack Power:
@@ -418,8 +418,8 @@ equip     needs a melee weapon in the main hand
 attrs     refund on miss
 labels    20
 
-effect 1  10–30 physical damage to the enemy
-          E_SCHOOL_DAMAGE base=20 variance=1 sp=1 perResource=31 target=[6,0]
+effect 1  11–33 physical damage to the enemy
+          E_SCHOOL_DAMAGE base=22 variance=1 sp=1 perResource=34 target=[6,0]
 effect 2  a dummy effect to the caster
           E_DUMMY base=0 target=[1,0]
 tooltip   Finishing move that causes damage per combo point, increased by Attack Power:
@@ -445,8 +445,8 @@ equip     needs a melee weapon in the main hand
 attrs     refund on miss
 labels    20
 
-effect 1  15–45 physical damage to the enemy
-          E_SCHOOL_DAMAGE base=30 variance=1 sp=1 perResource=45 target=[6,0]
+effect 1  16–50 physical damage to the enemy
+          E_SCHOOL_DAMAGE base=33 variance=1 sp=1 perResource=50 target=[6,0]
 effect 2  a dummy effect to the caster
           E_DUMMY base=0 target=[1,0]
 tooltip   Finishing move that causes damage per combo point, increased by Attack Power:
@@ -472,8 +472,8 @@ equip     needs a melee weapon in the main hand
 attrs     refund on miss
 labels    20
 
-effect 1  22–66 physical damage to the enemy
-          E_SCHOOL_DAMAGE base=44 variance=1 sp=1 perResource=71 target=[6,0]
+effect 1  24–74 physical damage to the enemy
+          E_SCHOOL_DAMAGE base=49 variance=1 sp=1 perResource=79 target=[6,0]
 effect 2  a dummy effect to the caster
           E_DUMMY base=0 target=[1,0]
 tooltip   Finishing move that causes damage per combo point, increased by Attack Power:
@@ -499,8 +499,8 @@ equip     needs a melee weapon in the main hand
 attrs     refund on miss
 labels    20
 
-effect 1  34–102 physical damage to the enemy
-          E_SCHOOL_DAMAGE base=68 variance=1 sp=1 perResource=110 target=[6,0]
+effect 1  38–112 physical damage to the enemy
+          E_SCHOOL_DAMAGE base=75 variance=1 sp=1 perResource=122 target=[6,0]
 effect 2  a dummy effect to the caster
           E_DUMMY base=0 target=[1,0]
 tooltip   Finishing move that causes damage per combo point, increased by Attack Power:
@@ -526,8 +526,8 @@ equip     needs a melee weapon in the main hand
 attrs     refund on miss
 labels    20
 
-effect 1  48–144 physical damage to the enemy
-          E_SCHOOL_DAMAGE base=96 variance=1 sp=1 perResource=151 target=[6,0]
+effect 1  54–160 physical damage to the enemy
+          E_SCHOOL_DAMAGE base=107 variance=1 sp=1 perResource=168 target=[6,0]
 effect 2  a dummy effect to the caster
           E_DUMMY base=0 target=[1,0]
 tooltip   Finishing move that causes damage per combo point, increased by Attack Power:
@@ -590,8 +590,8 @@ equip     needs a melee weapon in the main hand
 attrs     refund on miss
 labels    20
 
-effect 1  54–162 physical damage to the enemy
-          E_SCHOOL_DAMAGE base=108 variance=1 sp=1 perResource=170 target=[6,0]
+effect 1  60–180 physical damage to the enemy
+          E_SCHOOL_DAMAGE base=120 variance=1 sp=1 perResource=189 target=[6,0]
 effect 2  a dummy effect to the caster
           E_DUMMY base=0 target=[1,0]
 tooltip   Finishing move that causes damage per combo point, increased by Attack Power:
@@ -760,8 +760,8 @@ stance    Stealth
 attrs     refund on miss, periodic can crit
 labels    20
 
-effect 1  24 physical damage every 3 s to the enemy (6 ticks)
-          E_APPLY_AURA A_PERIODIC_DAMAGE base=24 period=3000ms target=[6,0]
+effect 1  28 physical damage every 3 s to the enemy (6 ticks)
+          E_APPLY_AURA A_PERIODIC_DAMAGE base=28 period=3000ms target=[6,0]
 effect 2  restores 1 combo point to the caster
           E_ENERGIZE base=1 misc=4 target=[1,0]
 tooltip   Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -781,8 +781,8 @@ stance    Stealth
 attrs     refund on miss, periodic can crit
 labels    20
 
-effect 1  34 physical damage every 3 s to the enemy (6 ticks)
-          E_APPLY_AURA A_PERIODIC_DAMAGE base=34 period=3000ms target=[6,0]
+effect 1  40 physical damage every 3 s to the enemy (6 ticks)
+          E_APPLY_AURA A_PERIODIC_DAMAGE base=40 period=3000ms target=[6,0]
 effect 2  restores 1 combo point to the caster
           E_ENERGIZE base=1 misc=4 target=[1,0]
 tooltip   Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -802,8 +802,8 @@ stance    Stealth
 attrs     refund on miss, periodic can crit
 labels    20
 
-effect 1  47 physical damage every 3 s to the enemy (6 ticks)
-          E_APPLY_AURA A_PERIODIC_DAMAGE base=47 period=3000ms target=[6,0]
+effect 1  55 physical damage every 3 s to the enemy (6 ticks)
+          E_APPLY_AURA A_PERIODIC_DAMAGE base=55 period=3000ms target=[6,0]
 effect 2  restores 1 combo point to the caster
           E_ENERGIZE base=1 misc=4 target=[1,0]
 tooltip   Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -823,8 +823,8 @@ stance    Stealth
 attrs     refund on miss, periodic can crit
 labels    20
 
-effect 1  59 physical damage every 3 s to the enemy (6 ticks)
-          E_APPLY_AURA A_PERIODIC_DAMAGE base=59 period=3000ms target=[6,0]
+effect 1  70 physical damage every 3 s to the enemy (6 ticks)
+          E_APPLY_AURA A_PERIODIC_DAMAGE base=70 period=3000ms target=[6,0]
 effect 2  restores 1 combo point to the caster
           E_ENERGIZE base=1 misc=4 target=[1,0]
 tooltip   Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -844,8 +844,8 @@ stance    Stealth
 attrs     refund on miss, periodic can crit
 labels    20
 
-effect 1  74 physical damage every 3 s to the enemy (6 ticks)
-          E_APPLY_AURA A_PERIODIC_DAMAGE base=74 period=3000ms target=[6,0]
+effect 1  87 physical damage every 3 s to the enemy (6 ticks)
+          E_APPLY_AURA A_PERIODIC_DAMAGE base=87 period=3000ms target=[6,0]
 effect 2  restores 1 combo point to the caster
           E_ENERGIZE base=1 misc=4 target=[1,0]
 tooltip   Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -865,8 +865,8 @@ stance    Stealth
 attrs     refund on miss, periodic can crit
 labels    20
 
-effect 1  92 physical damage every 3 s to the enemy (6 ticks)
-          E_APPLY_AURA A_PERIODIC_DAMAGE base=92 period=3000ms target=[6,0]
+effect 1  109 physical damage every 3 s to the enemy (6 ticks)
+          E_APPLY_AURA A_PERIODIC_DAMAGE base=109 period=3000ms target=[6,0]
 effect 2  restores 1 combo point to the caster
           E_ENERGIZE base=1 misc=4 target=[1,0]
 tooltip   Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -1202,8 +1202,8 @@ effect 2  casts 399960 Mutilate to the enemy
           E_TRIGGER_SPELL base=0 trigger=399960 target=[6,0]
 effect 3  casts 399961 Mutilate to the enemy
           E_TRIGGER_SPELL base=0 trigger=399961 target=[6,0]
-effect 4  a dummy effect holding 20 to the caster
-          E_DUMMY base=20 target=[1,0]
+effect 4  a dummy effect holding 50 to the caster
+          E_DUMMY base=50 target=[1,0]
 tooltip   Instantly attacks with both weapons for $399960s2% weapon damage plus an additional ${$399960m1*$399960m2/100} with each weapon. Damage increased by $m4% against Poisoned targets. Awards $m1 Combo $LPoint:Points;.
 
 https://www.wowhead.com/forever/spell=399956
@@ -1218,8 +1218,8 @@ labels    20
 
 effect 1  normalised weapon damage +44 to the enemy
           E_NORMALIZED_WEAPON_DMG base=44 sp=1 target=[6,0]
-effect 2  90% weapon damage to the enemy
-          E_WEAPON_PERCENT_DAMAGE base=90 sp=1 target=[6,0]
+effect 2  100% weapon damage to the enemy
+          E_WEAPON_PERCENT_DAMAGE base=100 sp=1 target=[6,0]
 
 https://www.wowhead.com/forever/spell=399960
 =======
@@ -1233,8 +1233,8 @@ labels    20
 
 effect 1  normalised weapon damage +44 to the enemy
           E_NORMALIZED_WEAPON_DMG base=44 sp=1 target=[6,0]
-effect 2  90% weapon damage to the enemy
-          E_WEAPON_PERCENT_DAMAGE base=90 sp=1 target=[6,0]
+effect 2  100% weapon damage to the enemy
+          E_WEAPON_PERCENT_DAMAGE base=100 sp=1 target=[6,0]
 
 https://www.wowhead.com/forever/spell=399961
 =======
@@ -1268,8 +1268,8 @@ effect 2  casts 1241585 Mutilate to the enemy
           E_TRIGGER_SPELL base=0 trigger=1241585 target=[6,0]
 effect 3  casts 1241588 Mutilate to the enemy
           E_TRIGGER_SPELL base=0 trigger=1241588 target=[6,0]
-effect 4  a dummy effect holding 20 to the caster
-          E_DUMMY base=20 target=[1,0]
+effect 4  a dummy effect holding 50 to the caster
+          E_DUMMY base=50 target=[1,0]
 tooltip   Instantly attacks with both weapons for $1241585s2% weapon damage plus an additional ${$1241585m1*$1241585m2/100} with each weapon. Damage increased by $m4% against Poisoned targets. Awards $m1 Combo $LPoint:Points;.
 
 https://www.wowhead.com/forever/spell=1241582
@@ -1291,8 +1291,8 @@ effect 2  casts 1241586 Mutilate to the enemy
           E_TRIGGER_SPELL base=0 trigger=1241586 target=[6,0]
 effect 3  casts 1241590 Mutilate to the enemy
           E_TRIGGER_SPELL base=0 trigger=1241590 target=[6,0]
-effect 4  a dummy effect holding 20 to the caster
-          E_DUMMY base=20 target=[1,0]
+effect 4  a dummy effect holding 50 to the caster
+          E_DUMMY base=50 target=[1,0]
 tooltip   Instantly attacks with both weapons for $1241586s2% weapon damage plus an additional ${$1241586m1*$1241586m2/100} with each weapon. Damage increased by $m4% against Poisoned targets. Awards $m1 Combo $LPoint:Points;.
 
 https://www.wowhead.com/forever/spell=1241584
@@ -1307,8 +1307,8 @@ labels    20
 
 effect 1  normalised weapon damage +63 to the enemy
           E_NORMALIZED_WEAPON_DMG base=63 sp=1 target=[6,0]
-effect 2  90% weapon damage to the enemy
-          E_WEAPON_PERCENT_DAMAGE base=90 sp=1 target=[6,0]
+effect 2  100% weapon damage to the enemy
+          E_WEAPON_PERCENT_DAMAGE base=100 sp=1 target=[6,0]
 
 https://www.wowhead.com/forever/spell=1241585
 =======
@@ -1322,8 +1322,8 @@ labels    20
 
 effect 1  normalised weapon damage +88 to the enemy
           E_NORMALIZED_WEAPON_DMG base=88 sp=1 target=[6,0]
-effect 2  90% weapon damage to the enemy
-          E_WEAPON_PERCENT_DAMAGE base=90 sp=1 target=[6,0]
+effect 2  100% weapon damage to the enemy
+          E_WEAPON_PERCENT_DAMAGE base=100 sp=1 target=[6,0]
 
 https://www.wowhead.com/forever/spell=1241586
 =======
@@ -1337,8 +1337,8 @@ labels    20
 
 effect 1  normalised weapon damage +63 to the enemy
           E_NORMALIZED_WEAPON_DMG base=63 sp=1 target=[6,0]
-effect 2  90% weapon damage to the enemy
-          E_WEAPON_PERCENT_DAMAGE base=90 sp=1 target=[6,0]
+effect 2  100% weapon damage to the enemy
+          E_WEAPON_PERCENT_DAMAGE base=100 sp=1 target=[6,0]
 
 https://www.wowhead.com/forever/spell=1241588
 =======
@@ -1352,8 +1352,8 @@ labels    20
 
 effect 1  normalised weapon damage +88 to the enemy
           E_NORMALIZED_WEAPON_DMG base=88 sp=1 target=[6,0]
-effect 2  90% weapon damage to the enemy
-          E_WEAPON_PERCENT_DAMAGE base=90 sp=1 target=[6,0]
+effect 2  100% weapon damage to the enemy
+          E_WEAPON_PERCENT_DAMAGE base=100 sp=1 target=[6,0]
 
 https://www.wowhead.com/forever/spell=1241590
 =======
@@ -1383,8 +1383,8 @@ equip     needs a melee weapon in the main hand
 attrs     refund on miss, periodic can crit
 labels    20
 
-effect 1  5 physical damage every 2 s to the enemy (3 ticks)
-          E_APPLY_AURA A_PERIODIC_DAMAGE base=5 period=2000ms perResource=1.18 target=[6,0]
+effect 1  6 physical damage every 2 s to the enemy (3 ticks)
+          E_APPLY_AURA A_PERIODIC_DAMAGE base=6 period=2000ms perResource=1.39 target=[6,0]
 effect 2  a dummy effect to the caster
           E_DUMMY base=0 target=[1,0]
 effect 3  a dummy aura to the enemy
@@ -1413,8 +1413,8 @@ equip     needs a melee weapon in the main hand
 attrs     refund on miss, periodic can crit
 labels    20
 
-effect 1  7 physical damage every 2 s to the enemy (3 ticks)
-          E_APPLY_AURA A_PERIODIC_DAMAGE base=7 period=2000ms perResource=1.78 target=[6,0]
+effect 1  8 physical damage every 2 s to the enemy (3 ticks)
+          E_APPLY_AURA A_PERIODIC_DAMAGE base=8 period=2000ms perResource=2.1 target=[6,0]
 effect 2  a dummy effect to the caster
           E_DUMMY base=0 target=[1,0]
 effect 3  a dummy aura to the enemy
@@ -1443,8 +1443,8 @@ equip     needs a melee weapon in the main hand
 attrs     refund on miss, periodic can crit
 labels    20
 
-effect 1  11 physical damage every 2 s to the enemy (3 ticks)
-          E_APPLY_AURA A_PERIODIC_DAMAGE base=11 period=2000ms perResource=2.37 target=[6,0]
+effect 1  13 physical damage every 2 s to the enemy (3 ticks)
+          E_APPLY_AURA A_PERIODIC_DAMAGE base=13 period=2000ms perResource=2.8 target=[6,0]
 effect 2  a dummy effect to the caster
           E_DUMMY base=0 target=[1,0]
 effect 3  a dummy aura to the enemy
@@ -1473,8 +1473,8 @@ equip     needs a melee weapon in the main hand
 attrs     refund on miss, periodic can crit
 labels    20
 
-effect 1  16 physical damage every 2 s to the enemy (3 ticks)
-          E_APPLY_AURA A_PERIODIC_DAMAGE base=16 period=2000ms perResource=2.96 target=[6,0]
+effect 1  19 physical damage every 2 s to the enemy (3 ticks)
+          E_APPLY_AURA A_PERIODIC_DAMAGE base=19 period=2000ms perResource=3.49 target=[6,0]
 effect 2  a dummy effect to the caster
           E_DUMMY base=0 target=[1,0]
 effect 3  a dummy aura to the enemy
@@ -1503,8 +1503,8 @@ equip     needs a melee weapon in the main hand
 attrs     refund on miss, periodic can crit
 labels    20
 
-effect 1  22 physical damage every 2 s to the enemy (3 ticks)
-          E_APPLY_AURA A_PERIODIC_DAMAGE base=22 period=2000ms perResource=4.14 target=[6,0]
+effect 1  26 physical damage every 2 s to the enemy (3 ticks)
+          E_APPLY_AURA A_PERIODIC_DAMAGE base=26 period=2000ms perResource=4.89 target=[6,0]
 effect 2  a dummy effect to the caster
           E_DUMMY base=0 target=[1,0]
 effect 3  a dummy aura to the enemy
@@ -1533,8 +1533,8 @@ equip     needs a melee weapon in the main hand
 attrs     refund on miss, periodic can crit
 labels    20
 
-effect 1  35 physical damage every 2 s to the enemy (3 ticks)
-          E_APPLY_AURA A_PERIODIC_DAMAGE base=35 period=2000ms perResource=4.73 target=[6,0]
+effect 1  41 physical damage every 2 s to the enemy (3 ticks)
+          E_APPLY_AURA A_PERIODIC_DAMAGE base=41 period=2000ms perResource=5.58 target=[6,0]
 effect 2  a dummy effect to the caster
           E_DUMMY base=0 target=[1,0]
 effect 3  a dummy aura to the enemy

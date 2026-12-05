@@ -1380,7 +1380,7 @@ effect 2  100% weapon damage to the enemy
           E_WEAPON_PERCENT_DAMAGE base=100 sp=1 target=[6,0]
 effect 3  +30% movement speed
           E_APPLY_AURA A_MOD_INCREASE_SPEED base=30 sp=1 target=[1,0]
-tooltip   A powerful kick that deals $s2% melee weapon damage and increases movement speed by $s3% for $d.
+tooltip   A powerful kick that deals $s2% melee weapon damage and increases movement speed by $s3% for $d. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot.
 aura      Movement speed increased by $w3%.
 
 https://www.wowhead.com/forever/spell=1317257

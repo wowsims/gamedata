@@ -33,6 +33,24 @@ aura      Confused.
 
 https://www.wowhead.com/forever/spell=21060
 =======
+1329285 Boot Knife
+school    physical
+duration  10 s
+range     50000 yd
+charges   1
+labels    20
+proc      hears PROC_FLAG_DEAL_MELEE_ABILITY, PROC_FLAG_DEAL_HELPFUL_ABILITY, PROC_FLAG_DEAL_HARMFUL_ABILITY; no roll, it fires whenever its condition is met
+
+effect 1  restores 2 combo points to the caster
+          E_ENERGIZE base=2 misc=4 target=[1,0]
+effect 2  a dummy effect to the enemy
+          E_DUMMY base=0 target=[6,0]
+effect 3  SPELLMOD_COST -10 (-1 on a rage bar) on family 8 mask 0x3e0000,0x0,0x4
+          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-10 misc=14 family=8 mask=0x3e0000,0x0,0x4 target=[1,0]
+aura      Energy cost of next Finishing Move reduced by $w3.
+
+https://www.wowhead.com/forever/spell=1329285
+=======
 1329286 Boot Knife
 school    physical
 attrs     passive
@@ -43,7 +61,9 @@ effect 1  casts 1329285 Boot Knife on its trigger to the enemy
           E_APPLY_AURA A_PROC_TRIGGER_SPELL base=100 sp=1 trigger=1329285 target=[6,0]
 effect 2  a dummy aura holding 2 to the enemy
           E_APPLY_AURA A_DUMMY base=2 sp=1 trigger=1329285 target=[6,0]
-tooltip   Grants your Shank ability a $s1% chance to add $s2 Combo Points to the target.
+effect 3  a dummy aura holding -10 to the enemy
+          E_APPLY_AURA A_DUMMY base=-10 sp=1 trigger=1329285 target=[6,0]
+tooltip   Grants your Shank ability a $s1% chance to add $s2 Combo Points to the target and cause your next Finishing Move to cost $s3 less Energy.
 
 https://www.wowhead.com/forever/spell=1329286
 =======
@@ -87,7 +107,7 @@ aura      Marked for Death. Taking $w1 damage after $d.
 vars      $ratio=${12}
           $maxAP=${0.04}
           $attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}
-          $coup=$?s14162[${$14162s1/100+1}][${1}]
+          $coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]
 
 https://www.wowhead.com/forever/spell=1316709
 =======
@@ -118,7 +138,7 @@ aura      Marked for Death. Taking $w1 damage after $d.
 vars      $ratio=${12}
           $maxAP=${0.04}
           $attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}
-          $coup=$?s14162[${$14162s1/100+1}][${1}]
+          $coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]
 
 https://www.wowhead.com/forever/spell=1325756
 =======
@@ -149,7 +169,7 @@ aura      Marked for Death. Taking $w1 damage after $d.
 vars      $ratio=${12}
           $maxAP=${0.04}
           $attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}
-          $coup=$?s14162[${$14162s1/100+1}][${1}]
+          $coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]
 
 https://www.wowhead.com/forever/spell=1325757
 =======
@@ -180,7 +200,7 @@ aura      Marked for Death. Taking $w1 damage after $d.
 vars      $ratio=${12}
           $maxAP=${0.04}
           $attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}
-          $coup=$?s14162[${$14162s1/100+1}][${1}]
+          $coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]
 
 https://www.wowhead.com/forever/spell=1325758
 =======
@@ -312,11 +332,11 @@ effect 1  normalised weapon damage to the enemy
 effect 2  restores 1 combo point to the caster
           E_ENERGIZE base=1 misc=4 target=[1,0]
 effect 3  unrecognised shape
-          E_APPLY_AURA A_MOD_SPELL_DAMAGE_FROM_CASTER base=15 family=8 mask=0x100100 target=[6,0]
-effect 4  100% weapon damage to the enemy
-          E_WEAPON_PERCENT_DAMAGE base=100 sp=1 target=[6,0]
-effect 5  a dummy effect holding 145 to the enemy
-          E_DUMMY base=145 sp=1 target=[6,0]
+          E_APPLY_AURA A_MOD_SPELL_DAMAGE_FROM_CASTER base=40 family=8 mask=0x100100 target=[6,0]
+effect 4  145% weapon damage to the enemy
+          E_WEAPON_PERCENT_DAMAGE base=145 sp=1 target=[6,0]
+effect 5  a dummy effect holding 210 to the enemy
+          E_DUMMY base=210 sp=1 target=[6,0]
 tooltip   An instant strike that deals $m4% weapon damage ($m5% if a Dagger is equipped) and causes the target to take $m3% increased Rupture and Garrote damage from the Rogue. Lasts $d. Awards $s2 Combo $lPoint:Points;.
 aura      Taking $w3% increased Rupture and Garrote damage from the caster.
 

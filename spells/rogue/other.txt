@@ -638,8 +638,8 @@ stack     up to 5
 attrs     periodic can crit
 labels    20
 
-effect 1  6 nature damage every 3 s to the enemy (4 ticks)
-          E_APPLY_AURA A_PERIODIC_DAMAGE base=6 period=3000ms target=[6,0]
+effect 1  8 nature damage every 3 s to the enemy (4 ticks)
+          E_APPLY_AURA A_PERIODIC_DAMAGE base=8 period=3000ms target=[6,0]
 tooltip   Target takes $s1 Nature damage every $t1 seconds.
 aura      Target takes $s1 Nature damage every $t1 seconds.
 
@@ -703,8 +703,8 @@ stack     up to 5
 attrs     periodic can crit
 labels    20
 
-effect 1  9 nature damage every 3 s to the enemy (4 ticks)
-          E_APPLY_AURA A_PERIODIC_DAMAGE base=9 period=3000ms target=[6,0]
+effect 1  12 nature damage every 3 s to the enemy (4 ticks)
+          E_APPLY_AURA A_PERIODIC_DAMAGE base=12 period=3000ms target=[6,0]
 tooltip   Target takes $s1 Nature damage every $t1 seconds.
 aura      Target takes $s1 Nature damage every $t1 seconds.
 
@@ -768,8 +768,8 @@ stack     up to 5
 attrs     periodic can crit
 labels    20
 
-effect 1  14 nature damage every 3 s to the enemy (4 ticks)
-          E_APPLY_AURA A_PERIODIC_DAMAGE base=14 period=3000ms target=[6,0]
+effect 1  19 nature damage every 3 s to the enemy (4 ticks)
+          E_APPLY_AURA A_PERIODIC_DAMAGE base=19 period=3000ms target=[6,0]
 tooltip   Target takes $s1 Nature damage every $t1 seconds.
 aura      Target takes $s1 Nature damage every $t1 seconds.
 
@@ -833,8 +833,8 @@ stack     up to 5
 attrs     periodic can crit
 labels    20
 
-effect 1  18 nature damage every 3 s to the enemy (4 ticks)
-          E_APPLY_AURA A_PERIODIC_DAMAGE base=18 period=3000ms target=[6,0]
+effect 1  24 nature damage every 3 s to the enemy (4 ticks)
+          E_APPLY_AURA A_PERIODIC_DAMAGE base=24 period=3000ms target=[6,0]
 tooltip   Target takes $s1 Nature damage every $t1 seconds.
 aura      Target takes $s1 Nature damage every $t1 seconds.
 
@@ -914,8 +914,8 @@ stack     up to 5
 attrs     periodic can crit
 labels    20
 
-effect 1  23 nature damage every 3 s to the enemy (4 ticks)
-          E_APPLY_AURA A_PERIODIC_DAMAGE base=23 period=3000ms target=[6,0]
+effect 1  31 nature damage every 3 s to the enemy (4 ticks)
+          E_APPLY_AURA A_PERIODIC_DAMAGE base=31 period=3000ms target=[6,0]
 tooltip   Target takes $s1 Nature damage every $t1 seconds.
 aura      Target takes $s1 Nature damage every $t1 seconds.
 
@@ -1416,8 +1416,8 @@ defense   magic
 range     100 yd
 labels    20
 
-effect 1  13–17 nature damage to the enemy
-          E_SCHOOL_DAMAGE base=15 variance=0.27272728 target=[6,0]
+effect 1  16–20 nature damage to the enemy
+          E_SCHOOL_DAMAGE base=18 variance=0.27272728 target=[6,0]
 tooltip   $s1 Nature damage.
 
 https://www.wowhead.com/forever/spell=8680
@@ -1444,8 +1444,8 @@ defense   magic
 range     100 yd
 labels    20
 
-effect 1  20–26 nature damage to the enemy
-          E_SCHOOL_DAMAGE base=23 variance=0.23529412 target=[6,0]
+effect 1  25–31 nature damage to the enemy
+          E_SCHOOL_DAMAGE base=28 variance=0.23529412 target=[6,0]
 tooltip   $s1 Nature damage.
 
 https://www.wowhead.com/forever/spell=8685
@@ -1504,8 +1504,8 @@ defense   magic
 range     100 yd
 labels    20
 
-effect 1  29–37 nature damage to the enemy
-          E_SCHOOL_DAMAGE base=33 variance=0.24 target=[6,0]
+effect 1  35–45 nature damage to the enemy
+          E_SCHOOL_DAMAGE base=40 variance=0.24 target=[6,0]
 tooltip   $s1 Nature damage.
 
 https://www.wowhead.com/forever/spell=8689
@@ -1532,8 +1532,8 @@ defense   magic
 range     100 yd
 labels    20
 
-effect 1  45–57 nature damage to the enemy
-          E_SCHOOL_DAMAGE base=51 variance=0.23684211 target=[6,0]
+effect 1  54–68 nature damage to the enemy
+          E_SCHOOL_DAMAGE base=61 variance=0.23684211 target=[6,0]
 tooltip   $s1 Nature damage.
 
 https://www.wowhead.com/forever/spell=11335
@@ -1576,8 +1576,8 @@ defense   magic
 range     100 yd
 labels    20
 
-effect 1  62–80 nature damage to the enemy
-          E_SCHOOL_DAMAGE base=71 variance=0.24761905 target=[6,0]
+effect 1  74–96 nature damage to the enemy
+          E_SCHOOL_DAMAGE base=85 variance=0.24761905 target=[6,0]
 tooltip   $s1 Nature damage.
 
 https://www.wowhead.com/forever/spell=11336
@@ -1620,8 +1620,8 @@ defense   magic
 range     100 yd
 labels    20
 
-effect 1  76–100 nature damage to the enemy
-          E_SCHOOL_DAMAGE base=88 variance=0.2769231 target=[6,0]
+effect 1  91–121 nature damage to the enemy
+          E_SCHOOL_DAMAGE base=106 variance=0.2769231 target=[6,0]
 tooltip   $s1 Nature damage.
 
 https://www.wowhead.com/forever/spell=11337
