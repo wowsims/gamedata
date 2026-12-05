@@ -679,8 +679,8 @@ proc      hears PROC_FLAG_TAKE_MELEE_SWING, PROC_FLAG_TAKE_MELEE_ABILITY, PROC_F
 
 effect 1  +30% block chance
           E_APPLY_AURA A_MOD_BLOCK_PERCENT base=30 target=[1,0]
-effect 2  deals 75 holy damage to the attacker on its trigger
-          E_APPLY_AURA A_PROC_TRIGGER_DAMAGE base=75 sp=0.08 target=[1,0]
+effect 2  deals 62 holy damage to the attacker on its trigger
+          E_APPLY_AURA A_PROC_TRIGGER_DAMAGE base=62 sp=0.065 target=[1,0]
 effect 3  a dummy aura holding 1
           E_APPLY_AURA A_DUMMY base=1 target=[1,0]
 tooltip   Increases chance to block by $s1% for $d, and deals $s2 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. $n charges.
@@ -702,8 +702,8 @@ proc      hears PROC_FLAG_TAKE_MELEE_SWING, PROC_FLAG_TAKE_MELEE_ABILITY, PROC_F
 
 effect 1  +30% block chance
           E_APPLY_AURA A_MOD_BLOCK_PERCENT base=30 target=[1,0]
-effect 2  deals 110 holy damage to the attacker on its trigger
-          E_APPLY_AURA A_PROC_TRIGGER_DAMAGE base=110 sp=0.08 target=[1,0]
+effect 2  deals 90 holy damage to the attacker on its trigger
+          E_APPLY_AURA A_PROC_TRIGGER_DAMAGE base=90 sp=0.065 target=[1,0]
 effect 3  a dummy aura holding 1
           E_APPLY_AURA A_DUMMY base=1 target=[1,0]
 tooltip   Increases chance to block by $s1% for $d, and deals $s2 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat.
@@ -725,8 +725,8 @@ proc      hears PROC_FLAG_TAKE_MELEE_SWING, PROC_FLAG_TAKE_MELEE_ABILITY, PROC_F
 
 effect 1  +30% block chance
           E_APPLY_AURA A_MOD_BLOCK_PERCENT base=30 target=[1,0]
-effect 2  deals 153 holy damage to the attacker on its trigger
-          E_APPLY_AURA A_PROC_TRIGGER_DAMAGE base=153 sp=0.08 target=[1,0]
+effect 2  deals 125 holy damage to the attacker on its trigger
+          E_APPLY_AURA A_PROC_TRIGGER_DAMAGE base=125 sp=0.065 target=[1,0]
 effect 3  a dummy aura holding 1
           E_APPLY_AURA A_DUMMY base=1 target=[1,0]
 tooltip   Increases chance to block by $s1% for $d, and deals $s2 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat.
@@ -740,8 +740,8 @@ defense   magic
 range     100 yd
 labels    26
 
-effect 1  0 holy damage to the enemy (+0.08 spell power)
-          E_SCHOOL_DAMAGE base=0 sp=0.08 target=[6,0]
+effect 1  0 holy damage to the enemy (+0.065 spell power)
+          E_SCHOOL_DAMAGE base=0 sp=0.065 target=[6,0]
 
 https://www.wowhead.com/forever/spell=456544
 =======
@@ -759,8 +759,8 @@ proc      hears PROC_FLAG_TAKE_MELEE_SWING, PROC_FLAG_TAKE_MELEE_ABILITY, PROC_F
 
 effect 1  +30% block chance
           E_APPLY_AURA A_MOD_BLOCK_PERCENT base=30 target=[1,0]
-effect 2  deals 221 holy damage to the attacker on its trigger
-          E_APPLY_AURA A_PROC_TRIGGER_DAMAGE base=221 sp=0.08 target=[1,0]
+effect 2  deals 181 holy damage to the attacker on its trigger
+          E_APPLY_AURA A_PROC_TRIGGER_DAMAGE base=181 sp=0.065 target=[1,0]
 effect 3  a dummy aura holding 1
           E_APPLY_AURA A_DUMMY base=1 target=[1,0]
 tooltip   Increases chance to block by $s1% for $d, and deals $s2 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. $n charges.
@@ -864,8 +864,8 @@ range     100 yd
 attrs     not a proc
 labels    26
 
-effect 1  66–73 holy damage to the enemy (at level 60, +0.429 spell power)
-          E_SCHOOL_DAMAGE base=54 ppl=2.52 variance=0.1 sp=0.429 target=[6,0]
+effect 1  54–59 holy damage to the enemy (at level 60, +0.352 spell power)
+          E_SCHOOL_DAMAGE base=44 ppl=2.07 variance=0.1 sp=0.352 target=[6,0]
 effect 2  a dummy effect to the enemy
           E_DUMMY base=0 target=[6,0]
 effect 3  a dummy effect holding 655 (at level 60)
@@ -897,8 +897,8 @@ range     100 yd
 attrs     not a proc
 labels    26
 
-effect 1  86–95 holy damage to the enemy (at level 60, +0.429 spell power)
-          E_SCHOOL_DAMAGE base=74 ppl=2.79 variance=0.09756097 sp=0.429 target=[6,0]
+effect 1  71–78 holy damage to the enemy (at level 60, +0.352 spell power)
+          E_SCHOOL_DAMAGE base=61 ppl=2.29 variance=0.09756097 sp=0.352 target=[6,0]
 effect 2  a dummy effect to the enemy
           E_DUMMY base=0 target=[6,0]
 effect 3  a dummy effect holding 929 (at level 60)
@@ -914,8 +914,8 @@ range     100 yd
 attrs     not a proc
 labels    26
 
-effect 1  111–122 holy damage to the enemy (at level 60, +0.429 spell power)
-          E_SCHOOL_DAMAGE base=96 ppl=3.42 variance=0.09756097 sp=0.429 target=[6,0]
+effect 1  91–100 holy damage to the enemy (at level 60, +0.352 spell power)
+          E_SCHOOL_DAMAGE base=79 ppl=2.8 variance=0.09756097 sp=0.352 target=[6,0]
 effect 2  a dummy effect to the enemy
           E_DUMMY base=0 target=[6,0]
 effect 3  a dummy effect holding 1196 (at level 60)
@@ -931,8 +931,8 @@ range     100 yd
 attrs     not a proc
 labels    26
 
-effect 1  140–151 holy damage to the enemy (at level 60, +0.429 spell power)
-          E_SCHOOL_DAMAGE base=123 ppl=3.69 variance=0.087591 sp=0.429 target=[6,0]
+effect 1  115–124 holy damage to the enemy (at level 60, +0.352 spell power)
+          E_SCHOOL_DAMAGE base=101 ppl=3.03 variance=0.087591 sp=0.352 target=[6,0]
 effect 2  a dummy effect to the enemy
           E_DUMMY base=0 target=[6,0]
 effect 3  a dummy effect holding 1519 (at level 60)
@@ -948,8 +948,8 @@ range     100 yd
 attrs     not a proc
 labels    26
 
-effect 1  153–168 holy damage to the enemy (at level 60, +0.429 spell power)
-          E_SCHOOL_DAMAGE base=153 ppl=3.69 variance=0.087591 sp=0.429 target=[6,0]
+effect 1  126–137 holy damage to the enemy (at level 60, +0.352 spell power)
+          E_SCHOOL_DAMAGE base=125 ppl=3.03 variance=0.087591 sp=0.352 target=[6,0]
 effect 2  a dummy effect to the enemy
           E_DUMMY base=0 target=[6,0]
 effect 3  a dummy effect holding 1691 (at level 60)
@@ -965,8 +965,8 @@ range     100 yd
 attrs     not a proc
 labels    26
 
-effect 1  32–35 holy damage to the enemy (at level 60, +0.429 spell power)
-          E_SCHOOL_DAMAGE base=23 ppl=1.71 variance=0.1 sp=0.429 target=[6,0]
+effect 1  26–29 holy damage to the enemy (at level 60, +0.352 spell power)
+          E_SCHOOL_DAMAGE base=19 ppl=1.4 variance=0.1 sp=0.352 target=[6,0]
 effect 2  a dummy effect to the enemy
           E_DUMMY base=0 target=[6,0]
 effect 3  a dummy effect holding 345 (at level 60)
@@ -982,8 +982,8 @@ range     100 yd
 attrs     not a proc
 labels    26
 
-effect 1  47–52 holy damage to the enemy (at level 60, +0.429 spell power)
-          E_SCHOOL_DAMAGE base=36.9 ppl=2.16 variance=0.1 sp=0.429 target=[6,0]
+effect 1  38–43 holy damage to the enemy (at level 60, +0.352 spell power)
+          E_SCHOOL_DAMAGE base=30 ppl=1.77 variance=0.1 sp=0.352 target=[6,0]
 effect 2  a dummy effect to the enemy
           E_DUMMY base=0 target=[6,0]
 effect 3  a dummy effect holding 468 (at level 60)
@@ -1044,8 +1044,8 @@ effect 3  SPELLMOD_EFFECT3 -100% on family 10 mask 0x0,0x0,0x0,0x40000
           E_APPLY_AURA A_ADD_PCT_MODIFIER base=-100 misc=23 family=10 mask=0x0,0x0,0x0,0x40000 target=[1,0]
 effect 4  unrecognised shape
           E_APPLY_AURA A_668 base=0 target=[1,0]
-effect 5  +33% threat
-          E_APPLY_AURA A_MOD_THREAT base=33 sp=1 misc=127 target=[1,0]
+effect 5  +80% threat
+          E_APPLY_AURA A_MOD_THREAT base=80 sp=1 misc=127 target=[1,0]
 tooltip   Increases all threat generated by $s5%, and all threat generated by your Holy attacks by an additional $s1%.  Lasts $d.
 aura      Increases all threat generated by $w5%, and all threat generated by your Holy attacks by an additional $w1%.$?$w2<0[ Reduces damage taken by $w2%.][]
 
@@ -1106,7 +1106,7 @@ refs      20231 Seal of Fury, 20183 Judgement of Fury, 20232 Judgement of Fury
 effect 1  a dummy aura holding 654 (at level 60)
           E_APPLY_AURA A_DUMMY base=486.9 ppl=27.9 sp=0.09 trigger=20231 target=[1,0]
 effect 2  unrecognised shape
-          E_NONE base=50 target=[0,0]
+          E_NONE base=100 target=[0,0]
 effect 3  a dummy aura holding 20183
           E_APPLY_AURA A_DUMMY base=20183 trigger=20231 target=[1,0]
 tooltip   Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20231s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
@@ -1122,8 +1122,8 @@ defense   melee
 range     100 yd
 labels    26
 
-effect 1  14 holy damage to the enemy (+0.1 spell power)
-          E_SCHOOL_DAMAGE base=14 sp=0.1 target=[6,0]
+effect 1  11 holy damage to the enemy (+0.082 spell power)
+          E_SCHOOL_DAMAGE base=11 sp=0.082 target=[6,0]
 tooltip   Deals additional Holy damage on melee attack.
 
 https://www.wowhead.com/forever/spell=20231
@@ -1134,8 +1134,8 @@ defense   melee
 range     100 yd
 labels    26
 
-effect 1  19 holy damage to the enemy (+0.1 spell power)
-          E_SCHOOL_DAMAGE base=19 sp=0.1 target=[6,0]
+effect 1  16 holy damage to the enemy (+0.082 spell power)
+          E_SCHOOL_DAMAGE base=16 sp=0.082 target=[6,0]
 tooltip   Deals additional Holy damage on melee attack.
 
 https://www.wowhead.com/forever/spell=20415
@@ -1146,8 +1146,8 @@ defense   melee
 range     100 yd
 labels    26
 
-effect 1  25 holy damage to the enemy (+0.1 spell power)
-          E_SCHOOL_DAMAGE base=25 sp=0.1 target=[6,0]
+effect 1  21 holy damage to the enemy (+0.082 spell power)
+          E_SCHOOL_DAMAGE base=21 sp=0.082 target=[6,0]
 tooltip   Deals additional Holy damage on melee attack.
 
 https://www.wowhead.com/forever/spell=20416
@@ -1158,8 +1158,8 @@ defense   melee
 range     100 yd
 labels    26
 
-effect 1  32 holy damage to the enemy (+0.1 spell power)
-          E_SCHOOL_DAMAGE base=32 sp=0.1 target=[6,0]
+effect 1  26 holy damage to the enemy (+0.082 spell power)
+          E_SCHOOL_DAMAGE base=26 sp=0.082 target=[6,0]
 tooltip   Deals additional Holy damage on melee attack.
 
 https://www.wowhead.com/forever/spell=20417
@@ -1170,8 +1170,8 @@ defense   melee
 range     100 yd
 labels    26
 
-effect 1  35 holy damage to the enemy (+0.1 spell power)
-          E_SCHOOL_DAMAGE base=35 sp=0.1 target=[6,0]
+effect 1  29 holy damage to the enemy (+0.082 spell power)
+          E_SCHOOL_DAMAGE base=29 sp=0.082 target=[6,0]
 tooltip   Deals additional Holy damage on melee attack.
 
 https://www.wowhead.com/forever/spell=20418
@@ -1189,7 +1189,7 @@ refs      20415 Seal of Fury, 20411 Judgement of Fury, 20232 Judgement of Fury
 effect 1  a dummy aura holding 906 (at level 60)
           E_APPLY_AURA A_DUMMY base=707 ppl=33.3 sp=0.9 trigger=20415 target=[1,0]
 effect 2  unrecognised shape
-          E_NONE base=50 target=[0,0]
+          E_NONE base=100 target=[0,0]
 effect 3  a dummy aura holding 20411
           E_APPLY_AURA A_DUMMY base=20411 trigger=20411 target=[1,0]
 tooltip   Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20415s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
@@ -1212,7 +1212,7 @@ refs      20416 Seal of Fury, 20412 Judgement of Fury, 20232 Judgement of Fury
 effect 1  a dummy aura holding 1196 (at level 60)
           E_APPLY_AURA A_DUMMY base=974 ppl=37 sp=0.09 target=[1,0]
 effect 2  unrecognised shape
-          E_NONE base=50 target=[0,0]
+          E_NONE base=100 target=[0,0]
 effect 3  a dummy aura holding 20412
           E_APPLY_AURA A_DUMMY base=20412 trigger=20416 target=[1,0]
 tooltip   Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20416s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
@@ -1235,7 +1235,7 @@ refs      20417 Seal of Fury, 20413 Judgement of Fury, 20232 Judgement of Fury
 effect 1  a dummy aura holding 1518 (at level 60)
           E_APPLY_AURA A_DUMMY base=1266 ppl=42 sp=0.09 trigger=20417 target=[1,0]
 effect 2  unrecognised shape
-          E_NONE base=50 target=[0,0]
+          E_NONE base=100 target=[0,0]
 effect 3  a dummy aura holding 20413
           E_APPLY_AURA A_DUMMY base=20413 trigger=20417 target=[1,0]
 tooltip   Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20417s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
@@ -1258,7 +1258,7 @@ refs      20418 Seal of Fury, 20414 Judgement of Fury, 20232 Judgement of Fury
 effect 1  a dummy aura holding 1691 (at level 60)
           E_APPLY_AURA A_DUMMY base=1607 ppl=42 trigger=20418 target=[1,0]
 effect 2  unrecognised shape
-          E_NONE base=50 target=[0,0]
+          E_NONE base=100 target=[0,0]
 effect 3  a dummy aura holding 20414
           E_APPLY_AURA A_DUMMY base=20414 target=[1,0]
 tooltip   Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20418s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
@@ -1274,8 +1274,8 @@ defense   melee
 range     100 yd
 labels    26
 
-effect 1  6 holy damage to the enemy (+0.1 spell power)
-          E_SCHOOL_DAMAGE base=6 sp=0.1 target=[6,0]
+effect 1  5 holy damage to the enemy (+0.082 spell power)
+          E_SCHOOL_DAMAGE base=5 sp=0.082 target=[6,0]
 tooltip   Deals additional Holy damage on melee attack.
 
 https://www.wowhead.com/forever/spell=1311647
@@ -1293,7 +1293,7 @@ refs      1311647 Seal of Fury, 1311650 Judgement of Fury, 20232 Judgement of Fu
 effect 1  a dummy aura holding 285 (at level 60)
           E_APPLY_AURA A_DUMMY base=194 ppl=15.3 sp=0.09 trigger=1311647 target=[1,0]
 effect 2  unrecognised shape
-          E_NONE base=50 target=[0,0]
+          E_NONE base=100 target=[0,0]
 effect 3  a dummy aura holding 1311650
           E_APPLY_AURA A_DUMMY base=1311650 trigger=1311647 target=[1,0]
 tooltip   Fills you with divine fury for $d, causing melee attacks to deal an additional $1311647s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.
@@ -1309,8 +1309,8 @@ defense   melee
 range     100 yd
 labels    26
 
-effect 1  9 holy damage to the enemy (+0.1 spell power)
-          E_SCHOOL_DAMAGE base=9 sp=0.1 target=[6,0]
+effect 1  7 holy damage to the enemy (+0.082 spell power)
+          E_SCHOOL_DAMAGE base=7 sp=0.082 target=[6,0]
 tooltip   Deals additional Holy damage on melee attack.
 
 https://www.wowhead.com/forever/spell=1311654
@@ -1328,7 +1328,7 @@ refs      1311654 Seal of Fury, 1311655 Judgement of Fury, 20232 Judgement of Fu
 effect 1  a dummy aura holding 441 (at level 60)
           E_APPLY_AURA A_DUMMY base=317 ppl=20.7 sp=0.09 trigger=1311654 target=[1,0]
 effect 2  unrecognised shape
-          E_NONE base=50 target=[0,0]
+          E_NONE base=100 target=[0,0]
 effect 3  a dummy aura holding 1311655
           E_APPLY_AURA A_DUMMY base=1311655 trigger=1311654 target=[1,0]
 tooltip   Fills you with divine fury for $d, causing melee attacks to inflict an additional $1311654s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.

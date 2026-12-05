@@ -1070,7 +1070,11 @@ effect 2  a dummy aura holding 2
           E_APPLY_AURA A_DUMMY base=2 target=[1,0]
 effect 3  a dummy aura holding 5
           E_APPLY_AURA A_DUMMY base=5 target=[1,0]
-tooltip   When you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by $m1%. Stacks up to $s3 times. Lasts $408505d.
+effect 4  +9% spell hit
+          E_APPLY_AURA A_MOD_SPELL_HIT_CHANCE base=9 target=[1,0]
+effect 5  a dummy aura holding 15
+          E_APPLY_AURA A_DUMMY base=15 target=[1,0]
+tooltip   Increases your chance to hit with spells by $m4% and when you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by $m1% and to increase its damage by $s5%. Stacks up to $s3 times. Lasts $408505d.
 
 https://www.wowhead.com/forever/spell=408498
 =======
@@ -1087,8 +1091,10 @@ effect 1  SPELLMOD_CASTING_TIME -20% on family 11 mask 0x1
           E_APPLY_AURA A_ADD_PCT_MODIFIER base=-20 misc=10 family=11 mask=0x1 target=[1,0]
 effect 2  SPELLMOD_COST -20% on family 11 mask 0x1
           E_APPLY_AURA A_ADD_PCT_MODIFIER base=-20 misc=14 family=11 mask=0x1 target=[1,0]
+effect 3  SPELLMOD_DAMAGE +15% on family 11 mask 0x1
+          E_APPLY_AURA A_ADD_PCT_MODIFIER base=15 family=11 mask=0x1 target=[1,0]
 tooltip   Reduces the cast time and Mana cost of your next Lightning Bolt spell.
-aura      Reduces the cast time and Mana cost of your next Lightning Bolt spell by $w1%.
+aura      Reduces the cast time and Mana cost of your next Lightning Bolt spell by $w1% and increases its damage by $w3%.
 
 https://www.wowhead.com/forever/spell=408505
 =======

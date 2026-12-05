@@ -1186,8 +1186,8 @@ range     40 yd
 attrs     not a proc
 labels    26
 
-effect 1  307–333 healing to the friendly target (+0.429 spell power)
-          E_HEAL base=320 variance=0.078947365 sp=0.429 target=[21,0]
+effect 1  369–399 healing to the friendly target (+0.429 spell power)
+          E_HEAL base=384 variance=0.078947365 sp=0.429 target=[21,0]
 tooltip   Healed for $s1.
 
 https://www.wowhead.com/forever/spell=25903
@@ -1225,8 +1225,8 @@ range     40 yd
 attrs     not a proc
 labels    26
 
-effect 1  221–239 healing to the friendly target (+0.429 spell power)
-          E_HEAL base=230 variance=0.07586207 sp=0.429 target=[21,0]
+effect 1  266–286 healing to the friendly target (+0.429 spell power)
+          E_HEAL base=276 variance=0.07586207 sp=0.429 target=[21,0]
 tooltip   Healed for $s1.
 
 https://www.wowhead.com/forever/spell=25913
@@ -1238,8 +1238,8 @@ range     40 yd
 attrs     not a proc
 labels    26
 
-effect 1  150–162 healing to the friendly target (+0.429 spell power)
-          E_HEAL base=156 variance=0.0754717 sp=0.429 target=[21,0]
+effect 1  180–194 healing to the friendly target (+0.429 spell power)
+          E_HEAL base=187 variance=0.0754717 sp=0.429 target=[21,0]
 tooltip   Healed for $s1.
 
 https://www.wowhead.com/forever/spell=25914
@@ -1275,8 +1275,8 @@ range     40 yd
 attrs     not a proc
 labels    26
 
-effect 1  110–118 healing to the friendly target (+0.429 spell power)
-          E_HEAL base=114 variance=0.0754717 sp=0.429 target=[21,0]
+effect 1  132–142 healing to the friendly target (+0.429 spell power)
+          E_HEAL base=137 variance=0.0754717 sp=0.429 target=[21,0]
 tooltip   Heals $s1 damage.
 
 https://www.wowhead.com/forever/spell=1311605
@@ -2211,12 +2211,12 @@ range     40 yd
 targets   up to 1
 labels    26
 
-effect 1  a dummy aura holding 400 every 1.5 s to the friendly target (2400 ticks, at level 60)
-          E_APPLY_AURA A_PERIODIC_DUMMY base=0 ppl=6.66667 period=1500ms target=[21,0]
-effect 2  a dummy aura holding 115 to the friendly target (at level 60)
-          E_APPLY_AURA A_DUMMY base=0 ppl=1.91667 target=[21,0]
-effect 3  a dummy aura holding 229 to the friendly target (at level 60)
-          E_APPLY_AURA A_DUMMY base=0 ppl=3.83333 target=[21,0]
+effect 1  a dummy aura holding 600 every 1.5 s to the friendly target (2400 ticks, at level 60)
+          E_APPLY_AURA A_PERIODIC_DUMMY base=0 ppl=10 period=1500ms target=[21,0]
+effect 2  a dummy aura holding 175 to the friendly target (at level 60)
+          E_APPLY_AURA A_DUMMY base=0 ppl=2.91667 target=[21,0]
+effect 3  a dummy aura holding 345 to the friendly target (at level 60)
+          E_APPLY_AURA A_DUMMY base=0 ppl=5.75 target=[21,0]
 tooltip   Swear an Oath to protect target ally for $d, increasing the healing of your Holy Light on them by up to $s1, your Flash of Light by up to $s2, and your Holy Shock by up to $s3. Only one Oath of Light may be sworn by the Paladin at any one time.
 aura      Receives increased healing from the caster's Holy Light by up to $s1, Flash of Light by up to $s2, and Holy Shock by up to $s3.
 

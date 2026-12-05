@@ -1,0 +1,2153 @@
+# druid
+--- 414644 Lacerate (Rank 3)
++++ 414644 Lacerate (Rank 3)
+@@ -1,21 +1,21 @@
+ 414644 Lacerate (Rank 3)
+ school    physical
+ defense   melee
+ mechanic  bleed
+ duration  15 s
+ gcd       1.5 s
+ cost      15 rage
+ range     5 yd
+ stance    Bear, Dire Bear
+ stack     up to 5
+ attrs     refund on miss, periodic can crit
+ labels    21
+ 
+ effect 1  10 physical damage every 3 s to the enemy (5 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=10 period=3000ms target=[6,0]
+-effect 2  a dummy effect holding 10 to the enemy
+-          E_DUMMY base=10 target=[6,0]
++effect 2  a dummy effect holding 20 to the enemy
++          E_DUMMY base=20 target=[6,0]
+ tooltip   Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
+ aura      $w1 damage every $t sec.
+ 
+ https://www.wowhead.com/forever/spell=414644
+--- 1235826 Lacerate (Rank 4)
++++ 1235826 Lacerate (Rank 4)
+@@ -1,21 +1,21 @@
+ 1235826 Lacerate (Rank 4)
+ school    physical
+ defense   melee
+ mechanic  bleed
+ duration  15 s
+ gcd       1.5 s
+ cost      15 rage
+ range     5 yd
+ stance    Bear, Dire Bear
+ stack     up to 5
+ attrs     refund on miss, periodic can crit
+ labels    21
+ 
+ effect 1  12 physical damage every 3 s to the enemy (5 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=12 period=3000ms target=[6,0]
+-effect 2  a dummy effect holding 10 to the enemy
+-          E_DUMMY base=10 target=[6,0]
++effect 2  a dummy effect holding 20 to the enemy
++          E_DUMMY base=20 target=[6,0]
+ tooltip   Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
+ aura      $w1 damage every $t sec.
+ 
+ https://www.wowhead.com/forever/spell=1235826
+--- 1235827 Lacerate (Rank 5)
++++ 1235827 Lacerate (Rank 5)
+@@ -1,21 +1,21 @@
+ 1235827 Lacerate (Rank 5)
+ school    physical
+ defense   melee
+ mechanic  bleed
+ duration  15 s
+ gcd       1.5 s
+ cost      15 rage
+ range     5 yd
+ stance    Bear, Dire Bear
+ stack     up to 5
+ attrs     refund on miss, periodic can crit
+ labels    21
+ 
+ effect 1  15 physical damage every 3 s to the enemy (5 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=15 period=3000ms target=[6,0]
+-effect 2  a dummy effect holding 10 to the enemy
+-          E_DUMMY base=10 target=[6,0]
++effect 2  a dummy effect holding 20 to the enemy
++          E_DUMMY base=20 target=[6,0]
+ tooltip   Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
+ aura      $w1 damage every $t sec.
+ 
+ https://www.wowhead.com/forever/spell=1235827
+--- 1328616 Lacerate (Rank 2)
++++ 1328616 Lacerate (Rank 2)
+@@ -1,21 +1,21 @@
+ 1328616 Lacerate (Rank 2)
+ school    physical
+ defense   melee
+ mechanic  bleed
+ duration  15 s
+ gcd       1.5 s
+ cost      15 rage
+ range     5 yd
+ stance    Bear, Dire Bear
+ stack     up to 5
+ attrs     refund on miss, periodic can crit
+ labels    21
+ 
+ effect 1  6 physical damage every 3 s to the enemy (5 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=6 period=3000ms target=[6,0]
+-effect 2  a dummy effect holding 10 to the enemy
+-          E_DUMMY base=10 target=[6,0]
++effect 2  a dummy effect holding 20 to the enemy
++          E_DUMMY base=20 target=[6,0]
+ tooltip   Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
+ aura      $w1 damage every $t sec.
+ 
+ https://www.wowhead.com/forever/spell=1328616
+--- 1328617 Lacerate (Rank 1)
++++ 1328617 Lacerate (Rank 1)
+@@ -1,21 +1,21 @@
+ 1328617 Lacerate (Rank 1)
+ school    physical
+ defense   melee
+ mechanic  bleed
+ duration  15 s
+ gcd       1.5 s
+ cost      15 rage
+ range     5 yd
+ stance    Bear, Dire Bear
+ stack     up to 5
+ attrs     refund on miss, periodic can crit
+ labels    21
+ 
+ effect 1  4 physical damage every 3 s to the enemy (5 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=4 period=3000ms target=[6,0]
+-effect 2  a dummy effect holding 10 to the enemy
+-          E_DUMMY base=10 target=[6,0]
++effect 2  a dummy effect holding 20 to the enemy
++          E_DUMMY base=20 target=[6,0]
+ tooltip   Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
+ aura      $w1 damage every $t sec.
+ 
+ https://www.wowhead.com/forever/spell=1328617
+# hunter
+--- 1317257 Strider Kick
++++ 1317257 Strider Kick
+@@ -1,21 +1,21 @@
+ 1317257 Strider Kick
+ school    physical
+ defense   melee
+ duration  3 s
+ cooldown  8 s
+ cooldown  8 s (category)
+ gcd       1.5 s
+ cost      5.81% of base mana
+ range     5 yd
+ labels    23
+ 
+ effect 1  normalised weapon damage to the enemy
+           E_NORMALIZED_WEAPON_DMG base=0 sp=1 target=[6,0]
+ effect 2  100% weapon damage to the enemy
+           E_WEAPON_PERCENT_DAMAGE base=100 sp=1 target=[6,0]
+ effect 3  +30% movement speed
+           E_APPLY_AURA A_MOD_INCREASE_SPEED base=30 sp=1 target=[1,0]
+-tooltip   A powerful kick that deals $s2% melee weapon damage and increases movement speed by $s3% for $d.
++tooltip   A powerful kick that deals $s2% melee weapon damage and increases movement speed by $s3% for $d. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot.
+ aura      Movement speed increased by $w3%.
+ 
+ https://www.wowhead.com/forever/spell=1317257
+# paladin
+--- 25903 Holy Shock (Rank 4)
++++ 25903 Holy Shock (Rank 4)
+@@ -1,12 +1,12 @@
+ 25903 Holy Shock (Rank 4)
+ school    holy
+ defense   magic
+ range     40 yd
+ attrs     not a proc
+ labels    26
+ 
+-effect 1  307–333 healing to the friendly target (+0.429 spell power)
+-          E_HEAL base=320 variance=0.078947365 sp=0.429 target=[21,0]
++effect 1  369–399 healing to the friendly target (+0.429 spell power)
++          E_HEAL base=384 variance=0.078947365 sp=0.429 target=[21,0]
+ tooltip   Healed for $s1.
+ 
+ https://www.wowhead.com/forever/spell=25903
+--- 25913 Holy Shock (Rank 3)
++++ 25913 Holy Shock (Rank 3)
+@@ -1,12 +1,12 @@
+ 25913 Holy Shock (Rank 3)
+ school    holy
+ defense   magic
+ range     40 yd
+ attrs     not a proc
+ labels    26
+ 
+-effect 1  221–239 healing to the friendly target (+0.429 spell power)
+-          E_HEAL base=230 variance=0.07586207 sp=0.429 target=[21,0]
++effect 1  266–286 healing to the friendly target (+0.429 spell power)
++          E_HEAL base=276 variance=0.07586207 sp=0.429 target=[21,0]
+ tooltip   Healed for $s1.
+ 
+ https://www.wowhead.com/forever/spell=25913
+--- 25914 Holy Shock (Rank 2)
++++ 25914 Holy Shock (Rank 2)
+@@ -1,12 +1,12 @@
+ 25914 Holy Shock (Rank 2)
+ school    holy
+ defense   magic
+ range     40 yd
+ attrs     not a proc
+ labels    26
+ 
+-effect 1  150–162 healing to the friendly target (+0.429 spell power)
+-          E_HEAL base=156 variance=0.0754717 sp=0.429 target=[21,0]
++effect 1  180–194 healing to the friendly target (+0.429 spell power)
++          E_HEAL base=187 variance=0.0754717 sp=0.429 target=[21,0]
+ tooltip   Healed for $s1.
+ 
+ https://www.wowhead.com/forever/spell=25914
+--- 1311605 Holy Shock (Rank 1)
++++ 1311605 Holy Shock (Rank 1)
+@@ -1,12 +1,12 @@
+ 1311605 Holy Shock (Rank 1)
+ school    holy
+ defense   magic
+ range     40 yd
+ attrs     not a proc
+ labels    26
+ 
+-effect 1  110–118 healing to the friendly target (+0.429 spell power)
+-          E_HEAL base=114 variance=0.0754717 sp=0.429 target=[21,0]
++effect 1  132–142 healing to the friendly target (+0.429 spell power)
++          E_HEAL base=137 variance=0.0754717 sp=0.429 target=[21,0]
+ tooltip   Heals $s1 damage.
+ 
+ https://www.wowhead.com/forever/spell=1311605
+--- 1328548 Oath of Light
++++ 1328548 Oath of Light
+@@ -1,20 +1,20 @@
+ 1328548 Oath of Light
+ school    holy
+ defense   magic
+ duration  3600 s
+ gcd       1.5 s
+ cost      8% of base mana
+ range     40 yd
+ targets   up to 1
+ labels    26
+ 
+-effect 1  a dummy aura holding 400 every 1.5 s to the friendly target (2400 ticks, at level 60)
+-          E_APPLY_AURA A_PERIODIC_DUMMY base=0 ppl=6.66667 period=1500ms target=[21,0]
+-effect 2  a dummy aura holding 115 to the friendly target (at level 60)
+-          E_APPLY_AURA A_DUMMY base=0 ppl=1.91667 target=[21,0]
+-effect 3  a dummy aura holding 229 to the friendly target (at level 60)
+-          E_APPLY_AURA A_DUMMY base=0 ppl=3.83333 target=[21,0]
++effect 1  a dummy aura holding 600 every 1.5 s to the friendly target (2400 ticks, at level 60)
++          E_APPLY_AURA A_PERIODIC_DUMMY base=0 ppl=10 period=1500ms target=[21,0]
++effect 2  a dummy aura holding 175 to the friendly target (at level 60)
++          E_APPLY_AURA A_DUMMY base=0 ppl=2.91667 target=[21,0]
++effect 3  a dummy aura holding 345 to the friendly target (at level 60)
++          E_APPLY_AURA A_DUMMY base=0 ppl=5.75 target=[21,0]
+ tooltip   Swear an Oath to protect target ally for $d, increasing the healing of your Holy Light on them by up to $s1, your Flash of Light by up to $s2, and your Holy Shock by up to $s3. Only one Oath of Light may be sworn by the Paladin at any one time.
+ aura      Receives increased healing from the caster's Holy Light by up to $s1, Flash of Light by up to $s2, and Holy Shock by up to $s3.
+ 
+ https://www.wowhead.com/forever/spell=1328548
+--- 20925 Holy Shield (Rank 1)
++++ 20925 Holy Shield (Rank 1)
+@@ -1,22 +1,22 @@
+ 20925 Holy Shield (Rank 1)
+ school    holy
+ defense   magic
+ duration  10 s
+ cooldown  10 s (category)
+ gcd       1.5 s
+ cost      100 mana
+ equip     needs a shield
+ charges   4
+ labels    26
+ proc      hears PROC_FLAG_TAKE_MELEE_SWING, PROC_FLAG_TAKE_MELEE_ABILITY, PROC_FLAG_TAKE_RANGED_ATTACK, PROC_FLAG_TAKE_RANGED_ABILITY, PROC_FLAG_TAKE_HARMFUL_SPELL; no roll, it fires whenever its condition is met
+ 
+ effect 1  +30% block chance
+           E_APPLY_AURA A_MOD_BLOCK_PERCENT base=30 target=[1,0]
+-effect 2  deals 75 holy damage to the attacker on its trigger
+-          E_APPLY_AURA A_PROC_TRIGGER_DAMAGE base=75 sp=0.08 target=[1,0]
++effect 2  deals 62 holy damage to the attacker on its trigger
++          E_APPLY_AURA A_PROC_TRIGGER_DAMAGE base=62 sp=0.065 target=[1,0]
+ effect 3  a dummy aura holding 1
+           E_APPLY_AURA A_DUMMY base=1 target=[1,0]
+ tooltip   Increases chance to block by $s1% for $d, and deals $s2 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. $n charges.
+ aura      Block chance increased by ${$m1/$m3}%. $w2 Holy damage dealt to attacker when blocked. Damage caused by Holy Shield causes 20% additional threat.$?$n>0[ $n charges.][]
+ 
+ https://www.wowhead.com/forever/spell=20925
+--- 20927 Holy Shield (Rank 2)
++++ 20927 Holy Shield (Rank 2)
+@@ -1,22 +1,22 @@
+ 20927 Holy Shield (Rank 2)
+ school    holy
+ defense   magic
+ duration  10 s
+ cooldown  10 s (category)
+ gcd       1.5 s
+ cost      150 mana
+ equip     needs a shield
+ charges   4
+ labels    26
+ proc      hears PROC_FLAG_TAKE_MELEE_SWING, PROC_FLAG_TAKE_MELEE_ABILITY, PROC_FLAG_TAKE_RANGED_ATTACK, PROC_FLAG_TAKE_RANGED_ABILITY, PROC_FLAG_TAKE_HARMFUL_SPELL; no roll, it fires whenever its condition is met
+ 
+ effect 1  +30% block chance
+           E_APPLY_AURA A_MOD_BLOCK_PERCENT base=30 target=[1,0]
+-effect 2  deals 110 holy damage to the attacker on its trigger
+-          E_APPLY_AURA A_PROC_TRIGGER_DAMAGE base=110 sp=0.08 target=[1,0]
++effect 2  deals 90 holy damage to the attacker on its trigger
++          E_APPLY_AURA A_PROC_TRIGGER_DAMAGE base=90 sp=0.065 target=[1,0]
+ effect 3  a dummy aura holding 1
+           E_APPLY_AURA A_DUMMY base=1 target=[1,0]
+ tooltip   Increases chance to block by $s1% for $d, and deals $s2 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat.
+ aura      Block chance increased by ${$m1/$m3}%. $w2 Holy damage dealt to attacker when blocked. Damage caused by Holy Shield causes 20% additional threat.$?$n>0[ $n charges.][]
+ 
+ https://www.wowhead.com/forever/spell=20927
+--- 20928 Holy Shield (Rank 3)
++++ 20928 Holy Shield (Rank 3)
+@@ -1,22 +1,22 @@
+ 20928 Holy Shield (Rank 3)
+ school    holy
+ defense   magic
+ duration  10 s
+ cooldown  10 s (category)
+ gcd       1.5 s
+ cost      195 mana
+ equip     needs a shield
+ charges   4
+ labels    26
+ proc      hears PROC_FLAG_TAKE_MELEE_SWING, PROC_FLAG_TAKE_MELEE_ABILITY, PROC_FLAG_TAKE_RANGED_ATTACK, PROC_FLAG_TAKE_RANGED_ABILITY, PROC_FLAG_TAKE_HARMFUL_SPELL; no roll, it fires whenever its condition is met
+ 
+ effect 1  +30% block chance
+           E_APPLY_AURA A_MOD_BLOCK_PERCENT base=30 target=[1,0]
+-effect 2  deals 153 holy damage to the attacker on its trigger
+-          E_APPLY_AURA A_PROC_TRIGGER_DAMAGE base=153 sp=0.08 target=[1,0]
++effect 2  deals 125 holy damage to the attacker on its trigger
++          E_APPLY_AURA A_PROC_TRIGGER_DAMAGE base=125 sp=0.065 target=[1,0]
+ effect 3  a dummy aura holding 1
+           E_APPLY_AURA A_DUMMY base=1 target=[1,0]
+ tooltip   Increases chance to block by $s1% for $d, and deals $s2 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat.
+ aura      Block chance increased by ${$m1/$m3}%. $w2 Holy damage dealt to attacker when blocked. Damage caused by Holy Shield causes 20% additional threat.$?$n>0[ $n charges.][]
+ 
+ https://www.wowhead.com/forever/spell=20928
+--- 456544 Holy Shield
++++ 456544 Holy Shield
+@@ -1,10 +1,10 @@
+ 456544 Holy Shield
+ school    holy
+ defense   magic
+ range     100 yd
+ labels    26
+ 
+-effect 1  0 holy damage to the enemy (+0.08 spell power)
+-          E_SCHOOL_DAMAGE base=0 sp=0.08 target=[6,0]
++effect 1  0 holy damage to the enemy (+0.065 spell power)
++          E_SCHOOL_DAMAGE base=0 sp=0.065 target=[6,0]
+ 
+ https://www.wowhead.com/forever/spell=456544
+--- 1239570 Holy Shield (Rank 4)
++++ 1239570 Holy Shield (Rank 4)
+@@ -1,22 +1,22 @@
+ 1239570 Holy Shield (Rank 4)
+ school    holy
+ defense   magic
+ duration  10 s
+ cooldown  10 s (category)
+ gcd       1.5 s
+ cost      240 mana
+ equip     needs a shield
+ charges   4
+ labels    26
+ proc      hears PROC_FLAG_TAKE_MELEE_SWING, PROC_FLAG_TAKE_MELEE_ABILITY, PROC_FLAG_TAKE_RANGED_ATTACK, PROC_FLAG_TAKE_RANGED_ABILITY, PROC_FLAG_TAKE_HARMFUL_SPELL; no roll, it fires whenever its condition is met
+ 
+ effect 1  +30% block chance
+           E_APPLY_AURA A_MOD_BLOCK_PERCENT base=30 target=[1,0]
+-effect 2  deals 221 holy damage to the attacker on its trigger
+-          E_APPLY_AURA A_PROC_TRIGGER_DAMAGE base=221 sp=0.08 target=[1,0]
++effect 2  deals 181 holy damage to the attacker on its trigger
++          E_APPLY_AURA A_PROC_TRIGGER_DAMAGE base=181 sp=0.065 target=[1,0]
+ effect 3  a dummy aura holding 1
+           E_APPLY_AURA A_DUMMY base=1 target=[1,0]
+ tooltip   Increases chance to block by $s1% for $d, and deals $s2 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. $n charges.
+ aura      Block chance increased by ${$m1/$m3}%. $w2 Holy damage dealt to attacker when blocked. Damage caused by Holy Shield causes 20% additional threat.$?$n>0[ $n charges.][]
+ 
+ https://www.wowhead.com/forever/spell=1239570
+--- 20183 Judgement of Fury (Rank 3)
++++ 20183 Judgement of Fury (Rank 3)
+@@ -1,16 +1,16 @@
+ 20183 Judgement of Fury (Rank 3)
+ school    holy
+ defense   ranged
+ range     100 yd
+ attrs     not a proc
+ labels    26
+ 
+-effect 1  66–73 holy damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=54 ppl=2.52 variance=0.1 sp=0.429 target=[6,0]
++effect 1  54–59 holy damage to the enemy (at level 60, +0.352 spell power)
++          E_SCHOOL_DAMAGE base=44 ppl=2.07 variance=0.1 sp=0.352 target=[6,0]
+ effect 2  a dummy effect to the enemy
+           E_DUMMY base=0 target=[6,0]
+ effect 3  a dummy effect holding 655 (at level 60)
+           E_DUMMY base=487 ppl=28 sp=0.18 target=[0,0]
+ tooltip   Judge the target, dealing Holy damage.
+ 
+ https://www.wowhead.com/forever/spell=20183
+--- 20411 Judgement of Fury (Rank 4)
++++ 20411 Judgement of Fury (Rank 4)
+@@ -1,16 +1,16 @@
+ 20411 Judgement of Fury (Rank 4)
+ school    holy
+ defense   ranged
+ range     100 yd
+ attrs     not a proc
+ labels    26
+ 
+-effect 1  86–95 holy damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=74 ppl=2.79 variance=0.09756097 sp=0.429 target=[6,0]
++effect 1  71–78 holy damage to the enemy (at level 60, +0.352 spell power)
++          E_SCHOOL_DAMAGE base=61 ppl=2.29 variance=0.09756097 sp=0.352 target=[6,0]
+ effect 2  a dummy effect to the enemy
+           E_DUMMY base=0 target=[6,0]
+ effect 3  a dummy effect holding 929 (at level 60)
+           E_DUMMY base=707 ppl=37 sp=0.2 target=[0,0]
+ tooltip   Judge the target, dealing Holy damage.
+ 
+ https://www.wowhead.com/forever/spell=20411
+--- 20412 Judgement of Fury (Rank 5)
++++ 20412 Judgement of Fury (Rank 5)
+@@ -1,16 +1,16 @@
+ 20412 Judgement of Fury (Rank 5)
+ school    holy
+ defense   ranged
+ range     100 yd
+ attrs     not a proc
+ labels    26
+ 
+-effect 1  111–122 holy damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=96 ppl=3.42 variance=0.09756097 sp=0.429 target=[6,0]
++effect 1  91–100 holy damage to the enemy (at level 60, +0.352 spell power)
++          E_SCHOOL_DAMAGE base=79 ppl=2.8 variance=0.09756097 sp=0.352 target=[6,0]
+ effect 2  a dummy effect to the enemy
+           E_DUMMY base=0 target=[6,0]
+ effect 3  a dummy effect holding 1196 (at level 60)
+           E_DUMMY base=974 ppl=37 sp=0.18 target=[0,0]
+ tooltip   Judge the target, dealing Holy damage.
+ 
+ https://www.wowhead.com/forever/spell=20412
+--- 20413 Judgement of Fury (Rank 6)
++++ 20413 Judgement of Fury (Rank 6)
+@@ -1,16 +1,16 @@
+ 20413 Judgement of Fury (Rank 6)
+ school    holy
+ defense   ranged
+ range     100 yd
+ attrs     not a proc
+ labels    26
+ 
+-effect 1  140–151 holy damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=123 ppl=3.69 variance=0.087591 sp=0.429 target=[6,0]
++effect 1  115–124 holy damage to the enemy (at level 60, +0.352 spell power)
++          E_SCHOOL_DAMAGE base=101 ppl=3.03 variance=0.087591 sp=0.352 target=[6,0]
+ effect 2  a dummy effect to the enemy
+           E_DUMMY base=0 target=[6,0]
+ effect 3  a dummy effect holding 1519 (at level 60)
+           E_DUMMY base=1266 ppl=42.3 sp=0.18 target=[0,0]
+ tooltip   Judge the target, dealing Holy damage.
+ 
+ https://www.wowhead.com/forever/spell=20413
+--- 20414 Judgement of Fury (Rank 7)
++++ 20414 Judgement of Fury (Rank 7)
+@@ -1,16 +1,16 @@
+ 20414 Judgement of Fury (Rank 7)
+ school    holy
+ defense   ranged
+ range     100 yd
+ attrs     not a proc
+ labels    26
+ 
+-effect 1  153–168 holy damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=153 ppl=3.69 variance=0.087591 sp=0.429 target=[6,0]
++effect 1  126–137 holy damage to the enemy (at level 60, +0.352 spell power)
++          E_SCHOOL_DAMAGE base=125 ppl=3.03 variance=0.087591 sp=0.352 target=[6,0]
+ effect 2  a dummy effect to the enemy
+           E_DUMMY base=0 target=[6,0]
+ effect 3  a dummy effect holding 1691 (at level 60)
+           E_DUMMY base=1607 ppl=42.3 sp=0.18 target=[0,0]
+ tooltip   Judge the target, dealing Holy damage.
+ 
+ https://www.wowhead.com/forever/spell=20414
+--- 1311650 Judgement of Fury (Rank 1)
++++ 1311650 Judgement of Fury (Rank 1)
+@@ -1,16 +1,16 @@
+ 1311650 Judgement of Fury (Rank 1)
+ school    holy
+ defense   ranged
+ range     100 yd
+ attrs     not a proc
+ labels    26
+ 
+-effect 1  32–35 holy damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=23 ppl=1.71 variance=0.1 sp=0.429 target=[6,0]
++effect 1  26–29 holy damage to the enemy (at level 60, +0.352 spell power)
++          E_SCHOOL_DAMAGE base=19 ppl=1.4 variance=0.1 sp=0.352 target=[6,0]
+ effect 2  a dummy effect to the enemy
+           E_DUMMY base=0 target=[6,0]
+ effect 3  a dummy effect holding 345 (at level 60)
+           E_DUMMY base=194.4 ppl=25.2 sp=0.1125 target=[0,0]
+ tooltip   Judge the target, dealing Holy damage.
+ 
+ https://www.wowhead.com/forever/spell=1311650
+--- 1311655 Judgement of Fury (Rank 2)
++++ 1311655 Judgement of Fury (Rank 2)
+@@ -1,16 +1,16 @@
+ 1311655 Judgement of Fury (Rank 2)
+ school    holy
+ defense   ranged
+ range     100 yd
+ attrs     not a proc
+ labels    26
+ 
+-effect 1  47–52 holy damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=36.9 ppl=2.16 variance=0.1 sp=0.429 target=[6,0]
++effect 1  38–43 holy damage to the enemy (at level 60, +0.352 spell power)
++          E_SCHOOL_DAMAGE base=30 ppl=1.77 variance=0.1 sp=0.352 target=[6,0]
+ effect 2  a dummy effect to the enemy
+           E_DUMMY base=0 target=[6,0]
+ effect 3  a dummy effect holding 468 (at level 60)
+           E_DUMMY base=316.8 ppl=25.2 sp=0.1125 target=[0,0]
+ tooltip   Judge the target, dealing Holy damage.
+ 
+ https://www.wowhead.com/forever/spell=1311655
+--- 25780 Righteous Fury
++++ 25780 Righteous Fury
+@@ -1,22 +1,22 @@
+ 25780 Righteous Fury
+ school    holy
+ defense   magic
+ duration  1800 s
+ gcd       1.5 s
+ cost      30% of base mana
+ labels    26
+ 
+ effect 1  +90% threat
+           E_APPLY_AURA A_MOD_THREAT base=90 sp=1 misc=2 target=[1,0]
+ effect 2  +0% every school damage taken
+           E_APPLY_AURA A_MOD_DAMAGE_PERCENT_TAKEN base=0 sp=1 misc=127 target=[1,0]
+ effect 3  SPELLMOD_EFFECT3 -100% on family 10 mask 0x0,0x0,0x0,0x40000
+           E_APPLY_AURA A_ADD_PCT_MODIFIER base=-100 misc=23 family=10 mask=0x0,0x0,0x0,0x40000 target=[1,0]
+ effect 4  unrecognised shape
+           E_APPLY_AURA A_668 base=0 target=[1,0]
+-effect 5  +33% threat
+-          E_APPLY_AURA A_MOD_THREAT base=33 sp=1 misc=127 target=[1,0]
++effect 5  +80% threat
++          E_APPLY_AURA A_MOD_THREAT base=80 sp=1 misc=127 target=[1,0]
+ tooltip   Increases all threat generated by $s5%, and all threat generated by your Holy attacks by an additional $s1%.  Lasts $d.
+ aura      Increases all threat generated by $w5%, and all threat generated by your Holy attacks by an additional $w1%.$?$w2<0[ Reduces damage taken by $w2%.][]
+ 
+ https://www.wowhead.com/forever/spell=25780
+--- 20163 Seal of Fury (Rank 3)
++++ 20163 Seal of Fury (Rank 3)
+@@ -1,22 +1,22 @@
+ 20163 Seal of Fury (Rank 3)
+ school    holy
+ defense   magic
+ duration  30 s
+ gcd       1.5 s
+ cost      90 mana
+ labels    26, 1203
+ proc      hears PROC_FLAG_DEAL_MELEE_SWING; no roll, it fires whenever its condition is met
+ refs      20231 Seal of Fury, 20183 Judgement of Fury, 20232 Judgement of Fury
+ 
+ effect 1  a dummy aura holding 654 (at level 60)
+           E_APPLY_AURA A_DUMMY base=486.9 ppl=27.9 sp=0.09 trigger=20231 target=[1,0]
+ effect 2  unrecognised shape
+-          E_NONE base=50 target=[0,0]
++          E_NONE base=100 target=[0,0]
+ effect 3  a dummy aura holding 20183
+           E_APPLY_AURA A_DUMMY base=20183 trigger=20231 target=[1,0]
+ tooltip   Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20231s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
+ 
+           Unleashing this Seal's energy inflicts $20183s1 Holy damage to an enemy and taunts the target to attack you for $20232d.
+ aura      Melee attacks cause an additional $20231s1 Holy damage.
+ 
+ https://www.wowhead.com/forever/spell=20163
+--- 20231 Seal of Fury (Rank 3)
++++ 20231 Seal of Fury (Rank 3)
+@@ -1,11 +1,11 @@
+ 20231 Seal of Fury (Rank 3)
+ school    holy
+ defense   melee
+ range     100 yd
+ labels    26
+ 
+-effect 1  14 holy damage to the enemy (+0.1 spell power)
+-          E_SCHOOL_DAMAGE base=14 sp=0.1 target=[6,0]
++effect 1  11 holy damage to the enemy (+0.082 spell power)
++          E_SCHOOL_DAMAGE base=11 sp=0.082 target=[6,0]
+ tooltip   Deals additional Holy damage on melee attack.
+ 
+ https://www.wowhead.com/forever/spell=20231
+--- 20415 Seal of Fury (Rank 4)
++++ 20415 Seal of Fury (Rank 4)
+@@ -1,11 +1,11 @@
+ 20415 Seal of Fury (Rank 4)
+ school    holy
+ defense   melee
+ range     100 yd
+ labels    26
+ 
+-effect 1  19 holy damage to the enemy (+0.1 spell power)
+-          E_SCHOOL_DAMAGE base=19 sp=0.1 target=[6,0]
++effect 1  16 holy damage to the enemy (+0.082 spell power)
++          E_SCHOOL_DAMAGE base=16 sp=0.082 target=[6,0]
+ tooltip   Deals additional Holy damage on melee attack.
+ 
+ https://www.wowhead.com/forever/spell=20415
+--- 20416 Seal of Fury (Rank 5)
++++ 20416 Seal of Fury (Rank 5)
+@@ -1,11 +1,11 @@
+ 20416 Seal of Fury (Rank 5)
+ school    holy
+ defense   melee
+ range     100 yd
+ labels    26
+ 
+-effect 1  25 holy damage to the enemy (+0.1 spell power)
+-          E_SCHOOL_DAMAGE base=25 sp=0.1 target=[6,0]
++effect 1  21 holy damage to the enemy (+0.082 spell power)
++          E_SCHOOL_DAMAGE base=21 sp=0.082 target=[6,0]
+ tooltip   Deals additional Holy damage on melee attack.
+ 
+ https://www.wowhead.com/forever/spell=20416
+--- 20417 Seal of Fury (Rank 6)
++++ 20417 Seal of Fury (Rank 6)
+@@ -1,11 +1,11 @@
+ 20417 Seal of Fury (Rank 6)
+ school    holy
+ defense   melee
+ range     100 yd
+ labels    26
+ 
+-effect 1  32 holy damage to the enemy (+0.1 spell power)
+-          E_SCHOOL_DAMAGE base=32 sp=0.1 target=[6,0]
++effect 1  26 holy damage to the enemy (+0.082 spell power)
++          E_SCHOOL_DAMAGE base=26 sp=0.082 target=[6,0]
+ tooltip   Deals additional Holy damage on melee attack.
+ 
+ https://www.wowhead.com/forever/spell=20417
+--- 20418 Seal of Fury (Rank 7)
++++ 20418 Seal of Fury (Rank 7)
+@@ -1,11 +1,11 @@
+ 20418 Seal of Fury (Rank 7)
+ school    holy
+ defense   melee
+ range     100 yd
+ labels    26
+ 
+-effect 1  35 holy damage to the enemy (+0.1 spell power)
+-          E_SCHOOL_DAMAGE base=35 sp=0.1 target=[6,0]
++effect 1  29 holy damage to the enemy (+0.082 spell power)
++          E_SCHOOL_DAMAGE base=29 sp=0.082 target=[6,0]
+ tooltip   Deals additional Holy damage on melee attack.
+ 
+ https://www.wowhead.com/forever/spell=20418
+--- 20419 Seal of Fury (Rank 4)
++++ 20419 Seal of Fury (Rank 4)
+@@ -1,22 +1,22 @@
+ 20419 Seal of Fury (Rank 4)
+ school    holy
+ defense   magic
+ duration  30 s
+ gcd       1.5 s
+ cost      120 mana
+ labels    26, 1203
+ proc      hears PROC_FLAG_DEAL_MELEE_SWING; no roll, it fires whenever its condition is met
+ refs      20415 Seal of Fury, 20411 Judgement of Fury, 20232 Judgement of Fury
+ 
+ effect 1  a dummy aura holding 906 (at level 60)
+           E_APPLY_AURA A_DUMMY base=707 ppl=33.3 sp=0.9 trigger=20415 target=[1,0]
+ effect 2  unrecognised shape
+-          E_NONE base=50 target=[0,0]
++          E_NONE base=100 target=[0,0]
+ effect 3  a dummy aura holding 20411
+           E_APPLY_AURA A_DUMMY base=20411 trigger=20411 target=[1,0]
+ tooltip   Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20415s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
+ 
+           Unleashing this Seal's energy inflicts $20411s1 Holy damage to an enemy and taunts the target to attack you for $20232d.
+ aura      Melee attacks cause an additional $20415s1 Holy damage.
+ 
+ https://www.wowhead.com/forever/spell=20419
+--- 20421 Seal of Fury (Rank 5)
++++ 20421 Seal of Fury (Rank 5)
+@@ -1,22 +1,22 @@
+ 20421 Seal of Fury (Rank 5)
+ school    holy
+ defense   magic
+ duration  30 s
+ gcd       1.5 s
+ cost      140 mana
+ labels    26, 1203
+ proc      hears PROC_FLAG_DEAL_MELEE_SWING; no roll, it fires whenever its condition is met
+ refs      20416 Seal of Fury, 20412 Judgement of Fury, 20232 Judgement of Fury
+ 
+ effect 1  a dummy aura holding 1196 (at level 60)
+           E_APPLY_AURA A_DUMMY base=974 ppl=37 sp=0.09 target=[1,0]
+ effect 2  unrecognised shape
+-          E_NONE base=50 target=[0,0]
++          E_NONE base=100 target=[0,0]
+ effect 3  a dummy aura holding 20412
+           E_APPLY_AURA A_DUMMY base=20412 trigger=20416 target=[1,0]
+ tooltip   Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20416s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
+ 
+           Unleashing this Seal's energy inflicts $20412s1 Holy damage to an enemy and taunts the target to attack you for $20232d.
+ aura      Melee attacks cause an additional $20416s1 Holy damage.
+ 
+ https://www.wowhead.com/forever/spell=20421
+--- 20422 Seal of Fury (Rank 6)
++++ 20422 Seal of Fury (Rank 6)
+@@ -1,22 +1,22 @@
+ 20422 Seal of Fury (Rank 6)
+ school    holy
+ defense   magic
+ duration  30 s
+ gcd       1.5 s
+ cost      170 mana
+ labels    26, 1203
+ proc      hears PROC_FLAG_DEAL_MELEE_SWING; no roll, it fires whenever its condition is met
+ refs      20417 Seal of Fury, 20413 Judgement of Fury, 20232 Judgement of Fury
+ 
+ effect 1  a dummy aura holding 1518 (at level 60)
+           E_APPLY_AURA A_DUMMY base=1266 ppl=42 sp=0.09 trigger=20417 target=[1,0]
+ effect 2  unrecognised shape
+-          E_NONE base=50 target=[0,0]
++          E_NONE base=100 target=[0,0]
+ effect 3  a dummy aura holding 20413
+           E_APPLY_AURA A_DUMMY base=20413 trigger=20417 target=[1,0]
+ tooltip   Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20417s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
+ 
+           Unleashing this Seal's energy inflicts $20413s1 Holy damage to an enemy and taunts the target to attack you for $20232d.
+ aura      Melee attacks cause an additional $20417s1 Holy damage.
+ 
+ https://www.wowhead.com/forever/spell=20422
+--- 20423 Seal of Fury (Rank 7)
++++ 20423 Seal of Fury (Rank 7)
+@@ -1,22 +1,22 @@
+ 20423 Seal of Fury (Rank 7)
+ school    holy
+ defense   magic
+ duration  30 s
+ gcd       1.5 s
+ cost      200 mana
+ labels    26, 1203
+ proc      hears PROC_FLAG_DEAL_MELEE_SWING; no roll, it fires whenever its condition is met
+ refs      20418 Seal of Fury, 20414 Judgement of Fury, 20232 Judgement of Fury
+ 
+ effect 1  a dummy aura holding 1691 (at level 60)
+           E_APPLY_AURA A_DUMMY base=1607 ppl=42 trigger=20418 target=[1,0]
+ effect 2  unrecognised shape
+-          E_NONE base=50 target=[0,0]
++          E_NONE base=100 target=[0,0]
+ effect 3  a dummy aura holding 20414
+           E_APPLY_AURA A_DUMMY base=20414 target=[1,0]
+ tooltip   Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20418s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
+ 
+           Unleashing this Seal's energy inflicts $20414s1 Holy damage to an enemy and taunts the target to attack you for $20232d.
+ aura      Melee attacks cause an additional $20418s1 Holy damage.
+ 
+ https://www.wowhead.com/forever/spell=20423
+--- 1311647 Seal of Fury (Rank 1)
++++ 1311647 Seal of Fury (Rank 1)
+@@ -1,11 +1,11 @@
+ 1311647 Seal of Fury (Rank 1)
+ school    holy
+ defense   melee
+ range     100 yd
+ labels    26
+ 
+-effect 1  6 holy damage to the enemy (+0.1 spell power)
+-          E_SCHOOL_DAMAGE base=6 sp=0.1 target=[6,0]
++effect 1  5 holy damage to the enemy (+0.082 spell power)
++          E_SCHOOL_DAMAGE base=5 sp=0.082 target=[6,0]
+ tooltip   Deals additional Holy damage on melee attack.
+ 
+ https://www.wowhead.com/forever/spell=1311647
+--- 1311649 Seal of Fury (Rank 1)
++++ 1311649 Seal of Fury (Rank 1)
+@@ -1,22 +1,22 @@
+ 1311649 Seal of Fury (Rank 1)
+ school    holy
+ defense   magic
+ duration  30 s
+ gcd       1.5 s
+ cost      40 mana
+ labels    26, 1203
+ proc      hears PROC_FLAG_DEAL_MELEE_SWING; no roll, it fires whenever its condition is met
+ refs      1311647 Seal of Fury, 1311650 Judgement of Fury, 20232 Judgement of Fury
+ 
+ effect 1  a dummy aura holding 285 (at level 60)
+           E_APPLY_AURA A_DUMMY base=194 ppl=15.3 sp=0.09 trigger=1311647 target=[1,0]
+ effect 2  unrecognised shape
+-          E_NONE base=50 target=[0,0]
++          E_NONE base=100 target=[0,0]
+ effect 3  a dummy aura holding 1311650
+           E_APPLY_AURA A_DUMMY base=1311650 trigger=1311647 target=[1,0]
+ tooltip   Fills you with divine fury for $d, causing melee attacks to deal an additional $1311647s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.
+ 
+           Unleashing this Seal's energy inflicts $1311650s1 Holy damage to an enemy and taunts the target to attack you for $20232d.
+ aura      Melee attacks inflict an additional $1311647s1 Holy damage.
+ 
+ https://www.wowhead.com/forever/spell=1311649
+--- 1311654 Seal of Fury (Rank 2)
++++ 1311654 Seal of Fury (Rank 2)
+@@ -1,11 +1,11 @@
+ 1311654 Seal of Fury (Rank 2)
+ school    holy
+ defense   melee
+ range     100 yd
+ labels    26
+ 
+-effect 1  9 holy damage to the enemy (+0.1 spell power)
+-          E_SCHOOL_DAMAGE base=9 sp=0.1 target=[6,0]
++effect 1  7 holy damage to the enemy (+0.082 spell power)
++          E_SCHOOL_DAMAGE base=7 sp=0.082 target=[6,0]
+ tooltip   Deals additional Holy damage on melee attack.
+ 
+ https://www.wowhead.com/forever/spell=1311654
+--- 1311656 Seal of Fury (Rank 2)
++++ 1311656 Seal of Fury (Rank 2)
+@@ -1,22 +1,22 @@
+ 1311656 Seal of Fury (Rank 2)
+ school    holy
+ defense   magic
+ duration  30 s
+ gcd       1.5 s
+ cost      60 mana
+ labels    26, 1203
+ proc      hears PROC_FLAG_DEAL_MELEE_SWING; no roll, it fires whenever its condition is met
+ refs      1311654 Seal of Fury, 1311655 Judgement of Fury, 20232 Judgement of Fury
+ 
+ effect 1  a dummy aura holding 441 (at level 60)
+           E_APPLY_AURA A_DUMMY base=317 ppl=20.7 sp=0.09 trigger=1311654 target=[1,0]
+ effect 2  unrecognised shape
+-          E_NONE base=50 target=[0,0]
++          E_NONE base=100 target=[0,0]
+ effect 3  a dummy aura holding 1311655
+           E_APPLY_AURA A_DUMMY base=1311655 trigger=1311654 target=[1,0]
+ tooltip   Fills you with divine fury for $d, causing melee attacks to inflict an additional $1311654s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.
+ 
+           Unleashing this Seal's energy inflicts $1311655s1 Holy damage to an enemy and taunts the target to attack you for $20232d.
+ aura      Melee attacks inflict an additional $1311654s1 Holy damage.
+ 
+ https://www.wowhead.com/forever/spell=1311656
+# priest
+--- 15258 Shadow Weaving
++++ 15258 Shadow Weaving
+@@ -1,13 +1,13 @@
+ 15258 Shadow Weaving
+ school    shadow
+ defense   magic
+ duration  15 s
+ range     100 yd
+ stack     up to 5
+ labels    18
+ 
+ effect 1  unrecognised shape
+-          E_APPLY_AURA A_MOD_SCHOOL_MASK_DAMAGE_FROM_CASTER base=2 misc=32 target=[6,0]
++          E_APPLY_AURA A_MOD_SCHOOL_MASK_DAMAGE_FROM_CASTER base=3 misc=32 target=[6,0]
+ aura      Taking $w1% increased Shadow damage from the caster.
+ 
+ https://www.wowhead.com/forever/spell=15258
+# rogue
+--- 1329285 Boot Knife
++++ 1329285 Boot Knife
+@@ -0,0 +1,17 @@
++1329285 Boot Knife
++school    physical
++duration  10 s
++range     50000 yd
++charges   1
++labels    20
++proc      hears PROC_FLAG_DEAL_MELEE_ABILITY, PROC_FLAG_DEAL_HELPFUL_ABILITY, PROC_FLAG_DEAL_HARMFUL_ABILITY; no roll, it fires whenever its condition is met
++
++effect 1  restores 2 combo points to the caster
++          E_ENERGIZE base=2 misc=4 target=[1,0]
++effect 2  a dummy effect to the enemy
++          E_DUMMY base=0 target=[6,0]
++effect 3  SPELLMOD_COST -10 (-1 on a rage bar) on family 8 mask 0x3e0000,0x0,0x4
++          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-10 misc=14 family=8 mask=0x3e0000,0x0,0x4 target=[1,0]
++aura      Energy cost of next Finishing Move reduced by $w3.
++
++https://www.wowhead.com/forever/spell=1329285
+--- 2098 Eviscerate (Rank 1)
++++ 2098 Eviscerate (Rank 1)
+@@ -1,26 +1,26 @@
+ 2098 Eviscerate (Rank 1)
+ school    physical
+ defense   melee
+ gcd       1 s
+ cost      35 energy
+ cost      1 combo points
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss
+ labels    20
+ 
+ effect 1  1–5 physical damage to the enemy
+-          E_SCHOOL_DAMAGE base=3 variance=1.3333334 sp=1 perResource=5 target=[6,0]
++          E_SCHOOL_DAMAGE base=3 variance=1.3333334 sp=1 perResource=6 target=[6,0]
+ effect 2  a dummy effect to the caster
+           E_DUMMY base=0 target=[1,0]
+ tooltip   Finishing move that causes damage per combo point, increased by Attack Power:
+              1 point  : ${$m1+(1*$b1*$<mult>)}-${$M1+(1*$b1*$<mult>)} damage
+              2 points: ${$m1+(2*$b1*$<mult>)}-${$M1+(2*$b1*$<mult>)} damage
+              3 points: ${$m1+(3*$b1*$<mult>)}-${$M1+(3*$b1*$<mult>)} damage
+              4 points: ${$m1+(4*$b1*$<mult>)}-${$M1+(4*$b1*$<mult>)} damage
+              5 points: ${$m1+(5*$b1*$<mult>)}-${$M1+(5*$b1*$<mult>)} damage
+ vars      $impE=$?s14162[${$14162m1/100+1}][${1}]
+           $agg=$?s18427[${$18427m1/100+1}][${1}]
+           $mult=${$<impE>*$<agg>}
+ 
+ https://www.wowhead.com/forever/spell=2098
+--- 6760 Eviscerate (Rank 2)
++++ 6760 Eviscerate (Rank 2)
+@@ -1,26 +1,26 @@
+ 6760 Eviscerate (Rank 2)
+ school    physical
+ defense   melee
+ gcd       1 s
+ cost      35 energy
+ cost      1 combo points
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss
+ labels    20
+ 
+-effect 1  3–11 physical damage to the enemy
+-          E_SCHOOL_DAMAGE base=7 variance=1.1428572 sp=1 perResource=11 target=[6,0]
++effect 1  3–13 physical damage to the enemy
++          E_SCHOOL_DAMAGE base=8 variance=1.1428572 sp=1 perResource=12 target=[6,0]
+ effect 2  a dummy effect to the caster
+           E_DUMMY base=0 target=[1,0]
+ tooltip   Finishing move that causes damage per combo point, increased by Attack Power:
+              1 point  : ${$m1+(1*$b1*$<mult>)}-${$M1+(1*$b1*$<mult>)} damage
+              2 points: ${$m1+(2*$b1*$<mult>)}-${$M1+(2*$b1*$<mult>)} damage
+              3 points: ${$m1+(3*$b1*$<mult>)}-${$M1+(3*$b1*$<mult>)} damage
+              4 points: ${$m1+(4*$b1*$<mult>)}-${$M1+(4*$b1*$<mult>)} damage
+              5 points: ${$m1+(5*$b1*$<mult>)}-${$M1+(5*$b1*$<mult>)} damage
+ vars      $impE=$?s14162[${$14162m1/100+1}][${1}]
+           $agg=$?s18427[${$18427m1/100+1}][${1}]
+           $mult=${$<impE>*$<agg>}
+ 
+ https://www.wowhead.com/forever/spell=6760
+--- 6761 Eviscerate (Rank 3)
++++ 6761 Eviscerate (Rank 3)
+@@ -1,26 +1,26 @@
+ 6761 Eviscerate (Rank 3)
+ school    physical
+ defense   melee
+ gcd       1 s
+ cost      35 energy
+ cost      1 combo points
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss
+ labels    20
+ 
+-effect 1  6–20 physical damage to the enemy
+-          E_SCHOOL_DAMAGE base=13 variance=1.0769231 sp=1 perResource=19 target=[6,0]
++effect 1  6–22 physical damage to the enemy
++          E_SCHOOL_DAMAGE base=14 variance=1.0769231 sp=1 perResource=21 target=[6,0]
+ effect 2  a dummy effect to the caster
+           E_DUMMY base=0 target=[1,0]
+ tooltip   Finishing move that causes damage per combo point, increased by Attack Power:
+              1 point  : ${$m1+(1*$b1*$<mult>)}-${$M1+(1*$b1*$<mult>)} damage
+              2 points: ${$m1+(2*$b1*$<mult>)}-${$M1+(2*$b1*$<mult>)} damage
+              3 points: ${$m1+(3*$b1*$<mult>)}-${$M1+(3*$b1*$<mult>)} damage
+              4 points: ${$m1+(4*$b1*$<mult>)}-${$M1+(4*$b1*$<mult>)} damage
+              5 points: ${$m1+(5*$b1*$<mult>)}-${$M1+(5*$b1*$<mult>)} damage
+ vars      $impE=$?s14162[${$14162m1/100+1}][${1}]
+           $agg=$?s18427[${$18427m1/100+1}][${1}]
+           $mult=${$<impE>*$<agg>}
+ 
+ https://www.wowhead.com/forever/spell=6761
+--- 6762 Eviscerate (Rank 4)
++++ 6762 Eviscerate (Rank 4)
+@@ -1,26 +1,26 @@
+ 6762 Eviscerate (Rank 4)
+ school    physical
+ defense   melee
+ gcd       1 s
+ cost      35 energy
+ cost      1 combo points
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss
+ labels    20
+ 
+-effect 1  10–30 physical damage to the enemy
+-          E_SCHOOL_DAMAGE base=20 variance=1 sp=1 perResource=31 target=[6,0]
++effect 1  11–33 physical damage to the enemy
++          E_SCHOOL_DAMAGE base=22 variance=1 sp=1 perResource=34 target=[6,0]
+ effect 2  a dummy effect to the caster
+           E_DUMMY base=0 target=[1,0]
+ tooltip   Finishing move that causes damage per combo point, increased by Attack Power:
+              1 point  : ${$m1+(1*$b1*$<mult>)}-${$M1+(1*$b1*$<mult>)} damage
+              2 points: ${$m1+(2*$b1*$<mult>)}-${$M1+(2*$b1*$<mult>)} damage
+              3 points: ${$m1+(3*$b1*$<mult>)}-${$M1+(3*$b1*$<mult>)} damage
+              4 points: ${$m1+(4*$b1*$<mult>)}-${$M1+(4*$b1*$<mult>)} damage
+              5 points: ${$m1+(5*$b1*$<mult>)}-${$M1+(5*$b1*$<mult>)} damage
+ vars      $impE=$?s14162[${$14162m1/100+1}][${1}]
+           $agg=$?s18427[${$18427m1/100+1}][${1}]
+           $mult=${$<impE>*$<agg>}
+ 
+ https://www.wowhead.com/forever/spell=6762
+--- 8623 Eviscerate (Rank 5)
++++ 8623 Eviscerate (Rank 5)
+@@ -1,26 +1,26 @@
+ 8623 Eviscerate (Rank 5)
+ school    physical
+ defense   melee
+ gcd       1 s
+ cost      35 energy
+ cost      1 combo points
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss
+ labels    20
+ 
+-effect 1  15–45 physical damage to the enemy
+-          E_SCHOOL_DAMAGE base=30 variance=1 sp=1 perResource=45 target=[6,0]
++effect 1  16–50 physical damage to the enemy
++          E_SCHOOL_DAMAGE base=33 variance=1 sp=1 perResource=50 target=[6,0]
+ effect 2  a dummy effect to the caster
+           E_DUMMY base=0 target=[1,0]
+ tooltip   Finishing move that causes damage per combo point, increased by Attack Power:
+              1 point  : ${$m1+(1*$b1*$<mult>)}-${$M1+(1*$b1*$<mult>)} damage
+              2 points: ${$m1+(2*$b1*$<mult>)}-${$M1+(2*$b1*$<mult>)} damage
+              3 points: ${$m1+(3*$b1*$<mult>)}-${$M1+(3*$b1*$<mult>)} damage
+              4 points: ${$m1+(4*$b1*$<mult>)}-${$M1+(4*$b1*$<mult>)} damage
+              5 points: ${$m1+(5*$b1*$<mult>)}-${$M1+(5*$b1*$<mult>)} damage
+ vars      $impE=$?s14162[${$14162m1/100+1}][${1}]
+           $agg=$?s18427[${$18427m1/100+1}][${1}]
+           $mult=${$<impE>*$<agg>}
+ 
+ https://www.wowhead.com/forever/spell=8623
+--- 8624 Eviscerate (Rank 6)
++++ 8624 Eviscerate (Rank 6)
+@@ -1,26 +1,26 @@
+ 8624 Eviscerate (Rank 6)
+ school    physical
+ defense   melee
+ gcd       1 s
+ cost      35 energy
+ cost      1 combo points
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss
+ labels    20
+ 
+-effect 1  22–66 physical damage to the enemy
+-          E_SCHOOL_DAMAGE base=44 variance=1 sp=1 perResource=71 target=[6,0]
++effect 1  24–74 physical damage to the enemy
++          E_SCHOOL_DAMAGE base=49 variance=1 sp=1 perResource=79 target=[6,0]
+ effect 2  a dummy effect to the caster
+           E_DUMMY base=0 target=[1,0]
+ tooltip   Finishing move that causes damage per combo point, increased by Attack Power:
+              1 point  : ${$m1+(1*$b1*$<mult>)}-${$M1+(1*$b1*$<mult>)} damage
+              2 points: ${$m1+(2*$b1*$<mult>)}-${$M1+(2*$b1*$<mult>)} damage
+              3 points: ${$m1+(3*$b1*$<mult>)}-${$M1+(3*$b1*$<mult>)} damage
+              4 points: ${$m1+(4*$b1*$<mult>)}-${$M1+(4*$b1*$<mult>)} damage
+              5 points: ${$m1+(5*$b1*$<mult>)}-${$M1+(5*$b1*$<mult>)} damage
+ vars      $impE=$?s14162[${$14162m1/100+1}][${1}]
+           $agg=$?s18427[${$18427m1/100+1}][${1}]
+           $mult=${$<impE>*$<agg>}
+ 
+ https://www.wowhead.com/forever/spell=8624
+--- 11299 Eviscerate (Rank 7)
++++ 11299 Eviscerate (Rank 7)
+@@ -1,26 +1,26 @@
+ 11299 Eviscerate (Rank 7)
+ school    physical
+ defense   melee
+ gcd       1 s
+ cost      35 energy
+ cost      1 combo points
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss
+ labels    20
+ 
+-effect 1  34–102 physical damage to the enemy
+-          E_SCHOOL_DAMAGE base=68 variance=1 sp=1 perResource=110 target=[6,0]
++effect 1  38–112 physical damage to the enemy
++          E_SCHOOL_DAMAGE base=75 variance=1 sp=1 perResource=122 target=[6,0]
+ effect 2  a dummy effect to the caster
+           E_DUMMY base=0 target=[1,0]
+ tooltip   Finishing move that causes damage per combo point, increased by Attack Power:
+              1 point  : ${$m1+(1*$b1*$<mult>)}-${$M1+(1*$b1*$<mult>)} damage
+              2 points: ${$m1+(2*$b1*$<mult>)}-${$M1+(2*$b1*$<mult>)} damage
+              3 points: ${$m1+(3*$b1*$<mult>)}-${$M1+(3*$b1*$<mult>)} damage
+              4 points: ${$m1+(4*$b1*$<mult>)}-${$M1+(4*$b1*$<mult>)} damage
+              5 points: ${$m1+(5*$b1*$<mult>)}-${$M1+(5*$b1*$<mult>)} damage
+ vars      $impE=$?s14162[${$14162m1/100+1}][${1}]
+           $agg=$?s18427[${$18427m1/100+1}][${1}]
+           $mult=${$<impE>*$<agg>}
+ 
+ https://www.wowhead.com/forever/spell=11299
+--- 11300 Eviscerate (Rank 8)
++++ 11300 Eviscerate (Rank 8)
+@@ -1,26 +1,26 @@
+ 11300 Eviscerate (Rank 8)
+ school    physical
+ defense   melee
+ gcd       1 s
+ cost      35 energy
+ cost      1 combo points
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss
+ labels    20
+ 
+-effect 1  48–144 physical damage to the enemy
+-          E_SCHOOL_DAMAGE base=96 variance=1 sp=1 perResource=151 target=[6,0]
++effect 1  54–160 physical damage to the enemy
++          E_SCHOOL_DAMAGE base=107 variance=1 sp=1 perResource=168 target=[6,0]
+ effect 2  a dummy effect to the caster
+           E_DUMMY base=0 target=[1,0]
+ tooltip   Finishing move that causes damage per combo point, increased by Attack Power:
+              1 point  : ${$m1+(1*$b1*$<mult>)}-${$M1+(1*$b1*$<mult>)} damage
+              2 points: ${$m1+(2*$b1*$<mult>)}-${$M1+(2*$b1*$<mult>)} damage
+              3 points: ${$m1+(3*$b1*$<mult>)}-${$M1+(3*$b1*$<mult>)} damage
+              4 points: ${$m1+(4*$b1*$<mult>)}-${$M1+(4*$b1*$<mult>)} damage
+              5 points: ${$m1+(5*$b1*$<mult>)}-${$M1+(5*$b1*$<mult>)} damage
+ vars      $impE=$?s14162[${$14162m1/100+1}][${1}]
+           $agg=$?s18427[${$18427m1/100+1}][${1}]
+           $mult=${$<impE>*$<agg>}
+ 
+ https://www.wowhead.com/forever/spell=11300
+--- 31016 Eviscerate (Rank 9)
++++ 31016 Eviscerate (Rank 9)
+@@ -1,26 +1,26 @@
+ 31016 Eviscerate (Rank 9)
+ school    physical
+ defense   melee
+ gcd       1 s
+ cost      35 energy
+ cost      1 combo points
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss
+ labels    20
+ 
+-effect 1  54–162 physical damage to the enemy
+-          E_SCHOOL_DAMAGE base=108 variance=1 sp=1 perResource=170 target=[6,0]
++effect 1  60–180 physical damage to the enemy
++          E_SCHOOL_DAMAGE base=120 variance=1 sp=1 perResource=189 target=[6,0]
+ effect 2  a dummy effect to the caster
+           E_DUMMY base=0 target=[1,0]
+ tooltip   Finishing move that causes damage per combo point, increased by Attack Power:
+              1 point  : ${$m1+(1*$b1*$<mult>)}-${$M1+(1*$b1*$<mult>)} damage
+              2 points: ${$m1+(2*$b1*$<mult>)}-${$M1+(2*$b1*$<mult>)} damage
+              3 points: ${$m1+(3*$b1*$<mult>)}-${$M1+(3*$b1*$<mult>)} damage
+              4 points: ${$m1+(4*$b1*$<mult>)}-${$M1+(4*$b1*$<mult>)} damage
+              5 points: ${$m1+(5*$b1*$<mult>)}-${$M1+(5*$b1*$<mult>)} damage
+ vars      $impE=$?s14162[${$14162m1/100+1}][${1}]
+           $agg=$?s18427[${$18427m1/100+1}][${1}]
+           $mult=${$<impE>*$<agg>}
+ 
+ https://www.wowhead.com/forever/spell=31016
+--- 703 Garrote (Rank 1)
++++ 703 Garrote (Rank 1)
+@@ -1,20 +1,20 @@
+ 703 Garrote (Rank 1)
+ school    physical
+ defense   melee
+ mechanic  bleed
+ duration  18 s
+ gcd       1 s
+ cost      50 energy
+ range     5 yd
+ stance    Stealth
+ attrs     refund on miss, periodic can crit
+ labels    20
+ 
+-effect 1  24 physical damage every 3 s to the enemy (6 ticks)
+-          E_APPLY_AURA A_PERIODIC_DAMAGE base=24 period=3000ms target=[6,0]
++effect 1  28 physical damage every 3 s to the enemy (6 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=28 period=3000ms target=[6,0]
+ effect 2  restores 1 combo point to the caster
+           E_ENERGIZE base=1 misc=4 target=[1,0]
+ tooltip   Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
+ aura      $s1 damage every $t1 seconds.
+ 
+ https://www.wowhead.com/forever/spell=703
+--- 8631 Garrote (Rank 2)
++++ 8631 Garrote (Rank 2)
+@@ -1,20 +1,20 @@
+ 8631 Garrote (Rank 2)
+ school    physical
+ defense   melee
+ mechanic  bleed
+ duration  18 s
+ gcd       1 s
+ cost      50 energy
+ range     5 yd
+ stance    Stealth
+ attrs     refund on miss, periodic can crit
+ labels    20
+ 
+-effect 1  34 physical damage every 3 s to the enemy (6 ticks)
+-          E_APPLY_AURA A_PERIODIC_DAMAGE base=34 period=3000ms target=[6,0]
++effect 1  40 physical damage every 3 s to the enemy (6 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=40 period=3000ms target=[6,0]
+ effect 2  restores 1 combo point to the caster
+           E_ENERGIZE base=1 misc=4 target=[1,0]
+ tooltip   Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
+ aura      $s1 damage every $t1 seconds.
+ 
+ https://www.wowhead.com/forever/spell=8631
+--- 8632 Garrote (Rank 3)
++++ 8632 Garrote (Rank 3)
+@@ -1,20 +1,20 @@
+ 8632 Garrote (Rank 3)
+ school    physical
+ defense   melee
+ mechanic  bleed
+ duration  18 s
+ gcd       1 s
+ cost      50 energy
+ range     5 yd
+ stance    Stealth
+ attrs     refund on miss, periodic can crit
+ labels    20
+ 
+-effect 1  47 physical damage every 3 s to the enemy (6 ticks)
+-          E_APPLY_AURA A_PERIODIC_DAMAGE base=47 period=3000ms target=[6,0]
++effect 1  55 physical damage every 3 s to the enemy (6 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=55 period=3000ms target=[6,0]
+ effect 2  restores 1 combo point to the caster
+           E_ENERGIZE base=1 misc=4 target=[1,0]
+ tooltip   Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
+ aura      $s1 damage every $t1 seconds.
+ 
+ https://www.wowhead.com/forever/spell=8632
+--- 8633 Garrote (Rank 4)
++++ 8633 Garrote (Rank 4)
+@@ -1,20 +1,20 @@
+ 8633 Garrote (Rank 4)
+ school    physical
+ defense   melee
+ mechanic  bleed
+ duration  18 s
+ gcd       1 s
+ cost      50 energy
+ range     5 yd
+ stance    Stealth
+ attrs     refund on miss, periodic can crit
+ labels    20
+ 
+-effect 1  59 physical damage every 3 s to the enemy (6 ticks)
+-          E_APPLY_AURA A_PERIODIC_DAMAGE base=59 period=3000ms target=[6,0]
++effect 1  70 physical damage every 3 s to the enemy (6 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=70 period=3000ms target=[6,0]
+ effect 2  restores 1 combo point to the caster
+           E_ENERGIZE base=1 misc=4 target=[1,0]
+ tooltip   Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
+ aura      $s1 damage every $t1 seconds.
+ 
+ https://www.wowhead.com/forever/spell=8633
+--- 11289 Garrote (Rank 5)
++++ 11289 Garrote (Rank 5)
+@@ -1,20 +1,20 @@
+ 11289 Garrote (Rank 5)
+ school    physical
+ defense   melee
+ mechanic  bleed
+ duration  18 s
+ gcd       1 s
+ cost      50 energy
+ range     5 yd
+ stance    Stealth
+ attrs     refund on miss, periodic can crit
+ labels    20
+ 
+-effect 1  74 physical damage every 3 s to the enemy (6 ticks)
+-          E_APPLY_AURA A_PERIODIC_DAMAGE base=74 period=3000ms target=[6,0]
++effect 1  87 physical damage every 3 s to the enemy (6 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=87 period=3000ms target=[6,0]
+ effect 2  restores 1 combo point to the caster
+           E_ENERGIZE base=1 misc=4 target=[1,0]
+ tooltip   Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
+ aura      $s1 damage every $t1 seconds.
+ 
+ https://www.wowhead.com/forever/spell=11289
+--- 11290 Garrote (Rank 6)
++++ 11290 Garrote (Rank 6)
+@@ -1,20 +1,20 @@
+ 11290 Garrote (Rank 6)
+ school    physical
+ defense   melee
+ mechanic  bleed
+ duration  18 s
+ gcd       1 s
+ cost      50 energy
+ range     5 yd
+ stance    Stealth
+ attrs     refund on miss, periodic can crit
+ labels    20
+ 
+-effect 1  92 physical damage every 3 s to the enemy (6 ticks)
+-          E_APPLY_AURA A_PERIODIC_DAMAGE base=92 period=3000ms target=[6,0]
++effect 1  109 physical damage every 3 s to the enemy (6 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=109 period=3000ms target=[6,0]
+ effect 2  restores 1 combo point to the caster
+           E_ENERGIZE base=1 misc=4 target=[1,0]
+ tooltip   Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
+ aura      $s1 damage every $t1 seconds.
+ 
+ https://www.wowhead.com/forever/spell=11290
+--- 399956 Mutilate (Rank 1)
++++ 399956 Mutilate (Rank 1)
+@@ -1,22 +1,22 @@
+ 399956 Mutilate (Rank 1)
+ school    physical
+ defense   melee
+ gcd       1 s
+ cost      60 energy
+ range     5 yd
+ equip     needs a dagger in the main hand or off hand
+ attrs     refund on miss, suppresses weapon procs
+ labels    20
+ refs      399960 Mutilate
+ 
+ effect 1  restores 2 combo points to the caster
+           E_ENERGIZE base=2 misc=4 target=[1,0]
+ effect 2  casts 399960 Mutilate to the enemy
+           E_TRIGGER_SPELL base=0 trigger=399960 target=[6,0]
+ effect 3  casts 399961 Mutilate to the enemy
+           E_TRIGGER_SPELL base=0 trigger=399961 target=[6,0]
+-effect 4  a dummy effect holding 20 to the caster
+-          E_DUMMY base=20 target=[1,0]
++effect 4  a dummy effect holding 50 to the caster
++          E_DUMMY base=50 target=[1,0]
+ tooltip   Instantly attacks with both weapons for $399960s2% weapon damage plus an additional ${$399960m1*$399960m2/100} with each weapon. Damage increased by $m4% against Poisoned targets. Awards $m1 Combo $LPoint:Points;.
+ 
+ https://www.wowhead.com/forever/spell=399956
+--- 399960 Mutilate (Rank 1)
++++ 399960 Mutilate (Rank 1)
+@@ -1,14 +1,14 @@
+ 399960 Mutilate (Rank 1)
+ school    physical
+ defense   melee
+ range     5 yd
+ equip     needs a dagger in the main hand
+ attrs     not a proc
+ labels    20
+ 
+ effect 1  normalised weapon damage +44 to the enemy
+           E_NORMALIZED_WEAPON_DMG base=44 sp=1 target=[6,0]
+-effect 2  90% weapon damage to the enemy
+-          E_WEAPON_PERCENT_DAMAGE base=90 sp=1 target=[6,0]
++effect 2  100% weapon damage to the enemy
++          E_WEAPON_PERCENT_DAMAGE base=100 sp=1 target=[6,0]
+ 
+ https://www.wowhead.com/forever/spell=399960
+--- 399961 Mutilate (Rank 1)
++++ 399961 Mutilate (Rank 1)
+@@ -1,14 +1,14 @@
+ 399961 Mutilate (Rank 1)
+ school    physical
+ defense   melee
+ range     5 yd
+ equip     needs a dagger in the off hand
+ attrs     not a proc
+ labels    20
+ 
+ effect 1  normalised weapon damage +44 to the enemy
+           E_NORMALIZED_WEAPON_DMG base=44 sp=1 target=[6,0]
+-effect 2  90% weapon damage to the enemy
+-          E_WEAPON_PERCENT_DAMAGE base=90 sp=1 target=[6,0]
++effect 2  100% weapon damage to the enemy
++          E_WEAPON_PERCENT_DAMAGE base=100 sp=1 target=[6,0]
+ 
+ https://www.wowhead.com/forever/spell=399961
+--- 1241582 Mutilate (Rank 2)
++++ 1241582 Mutilate (Rank 2)
+@@ -1,22 +1,22 @@
+ 1241582 Mutilate (Rank 2)
+ school    physical
+ defense   melee
+ gcd       1 s
+ cost      60 energy
+ range     5 yd
+ equip     needs a dagger in the main hand or off hand
+ attrs     refund on miss, suppresses weapon procs
+ labels    20
+ refs      1241585 Mutilate
+ 
+ effect 1  restores 2 combo points to the caster
+           E_ENERGIZE base=2 misc=4 target=[1,0]
+ effect 2  casts 1241585 Mutilate to the enemy
+           E_TRIGGER_SPELL base=0 trigger=1241585 target=[6,0]
+ effect 3  casts 1241588 Mutilate to the enemy
+           E_TRIGGER_SPELL base=0 trigger=1241588 target=[6,0]
+-effect 4  a dummy effect holding 20 to the caster
+-          E_DUMMY base=20 target=[1,0]
++effect 4  a dummy effect holding 50 to the caster
++          E_DUMMY base=50 target=[1,0]
+ tooltip   Instantly attacks with both weapons for $1241585s2% weapon damage plus an additional ${$1241585m1*$1241585m2/100} with each weapon. Damage increased by $m4% against Poisoned targets. Awards $m1 Combo $LPoint:Points;.
+ 
+ https://www.wowhead.com/forever/spell=1241582
+--- 1241584 Mutilate (Rank 3)
++++ 1241584 Mutilate (Rank 3)
+@@ -1,22 +1,22 @@
+ 1241584 Mutilate (Rank 3)
+ school    physical
+ defense   melee
+ gcd       1 s
+ cost      60 energy
+ range     5 yd
+ equip     needs a dagger in the main hand or off hand
+ attrs     refund on miss, suppresses weapon procs
+ labels    20
+ refs      1241586 Mutilate
+ 
+ effect 1  restores 2 combo points to the caster
+           E_ENERGIZE base=2 misc=4 target=[1,0]
+ effect 2  casts 1241586 Mutilate to the enemy
+           E_TRIGGER_SPELL base=0 trigger=1241586 target=[6,0]
+ effect 3  casts 1241590 Mutilate to the enemy
+           E_TRIGGER_SPELL base=0 trigger=1241590 target=[6,0]
+-effect 4  a dummy effect holding 20 to the caster
+-          E_DUMMY base=20 target=[1,0]
++effect 4  a dummy effect holding 50 to the caster
++          E_DUMMY base=50 target=[1,0]
+ tooltip   Instantly attacks with both weapons for $1241586s2% weapon damage plus an additional ${$1241586m1*$1241586m2/100} with each weapon. Damage increased by $m4% against Poisoned targets. Awards $m1 Combo $LPoint:Points;.
+ 
+ https://www.wowhead.com/forever/spell=1241584
+--- 1241585 Mutilate (Rank 2)
++++ 1241585 Mutilate (Rank 2)
+@@ -1,14 +1,14 @@
+ 1241585 Mutilate (Rank 2)
+ school    physical
+ defense   melee
+ range     5 yd
+ equip     needs a dagger in the main hand
+ attrs     not a proc
+ labels    20
+ 
+ effect 1  normalised weapon damage +63 to the enemy
+           E_NORMALIZED_WEAPON_DMG base=63 sp=1 target=[6,0]
+-effect 2  90% weapon damage to the enemy
+-          E_WEAPON_PERCENT_DAMAGE base=90 sp=1 target=[6,0]
++effect 2  100% weapon damage to the enemy
++          E_WEAPON_PERCENT_DAMAGE base=100 sp=1 target=[6,0]
+ 
+ https://www.wowhead.com/forever/spell=1241585
+--- 1241586 Mutilate (Rank 3)
++++ 1241586 Mutilate (Rank 3)
+@@ -1,14 +1,14 @@
+ 1241586 Mutilate (Rank 3)
+ school    physical
+ defense   melee
+ range     5 yd
+ equip     needs a dagger in the main hand
+ attrs     not a proc
+ labels    20
+ 
+ effect 1  normalised weapon damage +88 to the enemy
+           E_NORMALIZED_WEAPON_DMG base=88 sp=1 target=[6,0]
+-effect 2  90% weapon damage to the enemy
+-          E_WEAPON_PERCENT_DAMAGE base=90 sp=1 target=[6,0]
++effect 2  100% weapon damage to the enemy
++          E_WEAPON_PERCENT_DAMAGE base=100 sp=1 target=[6,0]
+ 
+ https://www.wowhead.com/forever/spell=1241586
+--- 1241588 Mutilate (Rank 2)
++++ 1241588 Mutilate (Rank 2)
+@@ -1,14 +1,14 @@
+ 1241588 Mutilate (Rank 2)
+ school    physical
+ defense   melee
+ range     5 yd
+ equip     needs a dagger in the off hand
+ attrs     not a proc
+ labels    20
+ 
+ effect 1  normalised weapon damage +63 to the enemy
+           E_NORMALIZED_WEAPON_DMG base=63 sp=1 target=[6,0]
+-effect 2  90% weapon damage to the enemy
+-          E_WEAPON_PERCENT_DAMAGE base=90 sp=1 target=[6,0]
++effect 2  100% weapon damage to the enemy
++          E_WEAPON_PERCENT_DAMAGE base=100 sp=1 target=[6,0]
+ 
+ https://www.wowhead.com/forever/spell=1241588
+--- 1241590 Mutilate (Rank 3)
++++ 1241590 Mutilate (Rank 3)
+@@ -1,14 +1,14 @@
+ 1241590 Mutilate (Rank 3)
+ school    physical
+ defense   melee
+ range     5 yd
+ equip     needs a dagger in the off hand
+ attrs     not a proc
+ labels    20
+ 
+ effect 1  normalised weapon damage +88 to the enemy
+           E_NORMALIZED_WEAPON_DMG base=88 sp=1 target=[6,0]
+-effect 2  90% weapon damage to the enemy
+-          E_WEAPON_PERCENT_DAMAGE base=90 sp=1 target=[6,0]
++effect 2  100% weapon damage to the enemy
++          E_WEAPON_PERCENT_DAMAGE base=100 sp=1 target=[6,0]
+ 
+ https://www.wowhead.com/forever/spell=1241590
+--- 1943 Rupture (Rank 1)
++++ 1943 Rupture (Rank 1)
+@@ -1,29 +1,29 @@
+ 1943 Rupture (Rank 1)
+ school    physical
+ defense   melee
+ mechanic  bleed
+ duration  6 s
+ gcd       1 s
+ cost      25 energy
+ cost      1 combo points
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss, periodic can crit
+ labels    20
+ 
+-effect 1  5 physical damage every 2 s to the enemy (3 ticks)
+-          E_APPLY_AURA A_PERIODIC_DAMAGE base=5 period=2000ms perResource=1.18 target=[6,0]
++effect 1  6 physical damage every 2 s to the enemy (3 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=6 period=2000ms perResource=1.39 target=[6,0]
+ effect 2  a dummy effect to the caster
+           E_DUMMY base=0 target=[1,0]
+ effect 3  a dummy aura to the enemy
+           E_APPLY_AURA A_DUMMY base=0 target=[6,0]
+ tooltip   Finishing move that causes damage over time, increased by your Attack Power.  Lasts longer per combo point:
+              1 point  : ${($m1+$b1)*(4+$<bloodS>/2)} damage over ${(8+$<bloodS>)} secs
+              2 points: ${($m1+$b1*2)*(5+$<bloodS>/2)} damage over ${(10+$<bloodS>)} secs
+              3 points: ${($m1+$b1*3)*(6+$<bloodS>/2)} damage over ${(12+$<bloodS>)} secs
+              4 points: ${($m1+$b1*4)*(7+$<bloodS>/2)} damage over ${(14+$<bloodS>)} secs
+              5 points: ${($m1+$b1*5)*(8+$<bloodS>/2)} damage over ${(16+$<bloodS>)} secs
+ aura      $w1 damage every $t1 seconds.
+ vars      $bloodS=$?s1329256[${$1329256m1/1000}][${0}]
+ 
+ https://www.wowhead.com/forever/spell=1943
+--- 8639 Rupture (Rank 2)
++++ 8639 Rupture (Rank 2)
+@@ -1,29 +1,29 @@
+ 8639 Rupture (Rank 2)
+ school    physical
+ defense   melee
+ mechanic  bleed
+ duration  6 s
+ gcd       1 s
+ cost      25 energy
+ cost      1 combo points
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss, periodic can crit
+ labels    20
+ 
+-effect 1  7 physical damage every 2 s to the enemy (3 ticks)
+-          E_APPLY_AURA A_PERIODIC_DAMAGE base=7 period=2000ms perResource=1.78 target=[6,0]
++effect 1  8 physical damage every 2 s to the enemy (3 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=8 period=2000ms perResource=2.1 target=[6,0]
+ effect 2  a dummy effect to the caster
+           E_DUMMY base=0 target=[1,0]
+ effect 3  a dummy aura to the enemy
+           E_APPLY_AURA A_DUMMY base=0 target=[6,0]
+ tooltip   Finishing move that causes damage over time, increased by your Attack Power.  Lasts longer per combo point:
+              1 point  : ${($m1+$b1)*(4+$<bloodS>/2)} damage over ${(8+$<bloodS>)} secs
+              2 points: ${($m1+$b1*2)*(5+$<bloodS>/2)} damage over ${(10+$<bloodS>)} secs
+              3 points: ${($m1+$b1*3)*(6+$<bloodS>/2)} damage over ${(12+$<bloodS>)} secs
+              4 points: ${($m1+$b1*4)*(7+$<bloodS>/2)} damage over ${(14+$<bloodS>)} secs
+              5 points: ${($m1+$b1*5)*(8+$<bloodS>/2)} damage over ${(16+$<bloodS>)} secs
+ aura      $w1 damage every $t1 seconds.
+ vars      $bloodS=$?s1329256[${$1329256m1/1000}][${0}]
+ 
+ https://www.wowhead.com/forever/spell=8639
+--- 8640 Rupture (Rank 3)
++++ 8640 Rupture (Rank 3)
+@@ -1,29 +1,29 @@
+ 8640 Rupture (Rank 3)
+ school    physical
+ defense   melee
+ mechanic  bleed
+ duration  6 s
+ gcd       1 s
+ cost      25 energy
+ cost      1 combo points
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss, periodic can crit
+ labels    20
+ 
+-effect 1  11 physical damage every 2 s to the enemy (3 ticks)
+-          E_APPLY_AURA A_PERIODIC_DAMAGE base=11 period=2000ms perResource=2.37 target=[6,0]
++effect 1  13 physical damage every 2 s to the enemy (3 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=13 period=2000ms perResource=2.8 target=[6,0]
+ effect 2  a dummy effect to the caster
+           E_DUMMY base=0 target=[1,0]
+ effect 3  a dummy aura to the enemy
+           E_APPLY_AURA A_DUMMY base=0 target=[6,0]
+ tooltip   Finishing move that causes damage over time, increased by your Attack Power.  Lasts longer per combo point:
+              1 point  : ${($m1+$b1)*(4+$<bloodS>/2)} damage over ${(8+$<bloodS>)} secs
+              2 points: ${($m1+$b1*2)*(5+$<bloodS>/2)} damage over ${(10+$<bloodS>)} secs
+              3 points: ${($m1+$b1*3)*(6+$<bloodS>/2)} damage over ${(12+$<bloodS>)} secs
+              4 points: ${($m1+$b1*4)*(7+$<bloodS>/2)} damage over ${(14+$<bloodS>)} secs
+              5 points: ${($m1+$b1*5)*(8+$<bloodS>/2)} damage over ${(16+$<bloodS>)} secs
+ aura      $w1 damage every $t1 seconds.
+ vars      $bloodS=$?s1329256[${$1329256m1/1000}][${0}]
+ 
+ https://www.wowhead.com/forever/spell=8640
+--- 11273 Rupture (Rank 4)
++++ 11273 Rupture (Rank 4)
+@@ -1,29 +1,29 @@
+ 11273 Rupture (Rank 4)
+ school    physical
+ defense   melee
+ mechanic  bleed
+ duration  6 s
+ gcd       1 s
+ cost      25 energy
+ cost      1 combo points
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss, periodic can crit
+ labels    20
+ 
+-effect 1  16 physical damage every 2 s to the enemy (3 ticks)
+-          E_APPLY_AURA A_PERIODIC_DAMAGE base=16 period=2000ms perResource=2.96 target=[6,0]
++effect 1  19 physical damage every 2 s to the enemy (3 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=19 period=2000ms perResource=3.49 target=[6,0]
+ effect 2  a dummy effect to the caster
+           E_DUMMY base=0 target=[1,0]
+ effect 3  a dummy aura to the enemy
+           E_APPLY_AURA A_DUMMY base=0 target=[6,0]
+ tooltip   Finishing move that causes damage over time, increased by your Attack Power.  Lasts longer per combo point:
+              1 point  : ${($m1+$b1)*(4+$<bloodS>/2)} damage over ${(8+$<bloodS>)} secs
+              2 points: ${($m1+$b1*2)*(5+$<bloodS>/2)} damage over ${(10+$<bloodS>)} secs
+              3 points: ${($m1+$b1*3)*(6+$<bloodS>/2)} damage over ${(12+$<bloodS>)} secs
+              4 points: ${($m1+$b1*4)*(7+$<bloodS>/2)} damage over ${(14+$<bloodS>)} secs
+              5 points: ${($m1+$b1*5)*(8+$<bloodS>/2)} damage over ${(16+$<bloodS>)} secs
+ aura      $w1 damage every $t1 seconds.
+ vars      $bloodS=$?s1329256[${$1329256m1/1000}][${0}]
+ 
+ https://www.wowhead.com/forever/spell=11273
+--- 11274 Rupture (Rank 5)
++++ 11274 Rupture (Rank 5)
+@@ -1,29 +1,29 @@
+ 11274 Rupture (Rank 5)
+ school    physical
+ defense   melee
+ mechanic  bleed
+ duration  6 s
+ gcd       1 s
+ cost      25 energy
+ cost      1 combo points
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss, periodic can crit
+ labels    20
+ 
+-effect 1  22 physical damage every 2 s to the enemy (3 ticks)
+-          E_APPLY_AURA A_PERIODIC_DAMAGE base=22 period=2000ms perResource=4.14 target=[6,0]
++effect 1  26 physical damage every 2 s to the enemy (3 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=26 period=2000ms perResource=4.89 target=[6,0]
+ effect 2  a dummy effect to the caster
+           E_DUMMY base=0 target=[1,0]
+ effect 3  a dummy aura to the enemy
+           E_APPLY_AURA A_DUMMY base=0 target=[6,0]
+ tooltip   Finishing move that causes damage over time, increased by your Attack Power.  Lasts longer per combo point:
+              1 point  : ${($m1+$b1)*(4+$<bloodS>/2)} damage over ${(8+$<bloodS>)} secs
+              2 points: ${($m1+$b1*2)*(5+$<bloodS>/2)} damage over ${(10+$<bloodS>)} secs
+              3 points: ${($m1+$b1*3)*(6+$<bloodS>/2)} damage over ${(12+$<bloodS>)} secs
+              4 points: ${($m1+$b1*4)*(7+$<bloodS>/2)} damage over ${(14+$<bloodS>)} secs
+              5 points: ${($m1+$b1*5)*(8+$<bloodS>/2)} damage over ${(16+$<bloodS>)} secs
+ aura      $w1 damage every $t1 seconds.
+ vars      $bloodS=$?s1329256[${$1329256m1/1000}][${0}]
+ 
+ https://www.wowhead.com/forever/spell=11274
+--- 11275 Rupture (Rank 6)
++++ 11275 Rupture (Rank 6)
+@@ -1,29 +1,29 @@
+ 11275 Rupture (Rank 6)
+ school    physical
+ defense   melee
+ mechanic  bleed
+ duration  6 s
+ gcd       1 s
+ cost      25 energy
+ cost      1 combo points
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss, periodic can crit
+ labels    20
+ 
+-effect 1  35 physical damage every 2 s to the enemy (3 ticks)
+-          E_APPLY_AURA A_PERIODIC_DAMAGE base=35 period=2000ms perResource=4.73 target=[6,0]
++effect 1  41 physical damage every 2 s to the enemy (3 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=41 period=2000ms perResource=5.58 target=[6,0]
+ effect 2  a dummy effect to the caster
+           E_DUMMY base=0 target=[1,0]
+ effect 3  a dummy aura to the enemy
+           E_APPLY_AURA A_DUMMY base=0 target=[6,0]
+ tooltip   Finishing move that causes damage over time, increased by your Attack Power.  Lasts longer per combo point:
+              1 point  : ${($m1+$b1)*(4+$<bloodS>/2)} damage over ${(8+$<bloodS>)} secs
+              2 points: ${($m1+$b1*2)*(5+$<bloodS>/2)} damage over ${(10+$<bloodS>)} secs
+              3 points: ${($m1+$b1*3)*(6+$<bloodS>/2)} damage over ${(12+$<bloodS>)} secs
+              4 points: ${($m1+$b1*4)*(7+$<bloodS>/2)} damage over ${(14+$<bloodS>)} secs
+              5 points: ${($m1+$b1*5)*(8+$<bloodS>/2)} damage over ${(16+$<bloodS>)} secs
+ aura      $w1 damage every $t1 seconds.
+ vars      $bloodS=$?s1329256[${$1329256m1/1000}][${0}]
+ 
+ https://www.wowhead.com/forever/spell=11275
+--- 2818 Deadly Poison (Rank 1)
++++ 2818 Deadly Poison (Rank 1)
+@@ -1,15 +1,15 @@
+ 2818 Deadly Poison (Rank 1)
+ school    nature
+ defense   magic
+ duration  12 s
+ range     100 yd
+ stack     up to 5
+ attrs     periodic can crit
+ labels    20
+ 
+-effect 1  6 nature damage every 3 s to the enemy (4 ticks)
+-          E_APPLY_AURA A_PERIODIC_DAMAGE base=6 period=3000ms target=[6,0]
++effect 1  8 nature damage every 3 s to the enemy (4 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=8 period=3000ms target=[6,0]
+ tooltip   Target takes $s1 Nature damage every $t1 seconds.
+ aura      Target takes $s1 Nature damage every $t1 seconds.
+ 
+ https://www.wowhead.com/forever/spell=2818
+--- 2819 Deadly Poison II (Rank 2)
++++ 2819 Deadly Poison II (Rank 2)
+@@ -1,15 +1,15 @@
+ 2819 Deadly Poison II (Rank 2)
+ school    nature
+ defense   magic
+ duration  12 s
+ range     100 yd
+ stack     up to 5
+ attrs     periodic can crit
+ labels    20
+ 
+-effect 1  9 nature damage every 3 s to the enemy (4 ticks)
+-          E_APPLY_AURA A_PERIODIC_DAMAGE base=9 period=3000ms target=[6,0]
++effect 1  12 nature damage every 3 s to the enemy (4 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=12 period=3000ms target=[6,0]
+ tooltip   Target takes $s1 Nature damage every $t1 seconds.
+ aura      Target takes $s1 Nature damage every $t1 seconds.
+ 
+ https://www.wowhead.com/forever/spell=2819
+--- 11353 Deadly Poison III (Rank 3)
++++ 11353 Deadly Poison III (Rank 3)
+@@ -1,15 +1,15 @@
+ 11353 Deadly Poison III (Rank 3)
+ school    nature
+ defense   magic
+ duration  12 s
+ range     100 yd
+ stack     up to 5
+ attrs     periodic can crit
+ labels    20
+ 
+-effect 1  14 nature damage every 3 s to the enemy (4 ticks)
+-          E_APPLY_AURA A_PERIODIC_DAMAGE base=14 period=3000ms target=[6,0]
++effect 1  19 nature damage every 3 s to the enemy (4 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=19 period=3000ms target=[6,0]
+ tooltip   Target takes $s1 Nature damage every $t1 seconds.
+ aura      Target takes $s1 Nature damage every $t1 seconds.
+ 
+ https://www.wowhead.com/forever/spell=11353
+--- 11354 Deadly Poison IV (Rank 4)
++++ 11354 Deadly Poison IV (Rank 4)
+@@ -1,15 +1,15 @@
+ 11354 Deadly Poison IV (Rank 4)
+ school    nature
+ defense   magic
+ duration  12 s
+ range     100 yd
+ stack     up to 5
+ attrs     periodic can crit
+ labels    20
+ 
+-effect 1  18 nature damage every 3 s to the enemy (4 ticks)
+-          E_APPLY_AURA A_PERIODIC_DAMAGE base=18 period=3000ms target=[6,0]
++effect 1  24 nature damage every 3 s to the enemy (4 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=24 period=3000ms target=[6,0]
+ tooltip   Target takes $s1 Nature damage every $t1 seconds.
+ aura      Target takes $s1 Nature damage every $t1 seconds.
+ 
+ https://www.wowhead.com/forever/spell=11354
+--- 25349 Deadly Poison V (Rank 5)
++++ 25349 Deadly Poison V (Rank 5)
+@@ -1,15 +1,15 @@
+ 25349 Deadly Poison V (Rank 5)
+ school    nature
+ defense   magic
+ duration  12 s
+ range     100 yd
+ stack     up to 5
+ attrs     periodic can crit
+ labels    20
+ 
+-effect 1  23 nature damage every 3 s to the enemy (4 ticks)
+-          E_APPLY_AURA A_PERIODIC_DAMAGE base=23 period=3000ms target=[6,0]
++effect 1  31 nature damage every 3 s to the enemy (4 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=31 period=3000ms target=[6,0]
+ tooltip   Target takes $s1 Nature damage every $t1 seconds.
+ aura      Target takes $s1 Nature damage every $t1 seconds.
+ 
+ https://www.wowhead.com/forever/spell=25349
+--- 8680 Instant Poison (Rank 1)
++++ 8680 Instant Poison (Rank 1)
+@@ -1,11 +1,11 @@
+ 8680 Instant Poison (Rank 1)
+ school    nature
+ defense   magic
+ range     100 yd
+ labels    20
+ 
+-effect 1  13–17 nature damage to the enemy
+-          E_SCHOOL_DAMAGE base=15 variance=0.27272728 target=[6,0]
++effect 1  16–20 nature damage to the enemy
++          E_SCHOOL_DAMAGE base=18 variance=0.27272728 target=[6,0]
+ tooltip   $s1 Nature damage.
+ 
+ https://www.wowhead.com/forever/spell=8680
+--- 8685 Instant Poison II (Rank 2)
++++ 8685 Instant Poison II (Rank 2)
+@@ -1,11 +1,11 @@
+ 8685 Instant Poison II (Rank 2)
+ school    nature
+ defense   magic
+ range     100 yd
+ labels    20
+ 
+-effect 1  20–26 nature damage to the enemy
+-          E_SCHOOL_DAMAGE base=23 variance=0.23529412 target=[6,0]
++effect 1  25–31 nature damage to the enemy
++          E_SCHOOL_DAMAGE base=28 variance=0.23529412 target=[6,0]
+ tooltip   $s1 Nature damage.
+ 
+ https://www.wowhead.com/forever/spell=8685
+--- 8689 Instant Poison III (Rank 3)
++++ 8689 Instant Poison III (Rank 3)
+@@ -1,11 +1,11 @@
+ 8689 Instant Poison III (Rank 3)
+ school    nature
+ defense   magic
+ range     100 yd
+ labels    20
+ 
+-effect 1  29–37 nature damage to the enemy
+-          E_SCHOOL_DAMAGE base=33 variance=0.24 target=[6,0]
++effect 1  35–45 nature damage to the enemy
++          E_SCHOOL_DAMAGE base=40 variance=0.24 target=[6,0]
+ tooltip   $s1 Nature damage.
+ 
+ https://www.wowhead.com/forever/spell=8689
+--- 11335 Instant Poison IV (Rank 4)
++++ 11335 Instant Poison IV (Rank 4)
+@@ -1,11 +1,11 @@
+ 11335 Instant Poison IV (Rank 4)
+ school    nature
+ defense   magic
+ range     100 yd
+ labels    20
+ 
+-effect 1  45–57 nature damage to the enemy
+-          E_SCHOOL_DAMAGE base=51 variance=0.23684211 target=[6,0]
++effect 1  54–68 nature damage to the enemy
++          E_SCHOOL_DAMAGE base=61 variance=0.23684211 target=[6,0]
+ tooltip   $s1 Nature damage.
+ 
+ https://www.wowhead.com/forever/spell=11335
+--- 11336 Instant Poison V (Rank 5)
++++ 11336 Instant Poison V (Rank 5)
+@@ -1,11 +1,11 @@
+ 11336 Instant Poison V (Rank 5)
+ school    nature
+ defense   magic
+ range     100 yd
+ labels    20
+ 
+-effect 1  62–80 nature damage to the enemy
+-          E_SCHOOL_DAMAGE base=71 variance=0.24761905 target=[6,0]
++effect 1  74–96 nature damage to the enemy
++          E_SCHOOL_DAMAGE base=85 variance=0.24761905 target=[6,0]
+ tooltip   $s1 Nature damage.
+ 
+ https://www.wowhead.com/forever/spell=11336
+--- 11337 Instant Poison VI (Rank 6)
++++ 11337 Instant Poison VI (Rank 6)
+@@ -1,11 +1,11 @@
+ 11337 Instant Poison VI (Rank 6)
+ school    nature
+ defense   magic
+ range     100 yd
+ labels    20
+ 
+-effect 1  76–100 nature damage to the enemy
+-          E_SCHOOL_DAMAGE base=88 variance=0.2769231 target=[6,0]
++effect 1  91–121 nature damage to the enemy
++          E_SCHOOL_DAMAGE base=106 variance=0.2769231 target=[6,0]
+ tooltip   $s1 Nature damage.
+ 
+ https://www.wowhead.com/forever/spell=11337
+--- 1329286 Boot Knife
++++ 1329286 Boot Knife
+@@ -1,13 +1,15 @@
+ 1329286 Boot Knife
+ school    physical
+ attrs     passive
+ labels    20
+ proc      hears PROC_FLAG_DEAL_MELEE_ABILITY, PROC_FLAG_DEAL_HARMFUL_ABILITY; 100% chance, from effect 1; tooltip says one named ability
+ 
+ effect 1  casts 1329285 Boot Knife on its trigger to the enemy
+           E_APPLY_AURA A_PROC_TRIGGER_SPELL base=100 sp=1 trigger=1329285 target=[6,0]
+ effect 2  a dummy aura holding 2 to the enemy
+           E_APPLY_AURA A_DUMMY base=2 sp=1 trigger=1329285 target=[6,0]
+-tooltip   Grants your Shank ability a $s1% chance to add $s2 Combo Points to the target.
++effect 3  a dummy aura holding -10 to the enemy
++          E_APPLY_AURA A_DUMMY base=-10 sp=1 trigger=1329285 target=[6,0]
++tooltip   Grants your Shank ability a $s1% chance to add $s2 Combo Points to the target and cause your next Finishing Move to cost $s3 less Energy.
+ 
+ https://www.wowhead.com/forever/spell=1329286
+--- 1316709 Death Mark (Rank 1)
++++ 1316709 Death Mark (Rank 1)
+@@ -8,23 +8,23 @@
+ cost      1 combo points
+ range     20 yd
+ attrs     refund on miss, cannot crit, suppresses weapon procs
+ labels    20
+ proc      hears PROC_FLAG_TAKE_MELEE_SWING, PROC_FLAG_TAKE_MELEE_ABILITY, PROC_FLAG_TAKE_RANGED_ATTACK, PROC_FLAG_TAKE_RANGED_ABILITY, PROC_FLAG_TAKE_HELPFUL_ABILITY, PROC_FLAG_TAKE_HARMFUL_ABILITY, PROC_FLAG_TAKE_HELPFUL_SPELL, PROC_FLAG_TAKE_HARMFUL_SPELL, PROC_FLAG_TAKE_HARMFUL_PERIODIC, PROC_FLAG_TAKE_HELPFUL_PERIODIC; no roll, it fires whenever its condition is met
+ 
+ effect 1  0 physical damage every 6 s to the enemy (1 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=0 period=6000ms target=[6,0]
+ effect 2  a dummy aura to the enemy
+           E_APPLY_AURA A_DUMMY base=0 target=[6,0]
+ tooltip   Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After $d, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:
+              1 point  : ${1*$<ratio>}% stored, ${((63+(1*102)+1*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+              2 points: ${2*$<ratio>}% stored, ${((63+(2*102)+2*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+              3 points: ${3*$<ratio>}% stored, ${((63+(3*102)+3*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+              4 points: ${4*$<ratio>}% stored, ${((63+(4*102)+4*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+              5 points: ${5*$<ratio>}% stored, ${((63+(5*102)+5*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+ aura      Marked for Death. Taking $w1 damage after $d.
+ vars      $ratio=${12}
+           $maxAP=${0.04}
+           $attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}
+-          $coup=$?s14162[${$14162s1/100+1}][${1}]
++          $coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]
+ 
+ https://www.wowhead.com/forever/spell=1316709
+--- 1325756 Death Mark (Rank 2)
++++ 1325756 Death Mark (Rank 2)
+@@ -8,23 +8,23 @@
+ cost      1 combo points
+ range     20 yd
+ attrs     refund on miss, cannot crit, suppresses weapon procs
+ labels    20
+ proc      hears PROC_FLAG_TAKE_MELEE_SWING, PROC_FLAG_TAKE_MELEE_ABILITY, PROC_FLAG_TAKE_RANGED_ATTACK, PROC_FLAG_TAKE_RANGED_ABILITY, PROC_FLAG_TAKE_HELPFUL_ABILITY, PROC_FLAG_TAKE_HARMFUL_ABILITY, PROC_FLAG_TAKE_HELPFUL_SPELL, PROC_FLAG_TAKE_HARMFUL_SPELL, PROC_FLAG_TAKE_HARMFUL_PERIODIC, PROC_FLAG_TAKE_HELPFUL_PERIODIC; no roll, it fires whenever its condition is met
+ 
+ effect 1  0 physical damage every 6 s to the enemy (1 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=0 period=6000ms target=[6,0]
+ effect 2  a dummy aura to the enemy
+           E_APPLY_AURA A_DUMMY base=0 target=[6,0]
+ tooltip   Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After $d, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:
+              1 point  : ${1*$<ratio>}% stored, ${((98+(1*158)+1*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+              2 points: ${2*$<ratio>}% stored, ${((98+(2*158)+2*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+              3 points: ${3*$<ratio>}% stored, ${((98+(3*158)+3*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+              4 points: ${4*$<ratio>}% stored, ${((98+(4*158)+4*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+              5 points: ${5*$<ratio>}% stored, ${((98+(5*158)+5*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+ aura      Marked for Death. Taking $w1 damage after $d.
+ vars      $ratio=${12}
+           $maxAP=${0.04}
+           $attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}
+-          $coup=$?s14162[${$14162s1/100+1}][${1}]
++          $coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]
+ 
+ https://www.wowhead.com/forever/spell=1325756
+--- 1325757 Death Mark (Rank 3)
++++ 1325757 Death Mark (Rank 3)
+@@ -8,23 +8,23 @@
+ cost      1 combo points
+ range     20 yd
+ attrs     refund on miss, cannot crit, suppresses weapon procs
+ labels    20
+ proc      hears PROC_FLAG_TAKE_MELEE_SWING, PROC_FLAG_TAKE_MELEE_ABILITY, PROC_FLAG_TAKE_RANGED_ATTACK, PROC_FLAG_TAKE_RANGED_ABILITY, PROC_FLAG_TAKE_HELPFUL_ABILITY, PROC_FLAG_TAKE_HARMFUL_ABILITY, PROC_FLAG_TAKE_HELPFUL_SPELL, PROC_FLAG_TAKE_HARMFUL_SPELL, PROC_FLAG_TAKE_HARMFUL_PERIODIC, PROC_FLAG_TAKE_HELPFUL_PERIODIC; no roll, it fires whenever its condition is met
+ 
+ effect 1  0 physical damage every 6 s to the enemy (1 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=0 period=6000ms target=[6,0]
+ effect 2  a dummy aura to the enemy
+           E_APPLY_AURA A_DUMMY base=0 target=[6,0]
+ tooltip   Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After $d, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:
+              1 point  : ${1*$<ratio>}% stored, ${((138+(1*217)+1*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+              2 points: ${2*$<ratio>}% stored, ${((138+(2*217)+2*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+              3 points: ${3*$<ratio>}% stored, ${((138+(3*217)+3*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+              4 points: ${4*$<ratio>}% stored, ${((138+(4*217)+4*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+              5 points: ${5*$<ratio>}% stored, ${((138+(5*217)+5*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+ aura      Marked for Death. Taking $w1 damage after $d.
+ vars      $ratio=${12}
+           $maxAP=${0.04}
+           $attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}
+-          $coup=$?s14162[${$14162s1/100+1}][${1}]
++          $coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]
+ 
+ https://www.wowhead.com/forever/spell=1325757
+--- 1325758 Death Mark (Rank 4)
++++ 1325758 Death Mark (Rank 4)
+@@ -8,23 +8,23 @@
+ cost      1 combo points
+ range     20 yd
+ attrs     refund on miss, cannot crit, suppresses weapon procs
+ labels    20
+ proc      hears PROC_FLAG_TAKE_MELEE_SWING, PROC_FLAG_TAKE_MELEE_ABILITY, PROC_FLAG_TAKE_RANGED_ATTACK, PROC_FLAG_TAKE_RANGED_ABILITY, PROC_FLAG_TAKE_HELPFUL_ABILITY, PROC_FLAG_TAKE_HARMFUL_ABILITY, PROC_FLAG_TAKE_HELPFUL_SPELL, PROC_FLAG_TAKE_HARMFUL_SPELL, PROC_FLAG_TAKE_HARMFUL_PERIODIC, PROC_FLAG_TAKE_HELPFUL_PERIODIC; no roll, it fires whenever its condition is met
+ 
+ effect 1  0 physical damage every 6 s to the enemy (1 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=0 period=6000ms target=[6,0]
+ effect 2  a dummy aura to the enemy
+           E_APPLY_AURA A_DUMMY base=0 target=[6,0]
+ tooltip   Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After $d, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:
+              1 point  : ${1*$<ratio>}% stored, ${((156+(1*245)+1*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+              2 points: ${2*$<ratio>}% stored, ${((156+(2*245)+2*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+              3 points: ${3*$<ratio>}% stored, ${((156+(3*245)+3*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+              4 points: ${4*$<ratio>}% stored, ${((156+(4*245)+4*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+              5 points: ${5*$<ratio>}% stored, ${((156+(5*245)+5*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap
+ aura      Marked for Death. Taking $w1 damage after $d.
+ vars      $ratio=${12}
+           $maxAP=${0.04}
+           $attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}
+-          $coup=$?s14162[${$14162s1/100+1}][${1}]
++          $coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]
+ 
+ https://www.wowhead.com/forever/spell=1325758
+--- 16511 Hemorrhage
++++ 16511 Hemorrhage
+@@ -1,26 +1,26 @@
+ 16511 Hemorrhage
+ school    physical
+ defense   melee
+ duration  15 s
+ gcd       1 s
+ cost      35 energy
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss
+ labels    20
+ proc      hears PROC_FLAG_TAKE_MELEE_SWING, PROC_FLAG_TAKE_MELEE_ABILITY, PROC_FLAG_TAKE_RANGED_ATTACK, PROC_FLAG_TAKE_RANGED_ABILITY, PROC_FLAG_TAKE_HARMFUL_ABILITY, PROC_FLAG_TAKE_HARMFUL_SPELL; no roll, it fires whenever its condition is met
+ 
+ effect 1  normalised weapon damage to the enemy
+           E_NORMALIZED_WEAPON_DMG base=0 sp=1 target=[6,0]
+ effect 2  restores 1 combo point to the caster
+           E_ENERGIZE base=1 misc=4 target=[1,0]
+ effect 3  unrecognised shape
+-          E_APPLY_AURA A_MOD_SPELL_DAMAGE_FROM_CASTER base=15 family=8 mask=0x100100 target=[6,0]
+-effect 4  100% weapon damage to the enemy
+-          E_WEAPON_PERCENT_DAMAGE base=100 sp=1 target=[6,0]
+-effect 5  a dummy effect holding 145 to the enemy
+-          E_DUMMY base=145 sp=1 target=[6,0]
++          E_APPLY_AURA A_MOD_SPELL_DAMAGE_FROM_CASTER base=40 family=8 mask=0x100100 target=[6,0]
++effect 4  145% weapon damage to the enemy
++          E_WEAPON_PERCENT_DAMAGE base=145 sp=1 target=[6,0]
++effect 5  a dummy effect holding 210 to the enemy
++          E_DUMMY base=210 sp=1 target=[6,0]
+ tooltip   An instant strike that deals $m4% weapon damage ($m5% if a Dagger is equipped) and causes the target to take $m3% increased Rupture and Garrote damage from the Rogue. Lasts $d. Awards $s2 Combo $lPoint:Points;.
+ aura      Taking $w3% increased Rupture and Garrote damage from the caster.
+ 
+ https://www.wowhead.com/forever/spell=16511
+# shaman
+--- 16120 Call of Thunder
++++ 16120 Call of Thunder
+@@ -1,10 +1,12 @@
+ 16120 Call of Thunder
+ school    physical
+ attrs     passive
+ labels    24
+ 
+ effect 1  SPELLMOD_CRITICAL_CHANCE +5% on family 11 mask 0x3
+           E_APPLY_AURA A_ADD_FLAT_MODIFIER base=5 sp=1 misc=7 family=11 mask=0x3 target=[1,0]
+-tooltip   Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by $s1%.
++effect 2  SPELLMOD_COST -50% on family 11 mask 0x3
++          E_APPLY_AURA A_ADD_PCT_MODIFIER base=-50 sp=1 misc=14 family=11 mask=0x3 target=[1,0]
++tooltip   Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by $s1% and reduces their Mana cost by $s2%.
+ 
+ https://www.wowhead.com/forever/spell=16120
+--- 16166 Lightning Mastery
++++ 16166 Lightning Mastery
+@@ -1,16 +1,16 @@
+ 16166 Lightning Mastery
+ school    nature
+ defense   magic
+ duration  15 s
+-cooldown  180 s
++cooldown  120 s
+ charges   1
+ proc      hears PROC_FLAG_DEAL_MELEE_ABILITY, PROC_FLAG_DEAL_RANGED_ATTACK, PROC_FLAG_DEAL_RANGED_ABILITY, PROC_FLAG_DEAL_HELPFUL_ABILITY, PROC_FLAG_DEAL_HARMFUL_ABILITY, PROC_FLAG_DEAL_HELPFUL_SPELL, PROC_FLAG_DEAL_HARMFUL_SPELL; no roll, it fires whenever its condition is met; tooltip says one named ability
+ 
+ effect 1  SPELLMOD_CASTING_TIME -0.5 s on family 11 mask 0x1,0x1000
+           E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-500 misc=10 family=11 mask=0x1,0x1000 target=[1,0]
+ effect 2  SPELLMOD_COOLDOWN -100% on family 11 mask 0x2
+           E_APPLY_AURA A_ADD_PCT_MODIFIER base=-100 misc=11 family=11 mask=0x2 target=[1,0]
+ tooltip   Gain mastery over Lightning, reducing the cast time of your Lightning Bolt spell by ${$m1/-1000}.1 sec, and removing the cooldown from your Chain Lightning spell. Lasts $d.
+ aura      Lightning Bolt cast time reduced by ${$m1/-1000}.1 sec and Chain Lightning has no cooldown.
+ 
+ https://www.wowhead.com/forever/spell=16166
+--- 408498 Maelstrom Weapon
++++ 408498 Maelstrom Weapon
+@@ -1,16 +1,20 @@
+ 408498 Maelstrom Weapon
+ school    nature
+ attrs     passive, can proc from procs
+ labels    24
+ proc      hears PROC_FLAG_DEAL_MELEE_SWING, PROC_FLAG_DEAL_MELEE_ABILITY, PROC_FLAG_DEAL_HARMFUL_SPELL; no roll, it fires whenever its condition is met; tooltip says damaging spells only
+ refs      408505 Maelstrom Weapon
+ 
+ effect 1  a dummy aura holding 20
+           E_APPLY_AURA A_DUMMY base=20 target=[1,0]
+ effect 2  a dummy aura holding 2
+           E_APPLY_AURA A_DUMMY base=2 target=[1,0]
+ effect 3  a dummy aura holding 5
+           E_APPLY_AURA A_DUMMY base=5 target=[1,0]
+-tooltip   When you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by $m1%. Stacks up to $s3 times. Lasts $408505d.
++effect 4  +9% spell hit
++          E_APPLY_AURA A_MOD_SPELL_HIT_CHANCE base=9 target=[1,0]
++effect 5  a dummy aura holding 15
++          E_APPLY_AURA A_DUMMY base=15 target=[1,0]
++tooltip   Increases your chance to hit with spells by $m4% and when you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by $m1% and to increase its damage by $s5%. Stacks up to $s3 times. Lasts $408505d.
+ 
+ https://www.wowhead.com/forever/spell=408498
+--- 408505 Maelstrom Weapon
++++ 408505 Maelstrom Weapon
+@@ -1,17 +1,19 @@
+ 408505 Maelstrom Weapon
+ school    physical
+ defense   magic
+ duration  30 s
+ stack     up to 5
+ charges   1
+ labels    24
+ proc      hears PROC_FLAG_DEAL_HELPFUL_SPELL, PROC_FLAG_DEAL_HARMFUL_SPELL; no roll, it fires whenever its condition is met
+ 
+ effect 1  SPELLMOD_CASTING_TIME -20% on family 11 mask 0x1
+           E_APPLY_AURA A_ADD_PCT_MODIFIER base=-20 misc=10 family=11 mask=0x1 target=[1,0]
+ effect 2  SPELLMOD_COST -20% on family 11 mask 0x1
+           E_APPLY_AURA A_ADD_PCT_MODIFIER base=-20 misc=14 family=11 mask=0x1 target=[1,0]
++effect 3  SPELLMOD_DAMAGE +15% on family 11 mask 0x1
++          E_APPLY_AURA A_ADD_PCT_MODIFIER base=15 family=11 mask=0x1 target=[1,0]
+ tooltip   Reduces the cast time and Mana cost of your next Lightning Bolt spell.
+-aura      Reduces the cast time and Mana cost of your next Lightning Bolt spell by $w1%.
++aura      Reduces the cast time and Mana cost of your next Lightning Bolt spell by $w1% and increases its damage by $w3%.
+ 
+ https://www.wowhead.com/forever/spell=408505
