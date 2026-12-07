@@ -1332,8 +1332,8 @@ https://www.wowhead.com/forever/spell=28854
 school    physical
 duration  permanent
 
-effect 1  SPELLMOD_CASTING_TIME -20% on family 7 mask 0x10000000
-          E_APPLY_AURA A_ADD_PCT_MODIFIER base=-20 misc=10 family=7 mask=0x10000000 target=[1,0]
+effect 1  SPELLMOD_CASTING_TIME -20% on family 7 mask 0x10000000,0x0,0x200
+          E_APPLY_AURA A_ADD_PCT_MODIFIER base=-20 misc=10 family=7 mask=0x10000000,0x0,0x200 target=[1,0]
 
 https://www.wowhead.com/forever/spell=1293644
 =======
