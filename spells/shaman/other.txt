@@ -2548,10 +2548,8 @@ https://www.wowhead.com/forever/spell=1219365
 school    physical
 attrs     passive
 
-effect 1  unrecognised shape
-          E_APPLY_AURA A_MOD_COMBAT_RESULT_CHANCE2 base=-2 misc=2 target=[1,0]
-effect 2  unrecognised shape
-          E_APPLY_AURA A_MOD_COMBAT_RESULT_CHANCE2 base=-2 misc=4 target=[1,0]
+effect 1  +2 expertise
+          E_APPLY_AURA A_MOD_EXPERTISE base=2 target=[1,0]
 tooltip   Your Earth Shock ability never misses when used as a taunt, and your chance to be Dodged or Parried is reduced by $s1%.
 
 https://www.wowhead.com/forever/spell=1219382
@@ -2582,12 +2580,8 @@ https://www.wowhead.com/forever/spell=1219414
 school    physical
 attrs     passive
 
-effect 1  unrecognised shape
-          E_APPLY_AURA A_MOD_COMBAT_RESULT_CHANCE2 base=-2 misc=2 target=[1,0]
-effect 2  unrecognised shape
-          E_APPLY_AURA A_MOD_COMBAT_RESULT_CHANCE2 base=-2 misc=4 target=[1,0]
-effect 3  +2% spell hit
-          E_APPLY_AURA A_MOD_SPELL_HIT_CHANCE base=2 target=[1,0]
+effect 1  +2 expertise
+          E_APPLY_AURA A_MOD_EXPERTISE base=2 target=[1,0]
 tooltip   Your Menace ability never misses, and your chance to be Dodged or Parried or for your spells to miss is reduced by $s1%.
 
 https://www.wowhead.com/forever/spell=1219474
