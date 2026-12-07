@@ -1967,10 +1967,8 @@ https://www.wowhead.com/forever/spell=1218478
 school    physical
 attrs     passive
 
-effect 1  unrecognised shape
-          E_APPLY_AURA A_MOD_COMBAT_RESULT_CHANCE2 base=-2 misc=2 target=[1,0]
-effect 2  unrecognised shape
-          E_APPLY_AURA A_MOD_COMBAT_RESULT_CHANCE2 base=-2 misc=4 target=[1,0]
+effect 1  +2 expertise
+          E_APPLY_AURA A_MOD_EXPERTISE base=2 target=[1,0]
 tooltip   Your Growl ability never misses, and your chance to be Dodged or Parried is reduced by $s1%.
 
 https://www.wowhead.com/forever/spell=1218482
@@ -2036,10 +2034,8 @@ school    physical
 attrs     passive
 labels    3096
 
-effect 1  unrecognised shape
-          E_APPLY_AURA A_MOD_COMBAT_RESULT_CHANCE2 base=-5 misc=2 target=[1,0]
-effect 2  unrecognised shape
-          E_APPLY_AURA A_MOD_COMBAT_RESULT_CHANCE2 base=-5 misc=4 target=[1,0]
+effect 1  +5 expertise
+          E_APPLY_AURA A_MOD_EXPERTISE base=5 target=[1,0]
 tooltip   Your melee attacks have $s1% less chance to be Dodged or Parried.
 
 https://www.wowhead.com/forever/spell=1213201
