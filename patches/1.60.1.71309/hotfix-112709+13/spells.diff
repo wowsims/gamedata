@@ -1,0 +1,635 @@
+# hunter
+--- 136 Mend Pet (Rank 1)
++++ 136 Mend Pet (Rank 1)
+@@ -1,16 +1,16 @@
+ 136 Mend Pet (Rank 1)
+ school    nature
+ defense   magic
+ duration  5 s
+ gcd       1.5 s
+ cost      50 mana
+ range     20 yd
+ attrs     channeled, periodic can crit
+ labels    23
+ 
+-effect 1  20 healing every 1 s to the caster's pet (5 ticks, +0.14 spell power)
+-          E_APPLY_AURA A_PERIODIC_HEAL base=20 sp=0.14 period=1000ms target=[5,0]
++effect 1  25 healing every 1 s to the caster's pet (5 ticks, +0.175 spell power)
++          E_APPLY_AURA A_PERIODIC_HEAL base=25 sp=0.175 period=1000ms target=[5,0]
+ tooltip   Heals your pet $s1 health every second while you focus.  Lasts $d.
+ aura      Heals $s1 every second.
+ 
+ https://www.wowhead.com/forever/spell=136
+--- 3111 Mend Pet (Rank 2)
++++ 3111 Mend Pet (Rank 2)
+@@ -1,16 +1,16 @@
+ 3111 Mend Pet (Rank 2)
+ school    nature
+ defense   magic
+ duration  5 s
+ gcd       1.5 s
+ cost      90 mana
+ range     20 yd
+ attrs     channeled, periodic can crit
+ labels    23
+ 
+-effect 1  38 healing every 1 s to the caster's pet (5 ticks, +0.2 spell power)
+-          E_APPLY_AURA A_PERIODIC_HEAL base=38 sp=0.2 period=1000ms target=[5,0]
++effect 1  47.5 healing every 1 s to the caster's pet (5 ticks, +0.25 spell power)
++          E_APPLY_AURA A_PERIODIC_HEAL base=47.5 sp=0.25 period=1000ms target=[5,0]
+ tooltip   Heals your pet $s1 health every second while you focus.  Lasts $d.
+ aura      Heals $s1 every second.
+ 
+ https://www.wowhead.com/forever/spell=3111
+--- 3661 Mend Pet (Rank 3)
++++ 3661 Mend Pet (Rank 3)
+@@ -1,16 +1,16 @@
+ 3661 Mend Pet (Rank 3)
+ school    nature
+ defense   magic
+ duration  5 s
+ gcd       1.5 s
+ cost      155 mana
+ range     20 yd
+ attrs     channeled, periodic can crit
+ labels    23
+ 
+-effect 1  68 healing every 1 s to the caster's pet (5 ticks, +0.2 spell power)
+-          E_APPLY_AURA A_PERIODIC_HEAL base=68 sp=0.2 period=1000ms target=[5,0]
++effect 1  85 healing every 1 s to the caster's pet (5 ticks, +0.25 spell power)
++          E_APPLY_AURA A_PERIODIC_HEAL base=85 sp=0.25 period=1000ms target=[5,0]
+ tooltip   Heals your pet $s1 health every second while you focus.  Lasts $d.
+ aura      Heals $s1 every second.
+ 
+ https://www.wowhead.com/forever/spell=3661
+--- 3662 Mend Pet (Rank 4)
++++ 3662 Mend Pet (Rank 4)
+@@ -1,16 +1,16 @@
+ 3662 Mend Pet (Rank 4)
+ school    nature
+ defense   magic
+ duration  5 s
+ gcd       1.5 s
+ cost      225 mana
+ range     20 yd
+ attrs     channeled, periodic can crit
+ labels    23
+ 
+-effect 1  103 healing every 1 s to the caster's pet (5 ticks, +0.2 spell power)
+-          E_APPLY_AURA A_PERIODIC_HEAL base=103 sp=0.2 period=1000ms target=[5,0]
++effect 1  128.75 healing every 1 s to the caster's pet (5 ticks, +0.25 spell power)
++          E_APPLY_AURA A_PERIODIC_HEAL base=128.75 sp=0.25 period=1000ms target=[5,0]
+ tooltip   Heals your pet $s1 health every second while you focus.  Lasts $d.
+ aura      Heals $s1 every second.
+ 
+ https://www.wowhead.com/forever/spell=3662
+--- 13542 Mend Pet (Rank 5)
++++ 13542 Mend Pet (Rank 5)
+@@ -1,16 +1,16 @@
+ 13542 Mend Pet (Rank 5)
+ school    nature
+ defense   magic
+ duration  5 s
+ gcd       1.5 s
+ cost      300 mana
+ range     20 yd
+ attrs     channeled, periodic can crit
+ labels    23
+ 
+-effect 1  142 healing every 1 s to the caster's pet (5 ticks, +0.2 spell power)
+-          E_APPLY_AURA A_PERIODIC_HEAL base=142 sp=0.2 period=1000ms target=[5,0]
++effect 1  177.5 healing every 1 s to the caster's pet (5 ticks, +0.25 spell power)
++          E_APPLY_AURA A_PERIODIC_HEAL base=177.5 sp=0.25 period=1000ms target=[5,0]
+ tooltip   Heals your pet $s1 health every second while you focus.  Lasts $d.
+ aura      Heals $s1 every second.
+ 
+ https://www.wowhead.com/forever/spell=13542
+--- 13543 Mend Pet (Rank 6)
++++ 13543 Mend Pet (Rank 6)
+@@ -1,16 +1,16 @@
+ 13543 Mend Pet (Rank 6)
+ school    nature
+ defense   magic
+ duration  5 s
+ gcd       1.5 s
+ cost      385 mana
+ range     20 yd
+ attrs     channeled, periodic can crit
+ labels    23
+ 
+-effect 1  189 healing every 1 s to the caster's pet (5 ticks, +0.2 spell power)
+-          E_APPLY_AURA A_PERIODIC_HEAL base=189 sp=0.2 period=1000ms target=[5,0]
++effect 1  236.25 healing every 1 s to the caster's pet (5 ticks, +0.25 spell power)
++          E_APPLY_AURA A_PERIODIC_HEAL base=236.25 sp=0.25 period=1000ms target=[5,0]
+ tooltip   Heals your pet $s1 health every second while you focus.  Lasts $d.
+ aura      Heals $s1 every second.
+ 
+ https://www.wowhead.com/forever/spell=13543
+--- 13544 Mend Pet (Rank 7)
++++ 13544 Mend Pet (Rank 7)
+@@ -1,16 +1,16 @@
+ 13544 Mend Pet (Rank 7)
+ school    nature
+ defense   magic
+ duration  5 s
+ gcd       1.5 s
+ cost      480 mana
+ range     20 yd
+ attrs     channeled, periodic can crit
+ labels    23
+ 
+-effect 1  245 healing every 1 s to the caster's pet (5 ticks, +0.2 spell power)
+-          E_APPLY_AURA A_PERIODIC_HEAL base=245 sp=0.2 period=1000ms target=[5,0]
++effect 1  306.25 healing every 1 s to the caster's pet (5 ticks, +0.25 spell power)
++          E_APPLY_AURA A_PERIODIC_HEAL base=306.25 sp=0.25 period=1000ms target=[5,0]
+ tooltip   Heals your pet $s1 health every second while you focus.  Lasts $d.
+ aura      Heals $s1 every second.
+ 
+ https://www.wowhead.com/forever/spell=13544
+--- 415429 Hunter Pet Scaling
++++ 415429 Hunter Pet Scaling
+@@ -26,22 +26,24 @@
+ effect 10 +0% physical hit
+           E_APPLY_AURA A_MOD_HIT_CHANCE base=0 target=[1,0]
+ effect 11 +0% spell hit
+           E_APPLY_AURA A_MOD_SPELL_HIT_CHANCE base=0 target=[1,0]
+ effect 12 +0% melee haste
+           E_APPLY_AURA A_MOD_MELEE_HASTE_3 base=0 target=[1,0]
+ effect 13 +0% cast speed
+           E_APPLY_AURA A_MOD_CASTING_SPEED_NOT_STACK base=0 target=[1,0]
+ effect 14 +0% physical crit
+           E_APPLY_AURA A_MOD_WEAPON_CRIT_PERCENT base=0 target=[1,0]
+ effect 15 +0% spell crit
+           E_APPLY_AURA A_MOD_SPELL_CRIT_CHANCE base=0 target=[1,0]
+ effect 16 unrecognised shape
+           E_APPLY_AURA A_MOD_MAX_POWER base=50 misc=2 target=[1,0]
+ effect 17 unrecognised shape
+           E_APPLY_AURA A_MOD_COMBAT_RESULT_CHANCE2 base=0 misc=4 target=[1,0]
+ effect 18 unrecognised shape
+           E_APPLY_AURA A_MOD_COMBAT_RESULT_CHANCE2 base=0 misc=2 target=[1,0]
+ effect 19 +0% dodge chance
+           E_APPLY_AURA A_MOD_DODGE_PERCENT base=0 target=[1,0]
++effect 20 unrecognised shape
++          E_APPLY_AURA A_MOD_AUTOATTACK_DAMAGE base=-20 target=[1,0]
+ 
+ https://www.wowhead.com/forever/spell=415429
+--- 416189 Warlock Pet Scaling
++++ 416189 Warlock Pet Scaling
+@@ -26,22 +26,24 @@
+ effect 11 +0% spell hit
+           E_APPLY_AURA A_MOD_SPELL_HIT_CHANCE base=0 target=[1,0]
+ effect 12 +0% melee haste
+           E_APPLY_AURA A_MOD_MELEE_HASTE_3 base=0 target=[1,0]
+ effect 13 +0% cast speed
+           E_APPLY_AURA A_MOD_CASTING_SPEED_NOT_STACK base=0 target=[1,0]
+ effect 14 +0% physical crit
+           E_APPLY_AURA A_MOD_WEAPON_CRIT_PERCENT base=0 target=[1,0]
+ effect 15 +0% spell crit
+           E_APPLY_AURA A_MOD_SPELL_CRIT_CHANCE base=0 target=[1,0]
+ effect 16 +0 intellect
+           E_APPLY_AURA A_MOD_STAT base=0 misc=3 target=[1,0]
+ effect 17 +0 mana per 5 s
+           E_APPLY_AURA A_MOD_POWER_REGEN base=0 target=[1,0]
+ effect 18 unrecognised shape
+           E_APPLY_AURA A_MOD_COMBAT_RESULT_CHANCE2 base=0 misc=4 target=[1,0]
+ effect 19 unrecognised shape
+           E_APPLY_AURA A_MOD_COMBAT_RESULT_CHANCE2 base=0 misc=2 target=[1,0]
+ effect 20 +0 healing power
+           E_APPLY_AURA A_MOD_HEALING_DONE base=0 misc=126 target=[1,0]
++effect 21 unrecognised shape
++          E_APPLY_AURA A_MOD_AUTOATTACK_DAMAGE base=-20 target=[1,0]
+ 
+ https://www.wowhead.com/forever/spell=416189
+# priest
+--- 15229 Crystal Restore
++++ 15229 Crystal Restore
+@@ -1,12 +1,12 @@
+ 15229 Crystal Restore
+ school    holy
+ defense   magic
+ duration  15 s
+ range     40 yd
+ 
+-effect 1  134 healing every 3 s to the friendly target (5 ticks)
+-          E_APPLY_AURA A_PERIODIC_HEAL base=134 period=3000ms target=[21,0]
++effect 1  168 healing every 3 s to the friendly target (5 ticks)
++          E_APPLY_AURA A_PERIODIC_HEAL base=168 period=3000ms target=[21,0]
+ tooltip   Heals the target of $o1 damage over $d.
+ aura      Healing $s1 damage every $t1 seconds.
+ 
+ https://www.wowhead.com/forever/spell=15229
+# warlock
+--- 755 Health Funnel (Rank 1)
++++ 755 Health Funnel (Rank 1)
+@@ -1,22 +1,22 @@
+ 755 Health Funnel (Rank 1)
+ school    shadow
+ defense   magic
+ duration  10 s
+ gcd       1.5 s
+ cost      11 health
+ range     20 yd
+ attrs     channeled, cannot crit
+ labels    19
+ 
+-effect 1  12 healing every 1 s to the caster's pet (10 ticks)
+-          E_APPLY_AURA A_PERIODIC_HEAL base=12 period=1000ms amplitude=2.2 target=[5,0]
++effect 1  15 healing every 1 s to the caster's pet (10 ticks)
++          E_APPLY_AURA A_PERIODIC_HEAL base=15 period=1000ms amplitude=2.2 target=[5,0]
+ effect 2  unrecognised shape
+           E_APPLY_AURA A_MOD_HEALTH_REGEN_PERCENT base=-100 target=[1,0]
+ effect 3  +0% threat to the caster's pet
+           E_APPLY_AURA A_MOD_THREAT base=0 amplitude=2.2 misc=127 target=[5,0]
+ effect 4  5.45 shadow damage every 1 s (10 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=5.45 period=1000ms target=[1,0]
+ tooltip   Gives $s1 health to the caster's pet every second for $d as long as the caster channels. Generates reduced threat.
+ aura      Transferring Life.$?s18703[ Threat generation increased by $w3%.][]
+ 
+ https://www.wowhead.com/forever/spell=755
+--- 3698 Health Funnel (Rank 2)
++++ 3698 Health Funnel (Rank 2)
+@@ -1,22 +1,22 @@
+ 3698 Health Funnel (Rank 2)
+ school    shadow
+ defense   magic
+ duration  10 s
+ gcd       1.5 s
+ cost      15 health
+ range     20 yd
+ attrs     channeled, cannot crit
+ labels    19
+ 
+-effect 1  24 healing every 1 s to the caster's pet (10 ticks)
+-          E_APPLY_AURA A_PERIODIC_HEAL base=24 period=1000ms amplitude=2.25 target=[5,0]
++effect 1  30 healing every 1 s to the caster's pet (10 ticks)
++          E_APPLY_AURA A_PERIODIC_HEAL base=30 period=1000ms amplitude=2.25 target=[5,0]
+ effect 2  unrecognised shape
+           E_APPLY_AURA A_MOD_HEALTH_REGEN_PERCENT base=-100 target=[1,0]
+ effect 3  +0% threat to the caster's pet
+           E_APPLY_AURA A_MOD_THREAT base=0 amplitude=2.2 misc=127 target=[5,0]
+ effect 4  10.49 shadow damage every 1 s (10 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=10.49 period=1000ms target=[1,0]
+ tooltip   Gives $s1 health to the caster's pet every second for $d as long as the caster channels. Generates reduced threat.
+ aura      Transferring Life.$?s18703[ Threat generation increased by $w3%.][]
+ 
+ https://www.wowhead.com/forever/spell=3698
+--- 3699 Health Funnel (Rank 3)
++++ 3699 Health Funnel (Rank 3)
+@@ -1,22 +1,22 @@
+ 3699 Health Funnel (Rank 3)
+ school    shadow
+ defense   magic
+ duration  10 s
+ gcd       1.5 s
+ cost      24 health
+ range     20 yd
+ attrs     channeled, cannot crit
+ labels    19
+ 
+-effect 1  43 healing every 1 s to the caster's pet (10 ticks)
+-          E_APPLY_AURA A_PERIODIC_HEAL base=43 period=1000ms amplitude=2.42 target=[5,0]
++effect 1  54 healing every 1 s to the caster's pet (10 ticks)
++          E_APPLY_AURA A_PERIODIC_HEAL base=54 period=1000ms amplitude=2.42 target=[5,0]
+ effect 2  unrecognised shape
+           E_APPLY_AURA A_MOD_HEALTH_REGEN_PERCENT base=-100 target=[1,0]
+ effect 3  +0% threat to the caster's pet
+           E_APPLY_AURA A_MOD_THREAT base=0 amplitude=2.2 misc=127 target=[5,0]
+ effect 4  17 shadow damage every 1 s (10 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=17 period=1000ms target=[1,0]
+ tooltip   Gives $s1 health to the caster's pet every second for $d as long as the caster channels. Generates reduced threat.
+ aura      Transferring Life.$?s18703[ Threat generation increased by $w3%.][]
+ 
+ https://www.wowhead.com/forever/spell=3699
+--- 3700 Health Funnel (Rank 4)
++++ 3700 Health Funnel (Rank 4)
+@@ -1,22 +1,22 @@
+ 3700 Health Funnel (Rank 4)
+ school    shadow
+ defense   magic
+ duration  10 s
+ gcd       1.5 s
+ cost      39 health
+ range     20 yd
+ attrs     channeled, cannot crit
+ labels    19
+ 
+-effect 1  64 healing every 1 s to the caster's pet (10 ticks)
+-          E_APPLY_AURA A_PERIODIC_HEAL base=64 period=1000ms amplitude=2.5 target=[5,0]
++effect 1  80 healing every 1 s to the caster's pet (10 ticks)
++          E_APPLY_AURA A_PERIODIC_HEAL base=80 period=1000ms amplitude=2.5 target=[5,0]
+ effect 2  unrecognised shape
+           E_APPLY_AURA A_MOD_HEALTH_REGEN_PERCENT base=-100 target=[1,0]
+ effect 3  +0% threat to the caster's pet
+           E_APPLY_AURA A_MOD_THREAT base=0 amplitude=2.2 misc=127 target=[5,0]
+ effect 4  25.4 shadow damage every 1 s (10 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=25.4 period=1000ms target=[1,0]
+ tooltip   Gives $s1 health to the caster's pet every second for $d as long as the caster channels. Generates reduced threat.
+ aura      Transferring Life.$?s18703[ Threat generation increased by $w3%.][]
+ 
+ https://www.wowhead.com/forever/spell=3700
+--- 11693 Health Funnel (Rank 5)
++++ 11693 Health Funnel (Rank 5)
+@@ -1,22 +1,22 @@
+ 11693 Health Funnel (Rank 5)
+ school    shadow
+ defense   magic
+ duration  10 s
+ gcd       1.5 s
+ cost      45 health
+ range     20 yd
+ attrs     channeled, cannot crit
+ labels    19
+ 
+-effect 1  89 healing every 1 s to the caster's pet (10 ticks)
+-          E_APPLY_AURA A_PERIODIC_HEAL base=89 period=1000ms amplitude=2.5 target=[5,0]
++effect 1  111 healing every 1 s to the caster's pet (10 ticks)
++          E_APPLY_AURA A_PERIODIC_HEAL base=111 period=1000ms amplitude=2.5 target=[5,0]
+ effect 2  unrecognised shape
+           E_APPLY_AURA A_MOD_HEALTH_REGEN_PERCENT base=-100 target=[1,0]
+ effect 3  +0% threat to the caster's pet
+           E_APPLY_AURA A_MOD_THREAT base=0 amplitude=2.2 misc=127 target=[5,0]
+ effect 4  35 shadow damage every 1 s (10 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=35 period=1000ms target=[1,0]
+ tooltip   Gives $s1 health to the caster's pet every second for $d as long as the caster channels. Generates reduced threat.
+ aura      Transferring Life.$?s18703[ Threat generation increased by $w3%.][]
+ 
+ https://www.wowhead.com/forever/spell=11693
+--- 11694 Health Funnel (Rank 6)
++++ 11694 Health Funnel (Rank 6)
+@@ -1,22 +1,22 @@
+ 11694 Health Funnel (Rank 6)
+ school    shadow
+ defense   magic
+ duration  10 s
+ gcd       1.5 s
+ cost      62 health
+ range     20 yd
+ attrs     channeled, cannot crit
+ labels    19
+ 
+-effect 1  119 healing every 1 s to the caster's pet (10 ticks)
+-          E_APPLY_AURA A_PERIODIC_HEAL base=119 period=1000ms amplitude=2.5 target=[5,0]
++effect 1  149 healing every 1 s to the caster's pet (10 ticks)
++          E_APPLY_AURA A_PERIODIC_HEAL base=149 period=1000ms amplitude=2.5 target=[5,0]
+ effect 2  unrecognised shape
+           E_APPLY_AURA A_MOD_HEALTH_REGEN_PERCENT base=-100 target=[1,0]
+ effect 3  +0% threat to the caster's pet
+           E_APPLY_AURA A_MOD_THREAT base=0 amplitude=2.2 misc=127 target=[5,0]
+ effect 4  47 shadow damage every 1 s (10 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=47 period=1000ms target=[1,0]
+ tooltip   Gives $s1 health to the caster's pet every second for $d as long as the caster channels. Generates reduced threat.
+ aura      Transferring Life.$?s18703[ Threat generation increased by $w3%.][]
+ 
+ https://www.wowhead.com/forever/spell=11694
+--- 11695 Health Funnel (Rank 7)
++++ 11695 Health Funnel (Rank 7)
+@@ -1,22 +1,22 @@
+ 11695 Health Funnel (Rank 7)
+ school    shadow
+ defense   magic
+ duration  10 s
+ gcd       1.5 s
+ cost      79 health
+ range     20 yd
+ attrs     channeled, cannot crit
+ labels    19
+ 
+-effect 1  153 healing every 1 s to the caster's pet (10 ticks)
+-          E_APPLY_AURA A_PERIODIC_HEAL base=153 period=1000ms amplitude=2.5 target=[5,0]
++effect 1  191.25 healing every 1 s to the caster's pet (10 ticks)
++          E_APPLY_AURA A_PERIODIC_HEAL base=191.25 period=1000ms amplitude=2.5 target=[5,0]
+ effect 2  unrecognised shape
+           E_APPLY_AURA A_MOD_HEALTH_REGEN_PERCENT base=-100 target=[1,0]
+ effect 3  +0% threat to the caster's pet
+           E_APPLY_AURA A_MOD_THREAT base=0 amplitude=2.2 misc=127 target=[5,0]
+ effect 4  61.2 shadow damage every 1 s (10 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=61.2 period=1000ms target=[1,0]
+ tooltip   Gives $s1 health to the caster's pet every second for $d as long as the caster channels. Generates reduced threat.
+ aura      Transferring Life.$?s18703[ Threat generation increased by $w3%.][]
+ 
+ https://www.wowhead.com/forever/spell=11695
+--- 5723 Greater Healthstone
++++ 5723 Greater Healthstone
+@@ -1,10 +1,10 @@
+ 5723 Greater Healthstone
+ school    physical
+ defense   magic
+ labels    19
+ 
+-effect 1  960 healing to the caster
+-          E_HEAL base=960 target=[1,0]
++effect 1  1200 healing to the caster
++          E_HEAL base=1200 target=[1,0]
+ tooltip   Instantly restores $s1 life.
+ 
+ https://www.wowhead.com/forever/spell=5723
+--- 23474 Greater Healthstone
++++ 23474 Greater Healthstone
+@@ -1,10 +1,10 @@
+ 23474 Greater Healthstone
+ school    physical
+ defense   magic
+ labels    19
+ 
+-effect 1  880 healing to the caster
+-          E_HEAL base=880 target=[1,0]
++effect 1  1100 healing to the caster
++          E_HEAL base=1100 target=[1,0]
+ tooltip   Instantly restores $s1 life.
+ 
+ https://www.wowhead.com/forever/spell=23474
+--- 23475 Greater Healthstone
++++ 23475 Greater Healthstone
+@@ -1,10 +1,10 @@
+ 23475 Greater Healthstone
+ school    physical
+ defense   magic
+ labels    19
+ 
+-effect 1  960 healing to the caster
+-          E_HEAL base=960 target=[1,0]
++effect 1  1200 healing to the caster
++          E_HEAL base=1200 target=[1,0]
+ tooltip   Instantly restores $s1 life.
+ 
+ https://www.wowhead.com/forever/spell=23475
+--- 5720 Healthstone
++++ 5720 Healthstone
+@@ -1,10 +1,10 @@
+ 5720 Healthstone
+ school    physical
+ defense   magic
+ labels    19
+ 
+-effect 1  600 healing to the caster
+-          E_HEAL base=600 target=[1,0]
++effect 1  750 healing to the caster
++          E_HEAL base=750 target=[1,0]
+ tooltip   Instantly restores $s1 life.
+ 
+ https://www.wowhead.com/forever/spell=5720
+--- 23472 Healthstone
++++ 23472 Healthstone
+@@ -1,10 +1,10 @@
+ 23472 Healthstone
+ school    physical
+ defense   magic
+ labels    19
+ 
+-effect 1  550 healing to the caster
+-          E_HEAL base=550 target=[1,0]
++effect 1  688 healing to the caster
++          E_HEAL base=688 target=[1,0]
+ tooltip   Instantly restores $s1 life.
+ 
+ https://www.wowhead.com/forever/spell=23472
+--- 23473 Healthstone
++++ 23473 Healthstone
+@@ -1,10 +1,10 @@
+ 23473 Healthstone
+ school    physical
+ defense   magic
+ labels    19
+ 
+-effect 1  600 healing to the caster
+-          E_HEAL base=600 target=[1,0]
++effect 1  750 healing to the caster
++          E_HEAL base=750 target=[1,0]
+ tooltip   Instantly restores $s1 life.
+ 
+ https://www.wowhead.com/forever/spell=23473
+--- 6263 Lesser Healthstone
++++ 6263 Lesser Healthstone
+@@ -1,10 +1,10 @@
+ 6263 Lesser Healthstone
+ school    physical
+ defense   magic
+ labels    19
+ 
+-effect 1  300 healing to the caster
+-          E_HEAL base=300 target=[1,0]
++effect 1  375 healing to the caster
++          E_HEAL base=375 target=[1,0]
+ tooltip   Instantly restores $s1 life.
+ 
+ https://www.wowhead.com/forever/spell=6263
+--- 23470 Lesser Healthstone
++++ 23470 Lesser Healthstone
+@@ -1,10 +1,10 @@
+ 23470 Lesser Healthstone
+ school    physical
+ defense   magic
+ labels    19
+ 
+-effect 1  275 healing to the caster
+-          E_HEAL base=275 target=[1,0]
++effect 1  344 healing to the caster
++          E_HEAL base=344 target=[1,0]
+ tooltip   Instantly restores $s1 life.
+ 
+ https://www.wowhead.com/forever/spell=23470
+--- 23471 Lesser Healthstone
++++ 23471 Lesser Healthstone
+@@ -1,10 +1,10 @@
+ 23471 Lesser Healthstone
+ school    physical
+ defense   magic
+ labels    19
+ 
+-effect 1  300 healing to the caster
+-          E_HEAL base=300 target=[1,0]
++effect 1  375 healing to the caster
++          E_HEAL base=375 target=[1,0]
+ tooltip   Instantly restores $s1 life.
+ 
+ https://www.wowhead.com/forever/spell=23471
+--- 11732 Major Healthstone
++++ 11732 Major Healthstone
+@@ -1,10 +1,10 @@
+ 11732 Major Healthstone
+ school    physical
+ defense   magic
+ labels    19
+ 
+-effect 1  1440 healing to the caster
+-          E_HEAL base=1440 target=[1,0]
++effect 1  1800 healing to the caster
++          E_HEAL base=1800 target=[1,0]
+ tooltip   Instantly restores $s1 life.
+ 
+ https://www.wowhead.com/forever/spell=11732
+--- 23476 Major Healthstone
++++ 23476 Major Healthstone
+@@ -1,10 +1,10 @@
+ 23476 Major Healthstone
+ school    physical
+ defense   magic
+ labels    19
+ 
+-effect 1  1320 healing to the caster
+-          E_HEAL base=1320 target=[1,0]
++effect 1  1650 healing to the caster
++          E_HEAL base=1650 target=[1,0]
+ tooltip   Instantly restores $s1 life.
+ 
+ https://www.wowhead.com/forever/spell=23476
+--- 23477 Major Healthstone
++++ 23477 Major Healthstone
+@@ -1,10 +1,10 @@
+ 23477 Major Healthstone
+ school    physical
+ defense   magic
+ labels    19
+ 
+-effect 1  1440 healing to the caster
+-          E_HEAL base=1440 target=[1,0]
++effect 1  1800 healing to the caster
++          E_HEAL base=1800 target=[1,0]
+ tooltip   Instantly restores $s1 life.
+ 
+ https://www.wowhead.com/forever/spell=23477
+--- 6262 Minor Healthstone
++++ 6262 Minor Healthstone
+@@ -1,10 +1,10 @@
+ 6262 Minor Healthstone
+ school    physical
+ defense   magic
+ labels    19
+ 
+-effect 1  120 healing to the caster
+-          E_HEAL base=120 target=[1,0]
++effect 1  150 healing to the caster
++          E_HEAL base=150 target=[1,0]
+ tooltip   Instantly restores $s1 life.
+ 
+ https://www.wowhead.com/forever/spell=6262
+--- 23468 Minor Healthstone
++++ 23468 Minor Healthstone
+@@ -1,10 +1,10 @@
+ 23468 Minor Healthstone
+ school    physical
+ defense   magic
+ labels    19
+ 
+-effect 1  110 healing to the caster
+-          E_HEAL base=110 target=[1,0]
++effect 1  138 healing to the caster
++          E_HEAL base=138 target=[1,0]
+ tooltip   Instantly restores $s1 life.
+ 
+ https://www.wowhead.com/forever/spell=23468
+--- 23469 Minor Healthstone
++++ 23469 Minor Healthstone
+@@ -1,10 +1,10 @@
+ 23469 Minor Healthstone
+ school    physical
+ defense   magic
+ labels    19
+ 
+-effect 1  120 healing to the caster
+-          E_HEAL base=120 target=[1,0]
++effect 1  150 healing to the caster
++          E_HEAL base=150 target=[1,0]
+ tooltip   Instantly restores $s1 life.
+ 
+ https://www.wowhead.com/forever/spell=23469
