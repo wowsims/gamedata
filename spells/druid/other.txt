@@ -45,8 +45,8 @@ https://www.wowhead.com/forever/spell=1301073
 school    physical
 attrs     passive
 
-effect 1  SPELLMOD_DURATION +3 s on family 7 mask 0x200000
-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=3000 misc=1 family=7 mask=0x200000 target=[1,0]
+effect 1  SPELLMOD_DURATION +4 s on family 7 mask 0x200000
+          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=4000 misc=1 family=7 mask=0x200000 target=[1,0]
 tooltip   Increases the duration of your Insect Swarm spell by ${$m1/1000} sec.
 
 https://www.wowhead.com/forever/spell=1301242
