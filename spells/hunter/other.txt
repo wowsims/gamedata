@@ -1907,7 +1907,9 @@ effect 1  2000 nature damage to every enemy in the target area
           E_SCHOOL_DAMAGE base=2000 sp=1 radius=5 target=[53,16]
 effect 2  unrecognised shape
           E_TRIGGER_MISSILE base=0 sp=1 trigger=1294208 radius=5 target=[16,0]
-tooltip   Tosses a spear of flame, inflicting $s1 Fire damage to an enemy, as well as scorching any other enemies in the vicinity of the target.
+tooltip   Tosses a poisoned spear, inflicting $s1 Nature damage to an enemy, as well as other enemies in the vicinity of the target.
+
+          Applies a slowing poison to all affected targets.
 
 https://www.wowhead.com/forever/spell=1294189
 =======
