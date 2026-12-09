@@ -1,0 +1,20 @@
+# hunter
+--- 1294189 Poison Spear
++++ 1294189 Poison Spear
+@@ -1,16 +0,0 @@
+-1294189 Poison Spear
+-school    nature
+-defense   ranged
+-cast      2 s
+-range     45 yd
+-equip     needs a thrown
+-
+-effect 1  2000 nature damage to every enemy in the target area
+-          E_SCHOOL_DAMAGE base=2000 sp=1 radius=5 target=[53,16]
+-effect 2  unrecognised shape
+-          E_TRIGGER_MISSILE base=0 sp=1 trigger=1294208 radius=5 target=[16,0]
+-tooltip   Tosses a poisoned spear, inflicting $s1 Nature damage to an enemy, as well as other enemies in the vicinity of the target.
+-
+-          Applies a slowing poison to all affected targets.
+-
+-https://www.wowhead.com/forever/spell=1294189
