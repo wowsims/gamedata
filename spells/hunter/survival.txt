@@ -223,14 +223,13 @@ https://www.wowhead.com/forever/spell=19184
 13812 Explosive Trap (Rank 1)
 school    fire
 defense   magic
-duration  20 s
-attrs     periodic can crit
+attrs     not a proc
 labels    23
 
-effect 1  104–135 fire damage to every enemy around the caster (at level 60)
-          E_SCHOOL_DAMAGE base=115 ppl=0.8 variance=0.26086956 radius=10 target=[22,15]
-effect 2  unrecognised shape
-          E_PERSISTENT_AREA_AURA A_PERIODIC_DAMAGE base=15 period=2000ms radius=10 target=[28,0]
+effect 1  104–135 fire damage to every enemy in the area (at level 60)
+          E_SCHOOL_DAMAGE base=115 ppl=0.8 variance=0.26086956 radius=10 target=[22,7]
+effect 2  casts 1334727 Explosive Trap
+          E_TRIGGER_SPELL base=0 ppl=1.2 variance=0.24454148 trigger=1334727 target=[18,0]
 aura      $s2 Fire damage every $t2 seconds.
 
 https://www.wowhead.com/forever/spell=13812
@@ -242,25 +241,24 @@ cooldown  30 s (category)
 gcd       1.5 s
 cost      275 mana
 labels    23
-refs      13812 Explosive Trap
+refs      13812 Explosive Trap, 1334727 Explosive Trap
 
 effect 1  unrecognised shape
           E_SUMMON_OBJECT_SLOT1 base=0 sp=1 misc=164839 misc2=3 target=[47,0]
-tooltip   Place a Fire trap that explodes when an enemy approaches, causing $13812s1 Fire damage and $13812o2 additional Fire damage over $13812d to all within $13812a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.
+tooltip   Place a Fire trap that explodes when an enemy approaches, causing $13812s1 Fire damage and $1334727o1 additional Fire damage over $1334727d to all within $13812a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.
 
 https://www.wowhead.com/forever/spell=13813
 =======
 14314 Explosive Trap (Rank 2)
 school    fire
 defense   magic
-duration  20 s
-attrs     periodic can crit
+attrs     not a proc
 labels    23
 
-effect 1  145–193 fire damage to every enemy around the caster (at level 60)
-          E_SCHOOL_DAMAGE base=163 ppl=1 variance=0.29447854 radius=10 target=[22,15]
-effect 2  unrecognised shape
-          E_PERSISTENT_AREA_AURA A_PERIODIC_DAMAGE base=24 period=2000ms radius=10 target=[28,0]
+effect 1  145–193 fire damage to every enemy in the area (at level 60)
+          E_SCHOOL_DAMAGE base=163 ppl=1 variance=0.29447854 radius=10 target=[22,7]
+effect 2  casts 1334724 Explosive Trap
+          E_TRIGGER_SPELL base=0 ppl=1.2 variance=0.24454148 trigger=1334724 target=[18,0]
 aura      $s2 Fire damage every $t2 seconds.
 
 https://www.wowhead.com/forever/spell=14314
@@ -268,14 +266,13 @@ https://www.wowhead.com/forever/spell=14314
 14315 Explosive Trap (Rank 3)
 school    fire
 defense   magic
-duration  20 s
-attrs     periodic can crit, not a proc
+attrs     not a proc
 labels    23
 
 effect 1  208–265 fire damage to every enemy in the area (at level 60)
           E_SCHOOL_DAMAGE base=229 ppl=1.2 variance=0.24454148 radius=10 target=[22,7]
-effect 2  unrecognised shape
-          E_PERSISTENT_AREA_AURA A_PERIODIC_DAMAGE base=33 period=2000ms radius=10 target=[28,0]
+effect 2  casts 1334709 Explosive Trap
+          E_TRIGGER_SPELL base=0 ppl=1.2 variance=0.24454148 trigger=1334709 target=[18,0]
 aura      $s2 Fire damage every $t2 seconds.
 
 https://www.wowhead.com/forever/spell=14315
@@ -287,11 +284,11 @@ cooldown  30 s (category)
 gcd       1.5 s
 cost      395 mana
 labels    23
-refs      14314 Explosive Trap
+refs      14314 Explosive Trap, 1334724 Explosive Trap
 
 effect 1  unrecognised shape
           E_SUMMON_OBJECT_SLOT1 base=0 sp=1 misc=164879 misc2=3 target=[47,0]
-tooltip   Place a Fire trap that explodes when an enemy approaches, causing $14314s1 Fire damage and $14314o2 additional Fire damage over $14314d to all within $14314a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.
+tooltip   Place a Fire trap that explodes when an enemy approaches, causing $14314s1 Fire damage and $1334724o1 additional Fire damage over $1334724d to all within $14314a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.
 
 https://www.wowhead.com/forever/spell=14316
 =======
@@ -302,13 +299,52 @@ cooldown  30 s (category)
 gcd       1.5 s
 cost      520 mana
 labels    23
-refs      14315 Explosive Trap
+refs      14315 Explosive Trap, 1334709 Explosive Trap
 
 effect 1  unrecognised shape
           E_SUMMON_OBJECT_SLOT1 base=0 sp=1 misc=164880 misc2=3 target=[47,0]
-tooltip   Place a Fire trap that explodes when an enemy approaches, causing $14315s1 Fire damage and $14315o2 additional Fire damage over $14315d to all within $14315a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.
+tooltip   Place a Fire trap that explodes when an enemy approaches, causing $14315s1 Fire damage and $1334709o1 additional Fire damage over $1334709d to all within $14315a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.
 
 https://www.wowhead.com/forever/spell=14317
+=======
+1334709 Explosive Trap (Rank 3)
+school    fire
+defense   magic
+duration  20 s
+attrs     periodic can crit, not a proc
+labels    23
+
+effect 1  unrecognised shape
+          E_PERSISTENT_AREA_AURA A_PERIODIC_DAMAGE base=33 period=2000ms radius=10 target=[28,0]
+aura      $s2 Fire damage every $t2 seconds.
+
+https://www.wowhead.com/forever/spell=1334709
+=======
+1334724 Explosive Trap (Rank 2)
+school    fire
+defense   magic
+duration  20 s
+attrs     periodic can crit, not a proc
+labels    23
+
+effect 1  unrecognised shape
+          E_PERSISTENT_AREA_AURA A_PERIODIC_DAMAGE base=24 period=2000ms radius=10 target=[28,0]
+aura      $s2 Fire damage every $t2 seconds.
+
+https://www.wowhead.com/forever/spell=1334724
+=======
+1334727 Explosive Trap (Rank 1)
+school    fire
+defense   magic
+duration  20 s
+attrs     periodic can crit, not a proc
+labels    23
+
+effect 1  unrecognised shape
+          E_PERSISTENT_AREA_AURA A_PERIODIC_DAMAGE base=15 period=2000ms radius=10 target=[28,0]
+aura      $s2 Fire damage every $t2 seconds.
+
+https://www.wowhead.com/forever/spell=1334727
 =======
 1310532 Expose Prey
 school    physical
