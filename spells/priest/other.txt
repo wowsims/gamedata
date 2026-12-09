@@ -89,13 +89,13 @@ tooltip   Increases damage done by your spells and effects by up to $s1 when fig
 
 https://www.wowhead.com/forever/spell=1301087
 =======
-1301706 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Devouring Plague
+1301706 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death
 school    physical
 attrs     passive
 
-effect 1  SPELLMOD_COOLDOWN -60 s on family 6 mask 0x0,0x0,0x0,0x10
-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-60000 misc=11 family=6 mask=0x0,0x0,0x0,0x10 target=[1,0]
-tooltip   Reduces the cooldown of your Devouring Plague spell by ${$m1/-1000} sec.
+effect 1  SPELLMOD_COOLDOWN -3 s on family 6 mask 0x0,0x2
+          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-3000 misc=11 family=6 mask=0x0,0x2 target=[1,0]
+tooltip   Reduces the cooldown of your Shadow Word: Death spell by ${$m1/-1000} sec.
 
 https://www.wowhead.com/forever/spell=1301706
 =======

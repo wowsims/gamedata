@@ -1,0 +1,32 @@
+# hunter
+--- 1301252 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick
++++ 1301252 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick
+@@ -1,9 +1,9 @@
+-1301252 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot
++1301252 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick
+ school    physical
+ attrs     passive
+ 
+ effect 1  SPELLMOD_COOLDOWN -1 s on family 9 mask 0x21000,0x0,0x200000
+           E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-1000 misc=11 family=9 mask=0x21000,0x0,0x200000 target=[1,0]
+-tooltip   Reduces the cooldown of your Aimed Shot and Multi-Shot abilities by ${$m1/-1000} sec.
++tooltip   Reduces the cooldown of your Aimed Shot, Multi-Shot, and Strider Kick abilities by ${$m1/-1000} sec.
+ 
+ https://www.wowhead.com/forever/spell=1301252
+# priest
+--- 1301706 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death
++++ 1301706 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death
+@@ -1,9 +1,9 @@
+-1301706 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Devouring Plague
++1301706 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death
+ school    physical
+ attrs     passive
+ 
+-effect 1  SPELLMOD_COOLDOWN -60 s on family 6 mask 0x0,0x0,0x0,0x10
+-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-60000 misc=11 family=6 mask=0x0,0x0,0x0,0x10 target=[1,0]
+-tooltip   Reduces the cooldown of your Devouring Plague spell by ${$m1/-1000} sec.
++effect 1  SPELLMOD_COOLDOWN -3 s on family 6 mask 0x0,0x2
++          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-3000 misc=11 family=6 mask=0x0,0x2 target=[1,0]
++tooltip   Reduces the cooldown of your Shadow Word: Death spell by ${$m1/-1000} sec.
+ 
+ https://www.wowhead.com/forever/spell=1301706
