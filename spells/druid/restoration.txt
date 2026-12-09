@@ -2047,6 +2047,20 @@ tooltip   Brings a dead player back to life with $s1 health and $q1 mana. Cannot
 
 https://www.wowhead.com/forever/spell=1237951
 =======
+1326604 Revive (Rank 5)
+school    physical
+cast      10 s
+cost      75% of base mana
+range     30 yd
+stance    Tree of Life, Moonkin
+labels    21, 6316
+
+effect 1  unrecognised shape
+          E_329 base=750 misc=1000 target=[121,0]
+tooltip   Brings a dead player back to life with $s1 health and $q1 mana. Cannot be cast when in combat.
+
+https://www.wowhead.com/forever/spell=1326604
+=======
 17118 Subtlety
 school    physical
 attrs     passive
@@ -2189,6 +2203,20 @@ tooltip   Regenerates all nearby group members for $s1 every $t1 seconds for $d.
 aura      Heals nearby party members for $s1 every $t1 seconds.
 
 https://www.wowhead.com/forever/spell=25817
+=======
+1250468 Tranquility
+school    nature
+defense   magic
+duration  permanent
+attrs     channeled
+proc      hears PROC_FLAG_TAKE_MELEE_SWING, PROC_FLAG_TAKE_MELEE_ABILITY, PROC_FLAG_TAKE_RANGED_ATTACK, PROC_FLAG_TAKE_RANGED_ABILITY, PROC_FLAG_TAKE_HARMFUL_ABILITY, PROC_FLAG_TAKE_HARMFUL_SPELL, PROC_FLAG_TAKE_HARMFUL_PERIODIC; no roll, it fires whenever its condition is met
+
+effect 1  party aura: 5–5 healing every 2 s (+0.067 spell power)
+          E_APPLY_AREA_AURA_PARTY A_PERIODIC_HEAL base=5 variance=0.15 sp=0.067 period=2000ms radius=20 target=[1,0]
+tooltip   Regenerates all nearby group members for $s1 every $t1 sec for $d. Druid must channel to maintain the spell.
+aura      Heals self and nearby creatures for $s1 every $t1 sec.
+
+https://www.wowhead.com/forever/spell=1250468
 =======
 1253568 Tranquility
 school    nature

@@ -1,0 +1,81 @@
+# druid
+--- 1326604 Revive (Rank 5)
++++ 1326604 Revive (Rank 5)
+@@ -0,0 +1,13 @@
++1326604 Revive (Rank 5)
++school    physical
++cast      10 s
++cost      75% of base mana
++range     30 yd
++stance    Tree of Life, Moonkin
++labels    21, 6316
++
++effect 1  unrecognised shape
++          E_329 base=750 misc=1000 target=[121,0]
++tooltip   Brings a dead player back to life with $s1 health and $q1 mana. Cannot be cast when in combat.
++
++https://www.wowhead.com/forever/spell=1326604
+--- 1250468 Tranquility
++++ 1250468 Tranquility
+@@ -0,0 +1,13 @@
++1250468 Tranquility
++school    nature
++defense   magic
++duration  permanent
++attrs     channeled
++proc      hears PROC_FLAG_TAKE_MELEE_SWING, PROC_FLAG_TAKE_MELEE_ABILITY, PROC_FLAG_TAKE_RANGED_ATTACK, PROC_FLAG_TAKE_RANGED_ABILITY, PROC_FLAG_TAKE_HARMFUL_ABILITY, PROC_FLAG_TAKE_HARMFUL_SPELL, PROC_FLAG_TAKE_HARMFUL_PERIODIC; no roll, it fires whenever its condition is met
++
++effect 1  party aura: 5–5 healing every 2 s (+0.067 spell power)
++          E_APPLY_AREA_AURA_PARTY A_PERIODIC_HEAL base=5 variance=0.15 sp=0.067 period=2000ms radius=20 target=[1,0]
++tooltip   Regenerates all nearby group members for $s1 every $t1 sec for $d. Druid must channel to maintain the spell.
++aura      Heals self and nearby creatures for $s1 every $t1 sec.
++
++https://www.wowhead.com/forever/spell=1250468
+# paladin
+--- 1326615 Redemption (Rank 5)
++++ 1326615 Redemption (Rank 5)
+@@ -0,0 +1,14 @@
++1326615 Redemption (Rank 5)
++school    holy
++defense   magic
++cast      10 s
++gcd       1.5 s
++cost      80% of base mana
++range     30 yd
++labels    26, 6316
++
++effect 1  unrecognised shape
++          E_329 base=600 sp=1 misc=800 target=[121,0]
++tooltip   Brings a dead player back to life with $s1 health and $q1 mana.  Cannot be cast when in combat.
++
++https://www.wowhead.com/forever/spell=1326615
+# priest
+--- 1326514 Resurrection (Rank 5)
++++ 1326514 Resurrection (Rank 5)
+@@ -0,0 +1,14 @@
++1326514 Resurrection (Rank 5)
++school    holy
++defense   magic
++cast      10 s
++gcd       1.5 s
++cost      75% of base mana
++range     30 yd
++labels    18, 6316
++
++effect 1  unrecognised shape
++          E_329 base=750 sp=1 misc=1000 target=[121,0]
++tooltip   Brings a dead player back to life with $s1 health and $q1 mana.  Cannot be cast when in combat.
++
++https://www.wowhead.com/forever/spell=1326514
+# shaman
+--- 1299910 Fire Nova
++++ 1299910 Fire Nova
+@@ -0,0 +1,8 @@
++1299910 Fire Nova
++school    fire
++defense   magic
++
++effect 1  90–100 fire damage to every enemy around the caster (+0.143 spell power)
++          E_SCHOOL_DAMAGE base=95 variance=0.1097852 sp=0.143 radius=10 target=[22,15]
++
++https://www.wowhead.com/forever/spell=1299910
