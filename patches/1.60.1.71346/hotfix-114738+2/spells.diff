@@ -1,0 +1,669 @@
+# mage
+--- 1463 Mana Shield (Rank 1)
++++ 1463 Mana Shield (Rank 1)
+@@ -1,14 +1,14 @@
+ 1463 Mana Shield (Rank 1)
+ school    arcane
+ defense   magic
+ duration  60 s
+ gcd       1.5 s
+ cost      40 mana
+ labels    17
+ 
+ effect 1  unrecognised shape
+-          E_APPLY_AURA A_MANA_SHIELD base=120 amplitude=2 misc=1 target=[1,0]
++          E_APPLY_AURA A_MANA_SHIELD base=144 amplitude=2 misc=1 target=[1,0]
+ tooltip   Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
+ aura      Absorbs physical damage, draining mana instead.
+ 
+ https://www.wowhead.com/forever/spell=1463
+--- 8494 Mana Shield (Rank 2)
++++ 8494 Mana Shield (Rank 2)
+@@ -1,14 +1,14 @@
+ 8494 Mana Shield (Rank 2)
+ school    arcane
+ defense   magic
+ duration  60 s
+ gcd       1.5 s
+ cost      60 mana
+ labels    17
+ 
+ effect 1  unrecognised shape
+-          E_APPLY_AURA A_MANA_SHIELD base=210 amplitude=2 misc=1 target=[1,0]
++          E_APPLY_AURA A_MANA_SHIELD base=252 amplitude=2 misc=1 target=[1,0]
+ tooltip   Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
+ aura      Absorbs physical damage, draining mana instead.
+ 
+ https://www.wowhead.com/forever/spell=8494
+--- 8495 Mana Shield (Rank 3)
++++ 8495 Mana Shield (Rank 3)
+@@ -1,14 +1,14 @@
+ 8495 Mana Shield (Rank 3)
+ school    arcane
+ defense   magic
+ duration  60 s
+ gcd       1.5 s
+ cost      80 mana
+ labels    17
+ 
+ effect 1  unrecognised shape
+-          E_APPLY_AURA A_MANA_SHIELD base=300 amplitude=2 misc=1 target=[1,0]
++          E_APPLY_AURA A_MANA_SHIELD base=360 amplitude=2 misc=1 target=[1,0]
+ tooltip   Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
+ aura      Absorbs physical damage, draining mana instead.
+ 
+ https://www.wowhead.com/forever/spell=8495
+--- 10191 Mana Shield (Rank 4)
++++ 10191 Mana Shield (Rank 4)
+@@ -1,14 +1,14 @@
+ 10191 Mana Shield (Rank 4)
+ school    arcane
+ defense   magic
+ duration  60 s
+ gcd       1.5 s
+ cost      100 mana
+ labels    17
+ 
+ effect 1  unrecognised shape
+-          E_APPLY_AURA A_MANA_SHIELD base=390 amplitude=2 misc=1 target=[1,0]
++          E_APPLY_AURA A_MANA_SHIELD base=468 amplitude=2 misc=1 target=[1,0]
+ tooltip   Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
+ aura      Absorbs physical damage, draining mana instead.
+ 
+ https://www.wowhead.com/forever/spell=10191
+--- 10192 Mana Shield (Rank 5)
++++ 10192 Mana Shield (Rank 5)
+@@ -1,14 +1,14 @@
+ 10192 Mana Shield (Rank 5)
+ school    arcane
+ defense   magic
+ duration  60 s
+ gcd       1.5 s
+ cost      120 mana
+ labels    17
+ 
+ effect 1  unrecognised shape
+-          E_APPLY_AURA A_MANA_SHIELD base=480 amplitude=2 misc=1 target=[1,0]
++          E_APPLY_AURA A_MANA_SHIELD base=518 amplitude=2 misc=1 target=[1,0]
+ tooltip   Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
+ aura      Absorbs physical damage, draining mana instead.
+ 
+ https://www.wowhead.com/forever/spell=10192
+--- 543 Fire Ward (Rank 1)
++++ 543 Fire Ward (Rank 1)
+@@ -1,17 +1,17 @@
+ 543 Fire Ward (Rank 1)
+ school    fire
+ defense   magic
+ duration  30 s
+ cooldown  30 s (category)
+ gcd       1.5 s
+ cost      85 mana
+ labels    17
+ 
+-effect 1  absorbs 162 fire damage
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=162 misc=4 target=[1,0]
++effect 1  absorbs 211 fire damage
++          E_APPLY_AURA A_SCHOOL_ABSORB base=211 misc=4 target=[1,0]
+ effect 2  reflects 0% of fire damage
+           E_APPLY_AURA A_REFLECT_SPELLS_SCHOOL base=0 amplitude=1 misc=4 target=[1,0]
+ tooltip   Absorbs $s1 Fire damage$?s11094[ and grants a $s2% chance to reflect Fire spells and effects][].  Lasts $d.
+ aura      Absorbs $w1 Fire damage.$?s11094[ $w2% chance to reflect Fire spells and effects.][]
+ 
+ https://www.wowhead.com/forever/spell=543
+--- 8457 Fire Ward (Rank 2)
++++ 8457 Fire Ward (Rank 2)
+@@ -1,17 +1,17 @@
+ 8457 Fire Ward (Rank 2)
+ school    fire
+ defense   magic
+ duration  30 s
+ cooldown  30 s (category)
+ gcd       1.5 s
+ cost      135 mana
+ labels    17
+ 
+-effect 1  absorbs 285 fire damage
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=285 misc=4 target=[1,0]
++effect 1  absorbs 369 fire damage
++          E_APPLY_AURA A_SCHOOL_ABSORB base=369 misc=4 target=[1,0]
+ effect 2  reflects 0% of fire damage
+           E_APPLY_AURA A_REFLECT_SPELLS_SCHOOL base=0 amplitude=1 misc=4 target=[1,0]
+ tooltip   Absorbs $s1 Fire damage$?s11094[ and grants a $s2% chance to reflect Fire spells and effects][].  Lasts $d.
+ aura      Absorbs $w1 Fire damage.$?s11094[ $w2% chance to reflect Fire spells and effects.][]
+ 
+ https://www.wowhead.com/forever/spell=8457
+--- 8458 Fire Ward (Rank 3)
++++ 8458 Fire Ward (Rank 3)
+@@ -1,17 +1,17 @@
+ 8458 Fire Ward (Rank 3)
+ school    fire
+ defense   magic
+ duration  30 s
+ cooldown  30 s (category)
+ gcd       1.5 s
+ cost      195 mana
+ labels    17
+ 
+-effect 1  absorbs 463 fire damage
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=463 misc=4 target=[1,0]
++effect 1  absorbs 602 fire damage
++          E_APPLY_AURA A_SCHOOL_ABSORB base=602 misc=4 target=[1,0]
+ effect 2  reflects 0% of fire damage
+           E_APPLY_AURA A_REFLECT_SPELLS_SCHOOL base=0 amplitude=1 misc=4 target=[1,0]
+ tooltip   Absorbs $s1 Fire damage$?s11094[ and grants a $s2% chance to reflect Fire spells and effects][].  Lasts $d.
+ aura      Absorbs $w1 Fire damage.$?s11094[ $w2% chance to reflect Fire spells and effects.][]
+ 
+ https://www.wowhead.com/forever/spell=8458
+--- 10223 Fire Ward (Rank 4)
++++ 10223 Fire Ward (Rank 4)
+@@ -1,17 +1,17 @@
+ 10223 Fire Ward (Rank 4)
+ school    fire
+ defense   magic
+ duration  30 s
+ cooldown  30 s (category)
+ gcd       1.5 s
+ cost      255 mana
+ labels    17
+ 
+-effect 1  absorbs 668 fire damage
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=668 misc=4 target=[1,0]
++effect 1  absorbs 768 fire damage
++          E_APPLY_AURA A_SCHOOL_ABSORB base=768 misc=4 target=[1,0]
+ effect 2  reflects 0% of fire damage
+           E_APPLY_AURA A_REFLECT_SPELLS_SCHOOL base=0 amplitude=1 misc=4 target=[1,0]
+ tooltip   Absorbs $s1 Fire damage$?s11094[ and grants a $s2% chance to reflect Fire spells and effects][].  Lasts $d.
+ aura      Absorbs $w1 Fire damage.$?s11094[ $w2% chance to reflect Fire spells and effects.][]
+ 
+ https://www.wowhead.com/forever/spell=10223
+--- 6143 Frost Ward (Rank 1)
++++ 6143 Frost Ward (Rank 1)
+@@ -1,18 +1,18 @@
+ 6143 Frost Ward (Rank 1)
+ school    frost
+ defense   magic
+ duration  30 s
+ cooldown  30 s (category)
+ gcd       1.5 s
+ cost      85 mana
+ labels    17
+ refs      11189 Frost Warding
+ 
+-effect 1  absorbs 162 frost damage
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=162 misc=16 target=[1,0]
++effect 1  absorbs 211 frost damage
++          E_APPLY_AURA A_SCHOOL_ABSORB base=211 misc=16 target=[1,0]
+ effect 2  a dummy aura
+           E_APPLY_AURA A_DUMMY base=0 amplitude=1 target=[1,0]
+ tooltip   Absorbs ${$s1+($SPFR*0.1)*($11189s3/100+1)} Frost damage$?s11189[ and grants a $s2% chance to negate Frost damage][].  Lasts $d.
+ aura      Absorbs $w1 Frost damage.$?$w2!=0[ $w2% chance to negate Frost damage.][]
+ 
+ https://www.wowhead.com/forever/spell=6143
+--- 8461 Frost Ward (Rank 2)
++++ 8461 Frost Ward (Rank 2)
+@@ -1,18 +1,18 @@
+ 8461 Frost Ward (Rank 2)
+ school    frost
+ defense   magic
+ duration  30 s
+ cooldown  30 s (category)
+ gcd       1.5 s
+ cost      135 mana
+ labels    17
+ refs      11189 Frost Warding
+ 
+-effect 1  absorbs 284 frost damage
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=284 misc=16 target=[1,0]
++effect 1  absorbs 369 frost damage
++          E_APPLY_AURA A_SCHOOL_ABSORB base=369 misc=16 target=[1,0]
+ effect 2  a dummy aura
+           E_APPLY_AURA A_DUMMY base=0 amplitude=1 target=[1,0]
+ tooltip   Absorbs ${$s1+($SPFR*0.1)*($11189s3/100+1)} Frost damage$?s11189[ and grants a $s2% chance to negate Frost damage][].  Lasts $d.
+ aura      Absorbs $w1 Frost damage.$?$w2!=0[ $w2% chance to negate Frost damage.][]
+ 
+ https://www.wowhead.com/forever/spell=8461
+--- 8462 Frost Ward (Rank 3)
++++ 8462 Frost Ward (Rank 3)
+@@ -1,18 +1,18 @@
+ 8462 Frost Ward (Rank 3)
+ school    frost
+ defense   magic
+ duration  30 s
+ cooldown  30 s (category)
+ gcd       1.5 s
+ cost      195 mana
+ labels    17
+ refs      11189 Frost Warding
+ 
+-effect 1  absorbs 463 frost damage
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=463 misc=16 target=[1,0]
++effect 1  absorbs 602 frost damage
++          E_APPLY_AURA A_SCHOOL_ABSORB base=602 misc=16 target=[1,0]
+ effect 2  a dummy aura
+           E_APPLY_AURA A_DUMMY base=0 amplitude=1 target=[1,0]
+ tooltip   Absorbs ${$s1+($SPFR*0.1)*($11189s3/100+1)} Frost damage$?s11189[ and grants a $s2% chance to negate Frost damage][].  Lasts $d.
+ aura      Absorbs $w1 Frost damage.$?$w2!=0[ $w2% chance to negate Frost damage.][]
+ 
+ https://www.wowhead.com/forever/spell=8462
+--- 10177 Frost Ward (Rank 4)
++++ 10177 Frost Ward (Rank 4)
+@@ -1,18 +1,18 @@
+ 10177 Frost Ward (Rank 4)
+ school    frost
+ defense   magic
+ duration  30 s
+ cooldown  30 s (category)
+ gcd       1.5 s
+ cost      255 mana
+ labels    17
+ refs      11189 Frost Warding
+ 
+-effect 1  absorbs 668 frost damage
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=668 misc=16 target=[1,0]
++effect 1  absorbs 768 frost damage
++          E_APPLY_AURA A_SCHOOL_ABSORB base=768 misc=16 target=[1,0]
+ effect 2  a dummy aura
+           E_APPLY_AURA A_DUMMY base=0 amplitude=1 target=[1,0]
+ tooltip   Absorbs ${$s1+($SPFR*0.1)*($11189s3/100+1)} Frost damage$?s11189[ and grants a $s2% chance to negate Frost damage][].  Lasts $d.
+ aura      Absorbs $w1 Frost damage.$?$w2!=0[ $w2% chance to negate Frost damage.][]
+ 
+ https://www.wowhead.com/forever/spell=10177
+--- 11426 Ice Barrier (Rank 1)
++++ 11426 Ice Barrier (Rank 1)
+@@ -1,20 +1,20 @@
+ 11426 Ice Barrier (Rank 1)
+ school    frost
+ defense   magic
+ duration  60 s
+ cooldown  30 s (category)
+ gcd       1.5 s
+ cost      305 mana
+ labels    17
+ refs      11189 Frost Warding, 1326891 Frigid Power
+ 
+-effect 1  absorbs 447 every school damage (at level 60)
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=431 ppl=2.8 misc=127 target=[1,0]
++effect 1  absorbs 537 every school damage (at level 60)
++          E_APPLY_AURA A_SCHOOL_ABSORB base=517 ppl=3.4 misc=127 target=[1,0]
+ effect 2  SPELLMOD_DAMAGE +5% on family 3 mask 0x202e0,0x1000
+           E_APPLY_AURA A_ADD_PCT_MODIFIER base=5 family=3 mask=0x202e0,0x1000 target=[1,0]
+ effect 3  SPELLMOD_DOT +5% on family 3 mask 0x80,0x1000
+           E_APPLY_AURA A_ADD_PCT_MODIFIER base=5 sp=1 misc=22 family=3 mask=0x80,0x1000 target=[1,0]
+ tooltip   Shield yourself, absorbing ${$s1+($SPFR*0.1)*($11189s3/100+1)} damage and increasing your Frost damage by $1326891s1% for $d. While shielded, your Frost damage is increased by an additional $s2% and you do not lose casting time when you take damage.
+ aura      Absorbs $w1 damage and increases Frost damage dealt by ${$w2}%.
+ 
+ https://www.wowhead.com/forever/spell=11426
+--- 13031 Ice Barrier (Rank 2)
++++ 13031 Ice Barrier (Rank 2)
+@@ -1,20 +1,20 @@
+ 13031 Ice Barrier (Rank 2)
+ school    frost
+ defense   magic
+ duration  60 s
+ cooldown  30 s (category)
+ gcd       1.5 s
+ cost      360 mana
+ labels    17
+ refs      11189 Frost Warding, 1326891 Frigid Power
+ 
+-effect 1  absorbs 561 every school damage (at level 60)
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=542 ppl=3.2 misc=127 target=[1,0]
++effect 1  absorbs 672 every school damage (at level 60)
++          E_APPLY_AURA A_SCHOOL_ABSORB base=650 ppl=3.8 misc=127 target=[1,0]
+ effect 2  SPELLMOD_DAMAGE +5% on family 3 mask 0x202e0,0x1000
+           E_APPLY_AURA A_ADD_PCT_MODIFIER base=5 family=3 mask=0x202e0,0x1000 target=[1,0]
+ effect 3  SPELLMOD_DOT +5% on family 3 mask 0x80,0x1000
+           E_APPLY_AURA A_ADD_PCT_MODIFIER base=5 sp=1 misc=22 family=3 mask=0x80,0x1000 target=[1,0]
+ tooltip   Shield yourself, absorbing ${$s1+($SPFR*0.1)*($11189s3/100+1)} damage and increasing your Frost damage by $1326891s1% for $d. While shielded, your Frost damage is increased by an additional $s2% and you do not lose casting time when you take damage.
+ aura      Absorbs $w1 damage and increases Frost damage dealt by $w2%.
+ 
+ https://www.wowhead.com/forever/spell=13031
+--- 13032 Ice Barrier (Rank 3)
++++ 13032 Ice Barrier (Rank 3)
+@@ -1,20 +1,20 @@
+ 13032 Ice Barrier (Rank 3)
+ school    frost
+ defense   magic
+ duration  60 s
+ cooldown  30 s (category)
+ gcd       1.5 s
+ cost      420 mana
+ labels    17
+ refs      11189 Frost Warding, 1326891 Frigid Power
+ 
+-effect 1  absorbs 692 every school damage (at level 60)
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=671 ppl=3.6 misc=127 target=[1,0]
++effect 1  absorbs 762 every school damage (at level 60)
++          E_APPLY_AURA A_SCHOOL_ABSORB base=738 ppl=4 misc=127 target=[1,0]
+ effect 2  SPELLMOD_DAMAGE +5% on family 3 mask 0x202e0,0x1000
+           E_APPLY_AURA A_ADD_PCT_MODIFIER base=5 family=3 mask=0x202e0,0x1000 target=[1,0]
+ effect 3  SPELLMOD_DOT +5% on family 3 mask 0x80,0x1000
+           E_APPLY_AURA A_ADD_PCT_MODIFIER base=5 sp=1 misc=22 family=3 mask=0x80,0x1000 target=[1,0]
+ tooltip   Shield yourself, absorbing ${$s1+($SPFR*0.1)*($11189s3/100+1)} damage and increasing your Frost damage by $1326891s1% for $d. While shielded, your Frost damage is increased by an additional $s2% and you do not lose casting time when you take damage.
+ aura      Absorbs $w1 damage and increases Frost damage dealt by $w2%.
+ 
+ https://www.wowhead.com/forever/spell=13032
+# priest
+--- 17 Power Word: Shield (Rank 1)
++++ 17 Power Word: Shield (Rank 1)
+@@ -1,19 +1,19 @@
+ 17 Power Word: Shield (Rank 1)
+ school    holy
+ defense   magic
+ mechanic  mechanic 19
+ duration  30 s
+ cooldown  4 s (category)
+ gcd       1.5 s
+ cost      45 mana
+ range     40 yd
+ stance    Shadowform
+ labels    18
+ refs      14748 Improved Power Word: Shield, 6788 Weakened Soul
+ 
+-effect 1  absorbs 48 every school damage to the target's raid (at level 60, +0.1 spell power)
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=44 ppl=0.8 sp=0.1 misc=127 target=[57,0]
++effect 1  absorbs 62 every school damage to the target's raid (at level 60, +0.1 spell power)
++          E_APPLY_AURA A_SCHOOL_ABSORB base=57 ppl=1 sp=0.1 misc=127 target=[57,0]
+ tooltip   Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
+ aura      Absorbs $w1 damage.
+ 
+ https://www.wowhead.com/forever/spell=17
+--- 592 Power Word: Shield (Rank 2)
++++ 592 Power Word: Shield (Rank 2)
+@@ -1,19 +1,19 @@
+ 592 Power Word: Shield (Rank 2)
+ school    holy
+ defense   magic
+ mechanic  mechanic 19
+ duration  30 s
+ cooldown  4 s (category)
+ gcd       1.5 s
+ cost      80 mana
+ range     40 yd
+ stance    Shadowform
+ labels    18
+ refs      6788 Weakened Soul
+ 
+-effect 1  absorbs 92 every school damage to the target's raid (at level 60, +0.1 spell power)
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=86 ppl=1.2 sp=0.1 misc=127 target=[57,0]
++effect 1  absorbs 120 every school damage to the target's raid (at level 60, +0.1 spell power)
++          E_APPLY_AURA A_SCHOOL_ABSORB base=112 ppl=1.6 sp=0.1 misc=127 target=[57,0]
+ tooltip   Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
+ aura      Absorbs $w1 damage.
+ 
+ https://www.wowhead.com/forever/spell=592
+--- 600 Power Word: Shield (Rank 3)
++++ 600 Power Word: Shield (Rank 3)
+@@ -1,19 +1,19 @@
+ 600 Power Word: Shield (Rank 3)
+ school    holy
+ defense   magic
+ mechanic  mechanic 19
+ duration  30 s
+ cooldown  4 s (category)
+ gcd       1.5 s
+ cost      130 mana
+ range     40 yd
+ stance    Shadowform
+ labels    18
+ refs      6788 Weakened Soul
+ 
+-effect 1  absorbs 162 every school damage to the target's raid (at level 60, +0.1 spell power)
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=154 ppl=1.6 sp=0.1 misc=127 target=[57,0]
++effect 1  absorbs 210 every school damage to the target's raid (at level 60, +0.1 spell power)
++          E_APPLY_AURA A_SCHOOL_ABSORB base=200 ppl=2.1 sp=0.1 misc=127 target=[57,0]
+ tooltip   Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
+ aura      Absorbs $w1 damage.
+ 
+ https://www.wowhead.com/forever/spell=600
+--- 3747 Power Word: Shield (Rank 4)
++++ 3747 Power Word: Shield (Rank 4)
+@@ -1,19 +1,19 @@
+ 3747 Power Word: Shield (Rank 4)
+ school    holy
+ defense   magic
+ mechanic  mechanic 19
+ duration  30 s
+ cooldown  4 s (category)
+ gcd       1.5 s
+ cost      175 mana
+ range     40 yd
+ stance    Shadowform
+ labels    18
+ refs      6788 Weakened Soul
+ 
+-effect 1  absorbs 236 every school damage to the target's raid (at level 60, +0.1 spell power)
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=226 ppl=2 sp=0.1 misc=127 target=[57,0]
++effect 1  absorbs 307 every school damage to the target's raid (at level 60, +0.1 spell power)
++          E_APPLY_AURA A_SCHOOL_ABSORB base=294 ppl=2.6 sp=0.1 misc=127 target=[57,0]
+ tooltip   Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
+ aura      Absorbs $w1 damage.
+ 
+ https://www.wowhead.com/forever/spell=3747
+--- 6065 Power Word: Shield (Rank 5)
++++ 6065 Power Word: Shield (Rank 5)
+@@ -1,19 +1,19 @@
+ 6065 Power Word: Shield (Rank 5)
+ school    holy
+ defense   magic
+ mechanic  mechanic 19
+ duration  30 s
+ cooldown  4 s (category)
+ gcd       1.5 s
+ cost      210 mana
+ range     40 yd
+ stance    Shadowform
+ labels    18
+ refs      6788 Weakened Soul
+ 
+-effect 1  absorbs 302 every school damage to the target's raid (at level 60, +0.1 spell power)
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=291 ppl=2.3 sp=0.1 misc=127 target=[57,0]
++effect 1  absorbs 393 every school damage to the target's raid (at level 60, +0.1 spell power)
++          E_APPLY_AURA A_SCHOOL_ABSORB base=378 ppl=3 sp=0.1 misc=127 target=[57,0]
+ tooltip   Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
+ aura      Absorbs $w1 damage.
+ 
+ https://www.wowhead.com/forever/spell=6065
+--- 6066 Power Word: Shield (Rank 6)
++++ 6066 Power Word: Shield (Rank 6)
+@@ -1,19 +1,19 @@
+ 6066 Power Word: Shield (Rank 6)
+ school    holy
+ defense   magic
+ mechanic  mechanic 19
+ duration  30 s
+ cooldown  4 s (category)
+ gcd       1.5 s
+ cost      250 mana
+ range     40 yd
+ stance    Shadowform
+ labels    18
+ refs      6788 Weakened Soul
+ 
+-effect 1  absorbs 381 every school damage to the target's raid (at level 60, +0.1 spell power)
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=368 ppl=2.6 sp=0.1 misc=127 target=[57,0]
++effect 1  absorbs 495 every school damage to the target's raid (at level 60, +0.1 spell power)
++          E_APPLY_AURA A_SCHOOL_ABSORB base=478 ppl=3.4 sp=0.1 misc=127 target=[57,0]
+ tooltip   Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
+ aura      Absorbs $w1 damage.
+ 
+ https://www.wowhead.com/forever/spell=6066
+--- 10898 Power Word: Shield (Rank 7)
++++ 10898 Power Word: Shield (Rank 7)
+@@ -1,19 +1,19 @@
+ 10898 Power Word: Shield (Rank 7)
+ school    holy
+ defense   magic
+ mechanic  mechanic 19
+ duration  30 s
+ cooldown  4 s (category)
+ gcd       1.5 s
+ cost      300 mana
+ range     40 yd
+ stance    Shadowform
+ labels    18
+ refs      6788 Weakened Soul
+ 
+-effect 1  absorbs 485 every school damage to the target's raid (at level 60, +0.1 spell power)
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=470 ppl=3 sp=0.1 misc=127 target=[57,0]
++effect 1  absorbs 582 every school damage to the target's raid (at level 60, +0.1 spell power)
++          E_APPLY_AURA A_SCHOOL_ABSORB base=564 ppl=3.6 sp=0.1 misc=127 target=[57,0]
+ tooltip   Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
+ aura      Absorbs $w1 damage.
+ 
+ https://www.wowhead.com/forever/spell=10898
+--- 10899 Power Word: Shield (Rank 8)
++++ 10899 Power Word: Shield (Rank 8)
+@@ -1,19 +1,19 @@
+ 10899 Power Word: Shield (Rank 8)
+ school    holy
+ defense   magic
+ mechanic  mechanic 19
+ duration  30 s
+ cooldown  4 s (category)
+ gcd       1.5 s
+ cost      355 mana
+ range     40 yd
+ stance    Shadowform
+ labels    18
+ refs      6788 Weakened Soul
+ 
+-effect 1  absorbs 608 every school damage to the target's raid (at level 60, +0.1 spell power)
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=591 ppl=3.4 sp=0.1 misc=127 target=[57,0]
++effect 1  absorbs 699 every school damage to the target's raid (at level 60, +0.1 spell power)
++          E_APPLY_AURA A_SCHOOL_ABSORB base=680 ppl=3.9 sp=0.1 misc=127 target=[57,0]
+ tooltip   Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
+ aura      Absorbs $w1 damage.
+ 
+ https://www.wowhead.com/forever/spell=10899
+--- 10900 Power Word: Shield (Rank 9)
++++ 10900 Power Word: Shield (Rank 9)
+@@ -1,19 +1,19 @@
+ 10900 Power Word: Shield (Rank 9)
+ school    holy
+ defense   magic
+ mechanic  mechanic 19
+ duration  30 s
+ cooldown  4 s (category)
+ gcd       1.5 s
+ cost      425 mana
+ range     40 yd
+ stance    Shadowform
+ labels    18
+ refs      6788 Weakened Soul
+ 
+-effect 1  absorbs 768 every school damage to the target's raid (at level 60, +0.1 spell power)
+-          E_APPLY_AURA A_SCHOOL_ABSORB base=749 ppl=3.9 sp=0.1 misc=127 target=[57,0]
++effect 1  absorbs 822 every school damage to the target's raid (at level 60, +0.1 spell power)
++          E_APPLY_AURA A_SCHOOL_ABSORB base=801 ppl=4.2 sp=0.1 misc=127 target=[57,0]
+ tooltip   Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
+ aura      Absorbs $w1 damage.
+ 
+ https://www.wowhead.com/forever/spell=10900
+# warlock
+--- 689 Drain Life (Rank 1)
++++ 689 Drain Life (Rank 1)
+@@ -1,16 +1,16 @@
+ 689 Drain Life (Rank 1)
+ school    shadow
+ defense   magic
+ duration  5 s
+ gcd       1.5 s
+ cost      55 mana
+ range     20 yd
+ attrs     channeled, periodic can crit
+ labels    19
+ 
+-effect 1  leeches 10 every 1 s to the enemy (5 ticks, +0.1 spell power)
+-          E_APPLY_AURA A_PERIODIC_LEECH base=10 sp=0.1 period=1000ms amplitude=1 target=[6,0]
++effect 1  leeches 12 every 1 s to the enemy (5 ticks, +0.1 spell power)
++          E_APPLY_AURA A_PERIODIC_LEECH base=12 sp=0.1 period=1000ms amplitude=1 target=[6,0]
+ tooltip   Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
+ aura      Drains $s1 health every $t1 second to the caster.
+ 
+ https://www.wowhead.com/forever/spell=689
+--- 699 Drain Life (Rank 2)
++++ 699 Drain Life (Rank 2)
+@@ -1,16 +1,16 @@
+ 699 Drain Life (Rank 2)
+ school    shadow
+ defense   magic
+ duration  5 s
+ gcd       1.5 s
+ cost      85 mana
+ range     20 yd
+ attrs     channeled, periodic can crit
+ labels    19
+ 
+-effect 1  leeches 14 every 1 s to the enemy (5 ticks, +0.1 spell power)
+-          E_APPLY_AURA A_PERIODIC_LEECH base=14 sp=0.1 period=1000ms amplitude=1 target=[6,0]
++effect 1  leeches 17 every 1 s to the enemy (5 ticks, +0.1 spell power)
++          E_APPLY_AURA A_PERIODIC_LEECH base=17 sp=0.1 period=1000ms amplitude=1 target=[6,0]
+ tooltip   Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
+ aura      Drains $s1 health every $t1 second to the caster.
+ 
+ https://www.wowhead.com/forever/spell=699
+--- 709 Drain Life (Rank 3)
++++ 709 Drain Life (Rank 3)
+@@ -1,16 +1,16 @@
+ 709 Drain Life (Rank 3)
+ school    shadow
+ defense   magic
+ duration  5 s
+ gcd       1.5 s
+ cost      135 mana
+ range     20 yd
+ attrs     channeled, periodic can crit
+ labels    19
+ 
+-effect 1  leeches 22 every 1 s to the enemy (5 ticks, +0.1 spell power)
+-          E_APPLY_AURA A_PERIODIC_LEECH base=22 sp=0.1 period=1000ms amplitude=1 target=[6,0]
++effect 1  leeches 26 every 1 s to the enemy (5 ticks, +0.1 spell power)
++          E_APPLY_AURA A_PERIODIC_LEECH base=26 sp=0.1 period=1000ms amplitude=1 target=[6,0]
+ tooltip   Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
+ aura      Drains $s1 health every $t1 second to the caster.
+ 
+ https://www.wowhead.com/forever/spell=709
+--- 7651 Drain Life (Rank 4)
++++ 7651 Drain Life (Rank 4)
+@@ -1,16 +1,16 @@
+ 7651 Drain Life (Rank 4)
+ school    shadow
+ defense   magic
+ duration  5 s
+ gcd       1.5 s
+ cost      185 mana
+ range     20 yd
+ attrs     channeled, periodic can crit
+ labels    19
+ 
+-effect 1  leeches 28 every 1 s to the enemy (5 ticks, +0.1 spell power)
+-          E_APPLY_AURA A_PERIODIC_LEECH base=28 sp=0.1 period=1000ms amplitude=1 target=[6,0]
++effect 1  leeches 34 every 1 s to the enemy (5 ticks, +0.1 spell power)
++          E_APPLY_AURA A_PERIODIC_LEECH base=34 sp=0.1 period=1000ms amplitude=1 target=[6,0]
+ tooltip   Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
+ aura      Drains $s1 health every $t1 second to the caster.
+ 
+ https://www.wowhead.com/forever/spell=7651
+--- 11699 Drain Life (Rank 5)
++++ 11699 Drain Life (Rank 5)
+@@ -1,16 +1,16 @@
+ 11699 Drain Life (Rank 5)
+ school    shadow
+ defense   magic
+ duration  5 s
+ gcd       1.5 s
+ cost      240 mana
+ range     20 yd
+ attrs     channeled, periodic can crit
+ labels    19
+ 
+-effect 1  leeches 39 every 1 s to the enemy (5 ticks, +0.1 spell power)
+-          E_APPLY_AURA A_PERIODIC_LEECH base=39 sp=0.1 period=1000ms amplitude=1 target=[6,0]
++effect 1  leeches 43 every 1 s to the enemy (5 ticks, +0.1 spell power)
++          E_APPLY_AURA A_PERIODIC_LEECH base=43 sp=0.1 period=1000ms amplitude=1 target=[6,0]
+ tooltip   Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
+ aura      Drains $s1 health every $t1 second to the caster.
+ 
+ https://www.wowhead.com/forever/spell=11699
