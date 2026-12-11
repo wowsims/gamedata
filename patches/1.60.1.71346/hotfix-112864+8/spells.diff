@@ -1,0 +1,22 @@
+# mage
+--- 11180 Winter's Chill
++++ 11180 Winter's Chill
+@@ -1,17 +1,17 @@
+ 11180 Winter's Chill
+ school    physical
+ charges   1
+ attrs     passive
+ labels    17
+ proc      hears PROC_FLAG_DEAL_HARMFUL_SPELL; 0% chance, from effect 2
+ refs      12579 Winter's Chill
+ 
+ effect 1  casts 12579 Winter's Chill on its trigger
+           E_APPLY_AURA A_PROC_TRIGGER_SPELL base=5 trigger=12579 target=[1,0]
+ effect 2  a dummy aura
+           E_APPLY_AURA A_DUMMY base=0 trigger=12579 target=[1,0]
+ effect 3  a dummy aura holding 7
+           E_APPLY_AURA A_DUMMY base=7 target=[1,0]
+-tooltip   Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a $m2% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by $12579s1% and it gains an additional $s3% of your spell damage, stacking up to $s1 times.
++tooltip   Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a $m2% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by $12579s1% and it gains an additional $s3% of your spell damage, stacking up to $s1 times. Frostbolt's chance is reduced for ranks with shorter base cast times.
+ 
+ https://www.wowhead.com/forever/spell=11180
