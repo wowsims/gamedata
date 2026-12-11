@@ -893,8 +893,8 @@ cost      85 mana
 labels    17
 refs      11189 Frost Warding
 
-effect 1  absorbs 162 frost damage
-          E_APPLY_AURA A_SCHOOL_ABSORB base=162 misc=16 target=[1,0]
+effect 1  absorbs 211 frost damage
+          E_APPLY_AURA A_SCHOOL_ABSORB base=211 misc=16 target=[1,0]
 effect 2  a dummy aura
           E_APPLY_AURA A_DUMMY base=0 amplitude=1 target=[1,0]
 tooltip   Absorbs ${$s1+($SPFR*0.1)*($11189s3/100+1)} Frost damage$?s11189[ and grants a $s2% chance to negate Frost damage][].  Lasts $d.
@@ -912,8 +912,8 @@ cost      135 mana
 labels    17
 refs      11189 Frost Warding
 
-effect 1  absorbs 284 frost damage
-          E_APPLY_AURA A_SCHOOL_ABSORB base=284 misc=16 target=[1,0]
+effect 1  absorbs 369 frost damage
+          E_APPLY_AURA A_SCHOOL_ABSORB base=369 misc=16 target=[1,0]
 effect 2  a dummy aura
           E_APPLY_AURA A_DUMMY base=0 amplitude=1 target=[1,0]
 tooltip   Absorbs ${$s1+($SPFR*0.1)*($11189s3/100+1)} Frost damage$?s11189[ and grants a $s2% chance to negate Frost damage][].  Lasts $d.
@@ -931,8 +931,8 @@ cost      195 mana
 labels    17
 refs      11189 Frost Warding
 
-effect 1  absorbs 463 frost damage
-          E_APPLY_AURA A_SCHOOL_ABSORB base=463 misc=16 target=[1,0]
+effect 1  absorbs 602 frost damage
+          E_APPLY_AURA A_SCHOOL_ABSORB base=602 misc=16 target=[1,0]
 effect 2  a dummy aura
           E_APPLY_AURA A_DUMMY base=0 amplitude=1 target=[1,0]
 tooltip   Absorbs ${$s1+($SPFR*0.1)*($11189s3/100+1)} Frost damage$?s11189[ and grants a $s2% chance to negate Frost damage][].  Lasts $d.
@@ -950,8 +950,8 @@ cost      255 mana
 labels    17
 refs      11189 Frost Warding
 
-effect 1  absorbs 668 frost damage
-          E_APPLY_AURA A_SCHOOL_ABSORB base=668 misc=16 target=[1,0]
+effect 1  absorbs 768 frost damage
+          E_APPLY_AURA A_SCHOOL_ABSORB base=768 misc=16 target=[1,0]
 effect 2  a dummy aura
           E_APPLY_AURA A_DUMMY base=0 amplitude=1 target=[1,0]
 tooltip   Absorbs ${$s1+($SPFR*0.1)*($11189s3/100+1)} Frost damage$?s11189[ and grants a $s2% chance to negate Frost damage][].  Lasts $d.
@@ -1635,8 +1635,8 @@ cost      305 mana
 labels    17
 refs      11189 Frost Warding, 1326891 Frigid Power
 
-effect 1  absorbs 447 every school damage (at level 60)
-          E_APPLY_AURA A_SCHOOL_ABSORB base=431 ppl=2.8 misc=127 target=[1,0]
+effect 1  absorbs 537 every school damage (at level 60)
+          E_APPLY_AURA A_SCHOOL_ABSORB base=517 ppl=3.4 misc=127 target=[1,0]
 effect 2  SPELLMOD_DAMAGE +5% on family 3 mask 0x202e0,0x1000
           E_APPLY_AURA A_ADD_PCT_MODIFIER base=5 family=3 mask=0x202e0,0x1000 target=[1,0]
 effect 3  SPELLMOD_DOT +5% on family 3 mask 0x80,0x1000
@@ -1656,8 +1656,8 @@ cost      360 mana
 labels    17
 refs      11189 Frost Warding, 1326891 Frigid Power
 
-effect 1  absorbs 561 every school damage (at level 60)
-          E_APPLY_AURA A_SCHOOL_ABSORB base=542 ppl=3.2 misc=127 target=[1,0]
+effect 1  absorbs 672 every school damage (at level 60)
+          E_APPLY_AURA A_SCHOOL_ABSORB base=650 ppl=3.8 misc=127 target=[1,0]
 effect 2  SPELLMOD_DAMAGE +5% on family 3 mask 0x202e0,0x1000
           E_APPLY_AURA A_ADD_PCT_MODIFIER base=5 family=3 mask=0x202e0,0x1000 target=[1,0]
 effect 3  SPELLMOD_DOT +5% on family 3 mask 0x80,0x1000
@@ -1677,8 +1677,8 @@ cost      420 mana
 labels    17
 refs      11189 Frost Warding, 1326891 Frigid Power
 
-effect 1  absorbs 692 every school damage (at level 60)
-          E_APPLY_AURA A_SCHOOL_ABSORB base=671 ppl=3.6 misc=127 target=[1,0]
+effect 1  absorbs 762 every school damage (at level 60)
+          E_APPLY_AURA A_SCHOOL_ABSORB base=738 ppl=4 misc=127 target=[1,0]
 effect 2  SPELLMOD_DAMAGE +5% on family 3 mask 0x202e0,0x1000
           E_APPLY_AURA A_ADD_PCT_MODIFIER base=5 family=3 mask=0x202e0,0x1000 target=[1,0]
 effect 3  SPELLMOD_DOT +5% on family 3 mask 0x80,0x1000
