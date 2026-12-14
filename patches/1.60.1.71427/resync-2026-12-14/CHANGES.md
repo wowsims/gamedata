@@ -1,0 +1,403 @@
+# Resync: 1.60.1.71427
+
+- Build: 1.60.1.71427 (`wowf` on Blizzard's CDN)
+- Hotfixes: applied, 6953 pushes (214970 entries)
+- Previous: 1.60.1.71427 with 6953 hotfix pushes (2026-12-14)
+- Exported by wowsims/forever@6d9c40f1fc9f on 2026-12-14
+
+Neither the build nor the hotfixes moved: whatever changed here comes from the export tools, not the game.
+
+## Spells
+
+No class spell changed.
+
+## Items
+
+0 added, 0 removed, 378 changed.
+
+- changed 17064 Shard of the Scale
+- changed 17067 Ancient Cornerstone Grimoire
+- changed 17068 Deathbringer
+- changed 17075 Vis'kag the Bloodletter
+- changed 17078 Sapphiron Drape
+- changed 18202 Eskhandar's Left Claw
+- changed 18203 Eskhandar's Right Claw
+- changed 18204 Eskhandar's Pelt
+- changed 18205 Eskhandar's Collar
+- changed 18348 Quel'Serrar
+- changed 18813 Ring of Binding
+- changed 228162 Deceit
+- changed 228165 Dragonslayer's Javelin
+- changed 228166 Key to the Kingdom
+- changed 273932 Spiritcaller Leggings
+- changed 273933 Spiritcaller Grips
+- changed 273934 Spiritcaller Spaulders
+- changed 273935 Spiritcaller Treads
+- changed 278202 Dreampiercer
+- changed 278204 Wildkeeper's Cord
+- changed 278207 Ironoak Breastplate
+- changed 278209 Bandalar's Grasp
+- changed 278210 Moonwake Bands
+- changed 278211 Grovewalker Treads
+- changed 278212 Mantle of the Greatstag
+- changed 278213 Stormroot Bindings
+- changed 278214 Rootbreaker Boots
+- changed 278215 Drape of the Black Thorn
+- changed 278216 Bulwark of Lost Seasons
+- changed 278217 Wyr'raendor, the Rotcleaver
+- changed 278218 Rumination
+- changed 278219 Featherstorm Longbow
+- changed 278220 Stormwraith's Talon
+- changed 278221 Eventide Blade
+- changed 278222 Beastbreaker
+- changed 278223 Fang of the Forlorn
+- changed 278224 Yjn'raathma, Sword of the Still Wind
+- changed 278226 Wand of Forgotten Wails
+- changed 278227 Dreadmire Hatchet
+- changed 278228 Halberd of Regret
+- changed 278229 Soulrip Staff
+- changed 278236 Robe of Withered Boughs
+- changed 278237 Mask of Festering Madness
+- changed 278238 Thornrot Treads
+- changed 278247 Hood of Twisted Renewal
+- changed 278248 Leggings of Forgotten Duty
+- changed 278250 Sporebloom Bracers
+- changed 278251 Blightbark Hauberk
+- changed 278253 Fallen Grove Sabatons
+- changed 278254 Footwraps of the Fallen Watch
+- changed 278255 Echoesworn Brigandine
+- changed 278256 Belt of Endless Marches
+- changed 278257 Spiritbound Wristguards
+- changed 278258 Greathelm of the Colossus
+- changed 278259 Phantom Commander Cloak
+- changed 278260 Wraithfang Knives
+- changed 278263 Spritewing Mantle
+- changed 278264 Vaelorian's Clutches
+- changed 278266 Legionstriders
+- changed 278267 Legguards of the Last Stand
+- changed 278268 Girdle of Living Granite
+- changed 278269 Basaltus' Seal
+- changed 278270 Decayer's Drape
+- changed 278271 Seed of Unreason
+- changed 278272 Belt of Restorative Gales
+- changed 278273 Roostkeeper's Visage
+- changed 278274 Summitrider Footpads
+- changed 278275 Cuirass of the Broken Oath
+- changed 278277 Huntmaster's Gauntlets
+- changed 278278 Libram of the Wild Sky
+- changed 278280 Tempestwing Circlet
+- changed 278294 Dusksong Dungarees
+- changed 278295 Girdle of Soothing Winds
+- changed 278296 Aerieguard Breastplate
+- changed 278297 Thundercrest Pauldrons
+- changed 278298 Skywarden Pendant
+- changed 278300 Astral Bindings
+- changed 278302 Crown of the Crescent Hunt
+- changed 278305 Wand of Pale Light
+- changed 278306 Moonstep Slippers
+- changed 278307 Starshaper Vestments
+- changed 278308 Moonsplitter Cord
+- changed 278309 Starfall Leggings
+- changed 278311 Ring of Last Light
+- changed 278312 Frozen Shoulderpads
+- changed 278313 Cowl of Winter's Grace
+- changed 278314 Chain of the Dark Elder
+- changed 278315 Helm of the Unbreakable
+- changed 278316 Froststride Sabatons
+- changed 278317 Shroud of Vitality
+- changed 278318 Headdress of Enduring Faith
+- changed 278319 Leggings of the White Summit
+- changed 278320 Waistband of Ala'ro
+- changed 278321 Snowdrift Bindings
+- changed 278322 Bearclaw Bracers
+- changed 278323 Great Bear's Mark
+- changed 278389 Wildweave Pants
+- changed 278390 Godhunter Grips
+- changed 278392 Grovemender's Cinch
+- changed 278393 Primeval Beast Girdle
+- changed 278394 Drake Root Pauldrons
+- changed 278395 Band of the Bound Wyrm
+- changed 278405 Despair's End
+- changed 278407 Gloves of Flourishing Grace
+- changed 278408 Chaps of Faded Reverie
+- changed 278409 Ashleaf Treads
+- changed 278410 Spaulders of the King's Hunt
+- changed 278411 Legplates of Predatory Instinct
+- changed 278412 Cloak of the Unerring
+- changed 278413 Mirewoven Mitts
+- changed 278414 Miststalker Leggings
+- changed 278416 Belt of Faded Steps
+- changed 278417 Helm of the Murkwatch
+- changed 278420 Robe of Unseen Whispers
+- changed 278421 Spaulders of Lost Paths
+- changed 278422 Gloomhide Chestguard
+- changed 278425 Patient Terror Pauldrons
+- changed 278427 Worldspine Maul
+- changed 278428 Cincture of Possession
+- changed 278429 Dreambound Husk
+- changed 278430 Rothide Handguards
+- changed 278431 Pauldrons of the Hollow God
+- changed 278432 Helm of the Empty Vessel
+- changed 278433 Loop of Lingering Echoes
+- changed 278434 Specterskin Bracers
+- changed 278435 Bands of the Abyss
+- changed 278436 Leggings of Borrowed Flesh
+- changed 278438 Soulwake Gauntlets
+- changed 278439 Monolith Sabatons
+- changed 278440 Totem of The Undergrove
+- changed 278441 Dreamless Sky Epaulets
+- changed 278442 Sunken Spaulders
+- changed 278443 Leggings of Ancient Council
+- changed 278444 Boots of Emerald Lightning
+- changed 278445 Vambraces of Bound Spirit
+- changed 278446 Cloak of the Verdant Conclave
+- changed 278447 Sacred Glade Talwar
+- changed 278448 Lucid Slumber Leggings
+- changed 278449 Tunic of the Restless
+- changed 278450 Phantomspeaker Mask
+- changed 278451 Crown of Vigilance
+- changed 278452 Warplate of Burden
+- changed 278453 Whisperchain Amulet
+- changed 278454 Astralthorn Dagger
+- changed 278455 Footwraps of Serenity
+- changed 278456 Rootbinder's Boots
+- changed 278457 Starsong Circlet
+- changed 278458 Bracers of Natural Order
+- changed 278459 Direclaw Greaves
+- changed 278460 Idol of the Wild Court
+- changed 278461 Secare'alas, Edge of Shattering Skies
+- changed 278463 Shriekstep Slippers
+- changed 278464 Gloves of Bitter Service
+- changed 278473 Sky-Shorn Bracers
+- changed 278474 Legplates of Mourning
+- changed 278475 Gorget of Remorse
+- changed 278476 Bark of the Scale
+- changed 278477 Sorlandris, Branch of a Thousand Shapes
+- changed 278478 Temerabor, Greatsword of Reckoning
+- changed 278480 Foreststalker Treads
+- changed 278481 Final Bloom Spaulders
+- changed 278486 Mortal King Legguards
+- changed 278487 Wild God's Favor
+- changed 278488 Thaloruun, Crown of the Wild King
+- changed 278495 King's Covenant
+- changed 278496 Starbreaker Gauntlets
+- changed 278497 Cord of Ancient Burden
+- changed 278498 Astraea's Promise
+- changed 278499 Kindred Bands
+- changed 278500 Convergence Plate
+- changed 278502 Stillwind's Bindings
+- changed 278503 Boots of Hidden Tracks
+- changed 278504 Gharalis' Nightmare
+- changed 278506 Ring of Root and Star
+- changed 278509 Vest of the Lightless Sky
+- changed 278510 Thunderwake Handguards
+- changed 278511 Kaldorei Resistance Leggings
+- changed 278520 Moonscribe Trousers
+- changed 278522 Footpads of the Sisterhood
+- changed 278524 Moon Guard Warhelm
+- changed 278526 Pauldrons of Zin-Azshari
+- changed 278537 Great-Horn Gauntlets
+- changed 278539 Astral Veil
+- changed 278540 Starlight Throwing Knives
+- changed 278541 Vest of Unshackled Beasts
+- changed 278542 Dreamsap Wristguards
+- changed 278544 Wildfang Chainmail
+- changed 278545 Dawnbloom Bracers
+- changed 278546 Shockseed Amulet
+- changed 278547 Nighthunt Signet
+- changed 278548 Sash of the Broodmother
+- changed 278549 Bracers of Royal Authority
+- changed 278550 Regent's Veil
+- changed 278551 Matron's Call
+- changed 278552 Grips of Influence
+- changed 278553 Prestor's Stride
+- changed 278555 Deepscar Knucklebreaker
+- changed 278607 Auroral Epaulets
+- changed 278614 Strataspike
+- changed 278615 Crown of the Hollow Queen
+- changed 278616 Winterhide Cinch
+- changed 278657 Deepwell Armguards
+- changed 278658 Crystalline Rampart
+- changed 278659 Webwoven Sash
+- changed 278660 Twin Fang Mantle
+- changed 278661 Hexcalibur
+- changed 278662 Garb of Endless Gleam
+- changed 278663 Cabochon-Stitched Leggings
+- changed 278664 Gallowsbough
+- changed 278666 Crystalstring Hornbow
+- changed 278667 Sorrow's Reflection
+- changed 278668 The Tangleclaw
+- changed 278669 Blackmaw Chopper
+- changed 278918 Gemcutter's Grips
+- changed 278919 Pulsewalker Boots
+- changed 278920 Talusguard Legplates
+- changed 278921 Ring of Violet Diamonds
+- changed 278927 Purified Loop
+- changed 278928 Manaflow Bracers
+- changed 278929 Moonmist Mask
+- changed 278930 Stillwater Striders
+- changed 278931 Breastplate of the Drowned Moon
+- changed 278932 Undertow Legplates
+- changed 278933 Riptide Pendant
+- changed 278934 Dreadspun Legwraps
+- changed 278935 Scarletfang Vest
+- changed 278936 Mask of the Dreadmother
+- changed 278938 Venomclasp Gauntlets
+- changed 278939 The Hanging Thread
+- changed 278942 Gravesilk Mantle
+- changed 278959 Skyhowl Spaulder
+- changed 278960 Crown of the Blackmaw
+- changed 278961 Earthshaker Sabatons
+- changed 278962 Omenfur Pelt
+- changed 279024 Corrupted Chestguard of the Warden
+- changed 279025 Corrupted Chestguard of the Sentinel
+- changed 279026 Corrupted Chestguard of the Harbinger
+- changed 279028 Corrupted Pauldrons of the Warden
+- changed 279029 Corrupted Pauldrons of the Sentinel
+- changed 279030 Corrupted Pauldrons of the Harbinger
+- changed 279031 Corrupted Helm of the Warden
+- changed 279032 Corrupted Helm of the Sentinel
+- changed 279033 Corrupted Helm of the Harbinger
+- changed 279034 Corrupted Gloves of the Warden
+- changed 279035 Corrupted Gloves of the Sentinel
+- changed 279036 Corrupted Gloves of the Harbinger
+- changed 279037 Corrupted Leggings of the Warden
+- changed 279038 Corrupted Leggings of the Sentinel
+- changed 279039 Corrupted Leggings of the Harbinger
+- changed 279040 Corrupted Boots of the Warden
+- changed 279041 Corrupted Boots of the Sentinel
+- changed 279042 Corrupted Boots of the Harbinger
+- changed 279482 Mantle of Malignant Ascension
+- changed 279485 Gloves of Unbound Thought
+- changed 279486 Dynastic Breastplate
+- changed 279487 Shoulders of the First Priestess
+- changed 279488 Nightsaber Leggings
+- changed 279489 Starcaller Cord
+- changed 279490 Vanguard Greathelm
+- changed 279491 Stagspeaker Sash
+- changed 279492 Boots of Gentle Rain
+- changed 279494 Vambraces of Echoing Stone
+- changed 279495 Leggings of Overwhelming Power
+- changed 279497 Warbelt of the Wildlord
+- changed 279517 Frost Giant Belt
+- changed 280205 Cloak of Wild Majesty
+- changed 280206 Abysswalker Greathammer
+- changed 280207 Amalgamation Splitter
+- changed 280208 Bracers of the Unmade King
+- changed 280209 Gloves of Stolen Divinity
+- changed 280210 Ritualforged Breastplate
+- changed 280211 Bracers of Borrowed Power
+- changed 280213 Darkened Apotheosis Signet
+- changed 280451 Manaflare Gloves
+- changed 280452 Manaflare Boots
+- changed 280453 Manaflare Pants
+- changed 280454 Manaflare Mantle
+- changed 280455 Manaflare Crown
+- changed 280872 Grimstitch Pants
+- changed 280875 Grimstitch Gloves
+- changed 280876 Grimstitch Spaulders
+- changed 280877 Grimstitch Mask
+- changed 280878 Grimstitch Boots
+- changed 280879 Grimstitch Chestpiece
+- changed 280882 Demonheart Spaulders
+- changed 280886 Demonheart Leggings
+- changed 280887 Demonheart Skullcap
+- changed 280888 Demonheart Gloves
+- changed 280889 Demonheart Boots
+- changed 280893 Wildstalker's Gauntlets
+- changed 280894 Wildstalker's Greaves
+- changed 280895 Wildstalker's Legguards
+- changed 280896 Wildstalker's Breastplate
+- changed 280897 Wildstalker's Spaulders
+- changed 280898 Wildstalker's Helm
+- changed 280899 Gauntlets of Glory
+- changed 280900 Greaves of Glory
+- changed 280901 Legplates of Glory
+- changed 280902 Breastplate of Glory
+- changed 280903 Shoulders of Glory
+- changed 280904 Helm of Glory
+- changed 280905 Handguards of Glory
+- changed 280906 Sabatons of Glory
+- changed 280907 Legguards of Glory
+- changed 280908 Chestguard of Glory
+- changed 280909 Pauldrons of Glory
+- changed 280910 Greathelm of Glory
+- changed 280913 Handguards of Conviction
+- changed 280914 Boots of Conviction
+- changed 280915 Leggings of Conviction
+- changed 280917 Pauldrons of Conviction
+- changed 280918 Halo of Conviction
+- changed 280920 Gloves of Conviction
+- changed 280921 Treads of Conviction
+- changed 280922 Pants of Conviction
+- changed 280923 Mantle of Conviction
+- changed 280924 Crown of Conviction
+- changed 280925 Justice Gauntlets
+- changed 280926 Justice Greaves
+- changed 280927 Justice Leggings
+- changed 280928 Justice Breastplate
+- changed 280929 Justice Spaulders
+- changed 280930 Justice Crown
+- changed 280931 Justice Gloves
+- changed 280932 Justice Treads
+- changed 280933 Justice Legplates
+- changed 280934 Justice Tunic
+- changed 280935 Justice Epaulets
+- changed 280936 Justice Headpiece
+- changed 280937 Justice Greathelm
+- changed 280938 Justice Handguards
+- changed 280939 Justice Sabatons
+- changed 280940 Justice Legguards
+- changed 280941 Justice Chestguard
+- changed 280942 Justice Pauldrons
+- changed 280944 Spiritcaller Epaulets
+- changed 280945 Spiritcaller Greaves
+- changed 280947 Spiritcaller Pants
+- changed 280949 Spiritcaller Gauntlets
+- changed 280950 Spiritcaller Breastplate
+- changed 280951 Spiritcaller Helmet
+- changed 280952 Spiritcaller Grips
+- changed 280953 Spiritcaller Treads
+- changed 280954 Spiritcaller Leggings
+- changed 280955 Spiritcaller Armor
+- changed 280956 Spiritcaller Spaulders
+- changed 280957 Spiritcaller Crown
+- changed 280958 Spiritcaller Gloves
+- changed 280959 Spiritcaller Boots
+- changed 280960 Spiritcaller Kilt
+- changed 280961 Spiritcaller Embrace
+- changed 280962 Spiritcaller Mantle
+- changed 280963 Spiritcaller Headdress
+- changed 280965 Grovekeeper Handguards
+- changed 280967 Grovekeeper Boots
+- changed 280971 Grovekeeper Legguards
+- changed 280974 Grovekeeper Chestguard
+- changed 280976 Grovekeeper Pauldrons
+- changed 280977 Grovekeeper Cover
+- changed 280986 Grovekeeper Headdress
+- changed 280987 Grovekeeper Spaulders
+- changed 280988 Grovekeeper Armor
+- changed 280989 Grovekeeper Leggings
+- changed 280990 Grovekeeper Treads
+- changed 280991 Grovekeeper Gauntlets
+- changed 280992 Grovekeeper Antlers
+- changed 280993 Grovekeeper Mantle
+- changed 280994 Grovekeeper Leathers
+- changed 280995 Grovekeeper Kilt
+- changed 280996 Grovekeeper Sandals
+- changed 280997 Grovekeeper Mitts
+- changed 280998 Grovekeeper Cowl
+- changed 280999 Grovekeeper Shoulderpads
+- changed 281000 Grovekeeper Vest
+- changed 281001 Grovekeeper Trousers
+- changed 281002 Grovekeeper Stompers
+- changed 281003 Grovekeeper Grips
+- changed 291869 Wild God's Blessing
+
+## Tables
+
+No other table changed.
+
+## Files
+
+- [`items-changed.diff`](items-changed.diff)
