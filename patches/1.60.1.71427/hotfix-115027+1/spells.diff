@@ -1,0 +1,17 @@
+# warrior
+--- 1336299 Poison Charge
++++ 1336299 Poison Charge
+@@ -0,0 +1,13 @@
++1336299 Poison Charge
++school    nature
++duration  9 s
++range     8-40 yd
++
++effect 1  charges to the enemy
++          E_CHARGE base=0 target=[6,0]
++effect 2  2500 nature damage every 3 s to every enemy in the target area (3 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=2500 period=3000ms radius=15 target=[53,16]
++tooltip   Charges an enemy and causes poison damage to all within 10 yards of the target.
++aura      $s2 Nature damage inflicted every $t2 sec.
++
++https://www.wowhead.com/forever/spell=1336299
