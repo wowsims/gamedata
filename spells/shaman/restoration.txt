@@ -947,7 +947,9 @@ effect 1  SPELLMOD_DAMAGE +10% on family 11 mask 0x1c0,0x0,0x10
           E_APPLY_AURA A_ADD_PCT_MODIFIER base=10 family=11 mask=0x1c0,0x0,0x10 target=[1,0]
 effect 2  SPELLMOD_DOT +10% on family 11 mask 0x0,0x0,0x10
           E_APPLY_AURA A_ADD_PCT_MODIFIER base=10 misc=22 family=11 mask=0x0,0x0,0x10 target=[1,0]
-tooltip   Increases the effectiveness of your healing spells by $m1%.
+effect 3  SPELLMOD_CASTING_TIME -0.5 s on family 11 mask 0x140
+          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-500 misc=10 family=11 mask=0x140 target=[1,0]
+tooltip   Increases the effectiveness of your healing spells by $m1% and reduces the cast time of Healing Wave and Chain Heal by ${$m3/-1000}.1 sec.
 
 https://www.wowhead.com/forever/spell=16178
 =======
@@ -1000,7 +1002,7 @@ https://www.wowhead.com/forever/spell=16187
 school    nature
 defense   magic
 duration  15 s
-cooldown  12 s (category)
+cooldown  8 s (category)
 gcd       1.5 s
 cost      150 mana
 range     40 yd
@@ -1010,10 +1012,10 @@ labels    24
 
 effect 1  a dummy effect holding 29.6 to the friendly target (at level 60)
           E_DUMMY base=0 ppl=3.7 variance=0.1 sp=0.214 target=[21,0]
-effect 2  89 healing every 3 s to the friendly target (5 ticks, +0.1 spell power)
-          E_APPLY_AURA A_PERIODIC_HEAL base=89 sp=0.1 period=3000ms target=[21,0]
-effect 3  a dummy aura holding 25 to the friendly target
-          E_APPLY_AURA A_DUMMY base=25 target=[21,0]
+effect 2  89 healing every 3 s to the friendly target (5 ticks, +0.2 spell power)
+          E_APPLY_AURA A_PERIODIC_HEAL base=89 sp=0.2 period=3000ms target=[21,0]
+effect 3  a dummy aura holding 50 to the friendly target
+          E_APPLY_AURA A_DUMMY base=50 target=[21,0]
 tooltip   Heals a friendly target for $o2 over $d, and increases the effectiveness of your Chain Heal casts directly on that target by $s3%.
 aura      Heals $w2 every $t2 sec.
           Increases the effectiveness of the caster's Chain Heal spells cast directly on this target by $s3%.
@@ -1040,7 +1042,7 @@ https://www.wowhead.com/forever/spell=409954
 school    nature
 defense   magic
 duration  15 s
-cooldown  12 s (category)
+cooldown  8 s (category)
 gcd       1.5 s
 cost      180 mana
 range     40 yd
@@ -1050,10 +1052,10 @@ labels    24
 
 effect 1  a dummy effect holding 33.6 to the friendly target (at level 60)
           E_DUMMY base=0 ppl=4.2 variance=0.1 sp=0.214 target=[21,0]
-effect 2  115 healing every 3 s to the friendly target (5 ticks, +0.1 spell power)
-          E_APPLY_AURA A_PERIODIC_HEAL base=115 sp=0.1 period=3000ms target=[21,0]
-effect 3  a dummy aura holding 25 to the friendly target
-          E_APPLY_AURA A_DUMMY base=25 target=[21,0]
+effect 2  115 healing every 3 s to the friendly target (5 ticks, +0.2 spell power)
+          E_APPLY_AURA A_PERIODIC_HEAL base=115 sp=0.2 period=3000ms target=[21,0]
+effect 3  a dummy aura holding 50 to the friendly target
+          E_APPLY_AURA A_DUMMY base=50 target=[21,0]
 tooltip   Heals a friendly target for $o2 over $d, and increases the effectiveness of your Chain Heal casts directly on that target by $s3%.
 aura      Heals $w2 every $t2 sec.
           Increases the effectiveness of the caster's Chain Heal spells cast directly on this target by $s3%.
@@ -1066,7 +1068,7 @@ https://www.wowhead.com/forever/spell=1239242
 school    nature
 defense   magic
 duration  15 s
-cooldown  12 s (category)
+cooldown  8 s (category)
 gcd       1.5 s
 cost      230 mana
 range     40 yd
@@ -1076,10 +1078,10 @@ labels    24
 
 effect 1  a dummy effect to the friendly target (at level 60)
           E_DUMMY base=0 ppl=4.9 variance=0.1 sp=0.214 target=[21,0]
-effect 2  161 healing every 3 s to the friendly target (5 ticks, at level 60, +0.1 spell power)
-          E_APPLY_AURA A_PERIODIC_HEAL base=161 ppl=3.7 sp=0.1 period=3000ms target=[21,0]
-effect 3  a dummy aura holding 25 to the friendly target
-          E_APPLY_AURA A_DUMMY base=25 target=[21,0]
+effect 2  161 healing every 3 s to the friendly target (5 ticks, at level 60, +0.2 spell power)
+          E_APPLY_AURA A_PERIODIC_HEAL base=161 ppl=3.7 sp=0.2 period=3000ms target=[21,0]
+effect 3  a dummy aura holding 50 to the friendly target
+          E_APPLY_AURA A_DUMMY base=50 target=[21,0]
 tooltip   Heals a friendly target for $o2 over $d, and increases the effectiveness of your Chain Heal casts directly on that target by $s3%.
 aura      Heals $w2 every $t2 sec.
           Increases the effectiveness of the caster's Chain Heal spells cast directly on this target by $s3%.

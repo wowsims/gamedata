@@ -1,0 +1,627 @@
+# paladin
+--- 25903 Holy Shock (Rank 4)
++++ 25903 Holy Shock (Rank 4)
+@@ -1,12 +1,12 @@
+ 25903 Holy Shock (Rank 4)
+ school    holy
+ defense   magic
+ range     40 yd
+ attrs     not a proc
+ labels    26
+ 
+-effect 1  369–399 healing to the friendly target (+0.429 spell power)
+-          E_HEAL base=384 variance=0.078947365 sp=0.429 target=[21,0]
++effect 1  738–798 healing to the friendly target (+0.429 spell power)
++          E_HEAL base=768 variance=0.078947365 sp=0.429 target=[21,0]
+ tooltip   Healed for $s1.
+ 
+ https://www.wowhead.com/forever/spell=25903
+--- 25913 Holy Shock (Rank 3)
++++ 25913 Holy Shock (Rank 3)
+@@ -1,12 +1,12 @@
+ 25913 Holy Shock (Rank 3)
+ school    holy
+ defense   magic
+ range     40 yd
+ attrs     not a proc
+ labels    26
+ 
+-effect 1  266–286 healing to the friendly target (+0.429 spell power)
+-          E_HEAL base=276 variance=0.07586207 sp=0.429 target=[21,0]
++effect 1  531–573 healing to the friendly target (+0.429 spell power)
++          E_HEAL base=552 variance=0.07586207 sp=0.429 target=[21,0]
+ tooltip   Healed for $s1.
+ 
+ https://www.wowhead.com/forever/spell=25913
+--- 25914 Holy Shock (Rank 2)
++++ 25914 Holy Shock (Rank 2)
+@@ -1,12 +1,12 @@
+ 25914 Holy Shock (Rank 2)
+ school    holy
+ defense   magic
+ range     40 yd
+ attrs     not a proc
+ labels    26
+ 
+-effect 1  180–194 healing to the friendly target (+0.429 spell power)
+-          E_HEAL base=187 variance=0.0754717 sp=0.429 target=[21,0]
++effect 1  360–388 healing to the friendly target (+0.429 spell power)
++          E_HEAL base=374 variance=0.0754717 sp=0.429 target=[21,0]
+ tooltip   Healed for $s1.
+ 
+ https://www.wowhead.com/forever/spell=25914
+--- 1311605 Holy Shock (Rank 1)
++++ 1311605 Holy Shock (Rank 1)
+@@ -1,12 +1,12 @@
+ 1311605 Holy Shock (Rank 1)
+ school    holy
+ defense   magic
+ range     40 yd
+ attrs     not a proc
+ labels    26
+ 
+-effect 1  132–142 healing to the friendly target (+0.429 spell power)
+-          E_HEAL base=137 variance=0.0754717 sp=0.429 target=[21,0]
++effect 1  264–284 healing to the friendly target (+0.429 spell power)
++          E_HEAL base=274 variance=0.0754717 sp=0.429 target=[21,0]
+ tooltip   Heals $s1 damage.
+ 
+ https://www.wowhead.com/forever/spell=1311605
+--- 426065 Infusion of Light
++++ 426065 Infusion of Light
+@@ -1,12 +1,12 @@
+ 426065 Infusion of Light
+ school    physical
+ attrs     passive
+ labels    26
+ proc      hears PROC_FLAG_DEAL_HELPFUL_SPELL, PROC_FLAG_DEAL_HARMFUL_SPELL; no roll, it fires whenever its condition is met; tooltip says on a crit
+ refs      437063 Infusion of Light
+ 
+ effect 1  a dummy aura holding -1000
+           E_APPLY_AURA A_DUMMY base=-1000 sp=1 target=[1,0]
+-tooltip   Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within $437063d by ${$m1/-1000}.1 sec.
++tooltip   Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by ${$m1/-1000}.1 sec for $437063d.
+ 
+ https://www.wowhead.com/forever/spell=426065
+--- 437063 Infusion of Light
++++ 437063 Infusion of Light
+@@ -1,14 +1,12 @@
+ 437063 Infusion of Light
+ school    physical
+ duration  15 s
+-charges   1
+ attrs     can proc from procs
+ labels    26
+-proc      hears PROC_FLAG_DEAL_HELPFUL_SPELL; no roll, it fires whenever its condition is met
+ 
+ effect 1  SPELLMOD_CASTING_TIME -1 s on family 10 mask 0x80000000
+           E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-1000 sp=1 misc=10 family=10 mask=0x80000000 target=[1,0]
+-tooltip   Reduces the cast time of your next Holy Light spell by 1 sec.
+-aura      Reduces the cast time of your next Holy Light spell by ${$w/1000}.1 sec.
++tooltip   Reduces the cast time of your Holy Light spell.
++aura      Reduces the cast time of your Holy Light spell by ${$w/1000}.1 sec.
+ 
+ https://www.wowhead.com/forever/spell=437063
+--- 1310911 Light's Vigil (Rank 1)
++++ 1310911 Light's Vigil (Rank 1)
+@@ -1,18 +1,18 @@
+ 1310911 Light's Vigil (Rank 1)
+ school    holy
+ defense   magic
+ cast      1.5 s
+ cooldown  6 s (category)
+ gcd       1.5 s
+-cost      730 mana
++cost      585 mana
+ range     40 yd
+ labels    26
+ refs      1310909 Light's Vigil, 1310912 Light's Vigil
+ 
+ effect 1  a dummy effect to the friendly target
+           E_DUMMY base=0 target=[21,0]
+ effect 2  a dummy effect holding 75 to the friendly target
+           E_DUMMY base=75 target=[21,0]
+ tooltip   Applies Light's Vigil to a friendly target for $1310909d. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for $1310912s1. Only one Vigil per Paladin may be active in each party.
+ 
+ https://www.wowhead.com/forever/spell=1310911
+--- 1311590 Light's Vigil (Rank 2)
++++ 1311590 Light's Vigil (Rank 2)
+@@ -1,18 +1,18 @@
+ 1311590 Light's Vigil (Rank 2)
+ school    holy
+ defense   magic
+ cast      1.5 s
+ cooldown  6 s (category)
+ gcd       1.5 s
+-cost      1000 mana
++cost      800 mana
+ range     40 yd
+ labels    26
+ refs      1311593 Light's Vigil, 1311591 Light's Vigil
+ 
+ effect 1  a dummy effect to the friendly target
+           E_DUMMY base=0 target=[21,0]
+ effect 2  a dummy effect holding 75 to the friendly target
+           E_DUMMY base=75 target=[21,0]
+ tooltip   Applies Light's Vigil to a friendly target for $1311593d. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for $1311591s1. Only one Vigil per Paladin may be active in each party.
+ 
+ https://www.wowhead.com/forever/spell=1311590
+--- 1311595 Light's Vigil (Rank 3)
++++ 1311595 Light's Vigil (Rank 3)
+@@ -1,18 +1,18 @@
+ 1311595 Light's Vigil (Rank 3)
+ school    holy
+ defense   magic
+ cast      1.5 s
+ cooldown  6 s (category)
+ gcd       1.5 s
+-cost      1340 mana
++cost      1070 mana
+ range     40 yd
+ labels    26
+ refs      1311597 Light's Vigil, 1311596 Light's Vigil
+ 
+ effect 1  a dummy effect to the friendly target
+           E_DUMMY base=0 target=[21,0]
+ effect 2  a dummy effect holding 75 to the friendly target
+           E_DUMMY base=75 target=[21,0]
+ tooltip   Applies Light's Vigil to a friendly target for $1311597d. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for $1311596s1. Only one Vigil per Paladin may be active in each party.
+ 
+ https://www.wowhead.com/forever/spell=1311595
+--- 1328548 Oath of Light
++++ 1328548 Oath of Light
+@@ -1,20 +1,19 @@
+ 1328548 Oath of Light
+ school    holy
+ defense   magic
+ duration  3600 s
+ gcd       1.5 s
+-cost      8% of base mana
+ range     40 yd
+ targets   up to 1
+ labels    26
+ 
+ effect 1  a dummy aura holding 600 every 1.5 s to the friendly target (2400 ticks, at level 60)
+           E_APPLY_AURA A_PERIODIC_DUMMY base=0 ppl=10 period=1500ms target=[21,0]
+-effect 2  a dummy aura holding 175 to the friendly target (at level 60)
+-          E_APPLY_AURA A_DUMMY base=0 ppl=2.91667 target=[21,0]
+-effect 3  a dummy aura holding 345 to the friendly target (at level 60)
+-          E_APPLY_AURA A_DUMMY base=0 ppl=5.75 target=[21,0]
++effect 2  a dummy aura holding 350 to the friendly target (at level 60)
++          E_APPLY_AURA A_DUMMY base=0 ppl=5.83334 target=[21,0]
++effect 3  a dummy aura holding 600 to the friendly target (at level 60)
++          E_APPLY_AURA A_DUMMY base=0 ppl=10 target=[21,0]
+ tooltip   Swear an Oath to protect target ally for $d, increasing the healing of your Holy Light on them by up to $s1, your Flash of Light by up to $s2, and your Holy Shock by up to $s3. Only one Oath of Light may be sworn by the Paladin at any one time.
+ aura      Receives increased healing from the caster's Holy Light by up to $s1, Flash of Light by up to $s2, and Holy Shock by up to $s3.
+ 
+ https://www.wowhead.com/forever/spell=1328548
+# priest
+--- 402289 Penance (Rank 1)
++++ 402289 Penance (Rank 1)
+@@ -1,13 +1,13 @@
+ 402289 Penance (Rank 1)
+ school    holy
+ defense   magic
+ range     40 yd
+ attrs     not a proc
+ labels    18
+ refs      402277 Penance
+ 
+-effect 1  133.83 healing to target 77 (at level 60, +0.19 spell power)
+-          E_HEAL base=126 ppl=0.87 sp=0.19 target=[77,0]
++effect 1  259.83 healing to target 77 (at level 60, +0.19 spell power)
++          E_HEAL base=252 ppl=0.87 sp=0.19 target=[77,0]
+ tooltip   Healing for $s1 every $402277t2 sec. for $402277d.
+ 
+ https://www.wowhead.com/forever/spell=402289
+--- 1240723 Penance (Rank 2)
++++ 1240723 Penance (Rank 2)
+@@ -1,13 +1,13 @@
+ 1240723 Penance (Rank 2)
+ school    holy
+ defense   magic
+ range     40 yd
+ attrs     not a proc
+ labels    18
+ refs      1240732 Penance
+ 
+-effect 1  208.82 healing to target 77 (at level 60, +0.19 spell power)
+-          E_HEAL base=200 ppl=0.98 sp=0.19 target=[77,0]
++effect 1  408.82 healing to target 77 (at level 60, +0.19 spell power)
++          E_HEAL base=400 ppl=0.98 sp=0.19 target=[77,0]
+ tooltip   Healing for $s1 every $1240732t2 sec. for $1240732d.
+ 
+ https://www.wowhead.com/forever/spell=1240723
+--- 1240724 Penance (Rank 3)
++++ 1240724 Penance (Rank 3)
+@@ -1,13 +1,13 @@
+ 1240724 Penance (Rank 3)
+ school    holy
+ defense   magic
+ range     40 yd
+ attrs     not a proc
+ labels    18
+ refs      1240733 Penance
+ 
+-effect 1  279.43 healing to target 77 (at level 60, +0.19 spell power)
+-          E_HEAL base=268 ppl=1.27 sp=0.19 target=[77,0]
++effect 1  547.43 healing to target 77 (at level 60, +0.19 spell power)
++          E_HEAL base=536 ppl=1.27 sp=0.19 target=[77,0]
+ tooltip   Healing for $s1 every $1240733t2 sec. for $1240733d.
+ 
+ https://www.wowhead.com/forever/spell=1240724
+--- 1316991 Penance (Rank 4)
++++ 1316991 Penance (Rank 4)
+@@ -1,13 +1,13 @@
+ 1316991 Penance (Rank 4)
+ school    holy
+ defense   magic
+ range     40 yd
+ attrs     not a proc
+ labels    18
+ refs      1316992 Penance
+ 
+-effect 1  425 healing to target 77 (+0.19 spell power)
+-          E_HEAL base=425 sp=0.19 target=[77,0]
++effect 1  850 healing to target 77 (+0.19 spell power)
++          E_HEAL base=850 sp=0.19 target=[77,0]
+ tooltip   Healing for $s1 every $1316992t2 sec for $1316992d.
+ 
+ https://www.wowhead.com/forever/spell=1316991
+--- 10060 Power Infusion
++++ 10060 Power Infusion
+@@ -1,16 +1,20 @@
+ 10060 Power Infusion
+ school    holy
+ duration  15 s
+ cooldown  180 s
+ cost      20% of base mana
+ range     30 yd
+ labels    18
+ 
+ effect 1  +20% healing done to the friendly target
+           E_APPLY_AURA A_MOD_HEALING_DONE_PERCENT base=20 sp=1 misc=126 target=[21,0]
+ effect 2  +20% holy+fire+nature+frost+shadow+arcane damage done to the friendly target
+           E_APPLY_AURA A_MOD_DAMAGE_PERCENT_DONE base=20 sp=1 misc=126 target=[21,0]
+-tooltip   Infuses the target with power, increasing their spell damage and healing done by $s2% for $d.
++effect 3  +20% healing done
++          E_APPLY_AURA A_MOD_HEALING_DONE_PERCENT base=20 sp=1 misc=126 target=[1,0]
++effect 4  +20% holy+fire+nature+frost+shadow+arcane damage done
++          E_APPLY_AURA A_MOD_DAMAGE_PERCENT_DONE base=20 sp=1 misc=126 target=[1,0]
++tooltip   Infuses the Priest and their target with power, increasing their spell damage and healing done by $s2% for $d.
+ aura      Spell damage and healing done increased by $s2%.
+ 
+ https://www.wowhead.com/forever/spell=10060
+--- 402000 Soul Warding
++++ 402000 Soul Warding
+@@ -1,12 +1,12 @@
+ 402000 Soul Warding
+ school    physical
+ attrs     passive
+ labels    18
+ 
+ effect 1  SPELLMOD_COOLDOWN -4 s on family 6 mask 0x1
+           E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-4000 misc=11 family=6 mask=0x1 target=[1,0]
+-effect 2  SPELLMOD_COST -15% on family 6 mask 0x1
+-          E_APPLY_AURA A_ADD_PCT_MODIFIER base=-15 misc=14 family=6 mask=0x1 target=[1,0]
++effect 2  SPELLMOD_COST -60% on family 6 mask 0x1
++          E_APPLY_AURA A_ADD_PCT_MODIFIER base=-60 misc=14 family=6 mask=0x1 target=[1,0]
+ tooltip   Reduces the cooldown on your Power Word: Shield spell by ${$m1/-1000} sec and reduces its mana cost by $s2%.
+ 
+ https://www.wowhead.com/forever/spell=402000
+# shaman
+--- 16191 Mana Tide (Rank 1)
++++ 16191 Mana Tide (Rank 1)
+@@ -1,12 +1,12 @@
+ 16191 Mana Tide (Rank 1)
+ school    nature
+ defense   magic
+ attrs     passive
+ labels    24
+ 
+-effect 1  party aura: restores 88 mana every 3 s
+-          E_APPLY_AREA_AURA_PARTY A_PERIODIC_ENERGIZE base=88 period=3000ms radius=30 target=[1,0]
++effect 1  party aura: restores 110 mana every 3 s
++          E_APPLY_AREA_AURA_PARTY A_PERIODIC_ENERGIZE base=110 period=3000ms radius=30 target=[1,0]
+ tooltip   $@spelldesc16190
+ aura      Gain $s1 mana every $t1 seconds.
+ 
+ https://www.wowhead.com/forever/spell=16191
+--- 17355 Mana Tide (Rank 2)
++++ 17355 Mana Tide (Rank 2)
+@@ -1,11 +1,11 @@
+ 17355 Mana Tide (Rank 2)
+ school    nature
+ defense   magic
+ attrs     passive
+ labels    24
+ 
+-effect 1  party aura: restores 133 mana every 3 s
+-          E_APPLY_AREA_AURA_PARTY A_PERIODIC_ENERGIZE base=133 period=3000ms radius=30 target=[1,0]
++effect 1  party aura: restores 166 mana every 3 s
++          E_APPLY_AREA_AURA_PARTY A_PERIODIC_ENERGIZE base=166 period=3000ms radius=30 target=[1,0]
+ aura      Gain $s1 mana every $t1 seconds.
+ 
+ https://www.wowhead.com/forever/spell=17355
+--- 17360 Mana Tide (Rank 3)
++++ 17360 Mana Tide (Rank 3)
+@@ -1,11 +1,11 @@
+ 17360 Mana Tide (Rank 3)
+ school    nature
+ defense   magic
+ attrs     passive
+ labels    24
+ 
+-effect 1  party aura: restores 197 mana every 3 s
+-          E_APPLY_AREA_AURA_PARTY A_PERIODIC_ENERGIZE base=197 period=3000ms radius=30 target=[1,0]
++effect 1  party aura: restores 246 mana every 3 s
++          E_APPLY_AREA_AURA_PARTY A_PERIODIC_ENERGIZE base=246 period=3000ms radius=30 target=[1,0]
+ aura      Gain $s1 mana every $t1 seconds.
+ 
+ https://www.wowhead.com/forever/spell=17360
+--- 1325257 Mana Tide (Rank 4)
++++ 1325257 Mana Tide (Rank 4)
+@@ -1,11 +1,11 @@
+ 1325257 Mana Tide (Rank 4)
+ school    nature
+ defense   magic
+ attrs     passive
+ labels    24
+ 
+-effect 1  party aura: restores 290 mana every 3 s
+-          E_APPLY_AREA_AURA_PARTY A_PERIODIC_ENERGIZE base=290 period=3000ms radius=30 target=[1,0]
++effect 1  party aura: restores 363 mana every 3 s
++          E_APPLY_AREA_AURA_PARTY A_PERIODIC_ENERGIZE base=363 period=3000ms radius=30 target=[1,0]
+ aura      Gain $s1 mana every $t1 seconds.
+ 
+ https://www.wowhead.com/forever/spell=1325257
+--- 16178 Purification
++++ 16178 Purification
+@@ -1,12 +1,14 @@
+ 16178 Purification
+ school    physical
+ attrs     passive
+ labels    24
+ 
+ effect 1  SPELLMOD_DAMAGE +10% on family 11 mask 0x1c0,0x0,0x10
+           E_APPLY_AURA A_ADD_PCT_MODIFIER base=10 family=11 mask=0x1c0,0x0,0x10 target=[1,0]
+ effect 2  SPELLMOD_DOT +10% on family 11 mask 0x0,0x0,0x10
+           E_APPLY_AURA A_ADD_PCT_MODIFIER base=10 misc=22 family=11 mask=0x0,0x0,0x10 target=[1,0]
+-tooltip   Increases the effectiveness of your healing spells by $m1%.
++effect 3  SPELLMOD_CASTING_TIME -0.5 s on family 11 mask 0x140
++          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-500 misc=10 family=11 mask=0x140 target=[1,0]
++tooltip   Increases the effectiveness of your healing spells by $m1% and reduces the cast time of Healing Wave and Chain Heal by ${$m3/-1000}.1 sec.
+ 
+ https://www.wowhead.com/forever/spell=16178
+--- 408521 Riptide (Rank 1)
++++ 408521 Riptide (Rank 1)
+@@ -1,25 +1,25 @@
+ 408521 Riptide (Rank 1)
+ school    nature
+ defense   magic
+ duration  15 s
+-cooldown  12 s (category)
++cooldown  8 s (category)
+ gcd       1.5 s
+ cost      150 mana
+ range     40 yd
+ stance exclude Moonkin
+ attrs     periodic can crit
+ labels    24
+ 
+ effect 1  a dummy effect holding 29.6 to the friendly target (at level 60)
+           E_DUMMY base=0 ppl=3.7 variance=0.1 sp=0.214 target=[21,0]
+-effect 2  89 healing every 3 s to the friendly target (5 ticks, +0.1 spell power)
+-          E_APPLY_AURA A_PERIODIC_HEAL base=89 sp=0.1 period=3000ms target=[21,0]
+-effect 3  a dummy aura holding 25 to the friendly target
+-          E_APPLY_AURA A_DUMMY base=25 target=[21,0]
++effect 2  89 healing every 3 s to the friendly target (5 ticks, +0.2 spell power)
++          E_APPLY_AURA A_PERIODIC_HEAL base=89 sp=0.2 period=3000ms target=[21,0]
++effect 3  a dummy aura holding 50 to the friendly target
++          E_APPLY_AURA A_DUMMY base=50 target=[21,0]
+ tooltip   Heals a friendly target for $o2 over $d, and increases the effectiveness of your Chain Heal casts directly on that target by $s3%.
+ aura      Heals $w2 every $t2 sec.
+           Increases the effectiveness of the caster's Chain Heal spells cast directly on this target by $s3%.
+ vars      $damagepower=${7.583798+0.471881*$PL+0.036599*$PL*$PL}
+           $healpower=${29.888200+0.690312*$PL+0.136267*$PL*$PL}
+ 
+ https://www.wowhead.com/forever/spell=408521
+--- 1239242 Riptide (Rank 2)
++++ 1239242 Riptide (Rank 2)
+@@ -1,25 +1,25 @@
+ 1239242 Riptide (Rank 2)
+ school    nature
+ defense   magic
+ duration  15 s
+-cooldown  12 s (category)
++cooldown  8 s (category)
+ gcd       1.5 s
+ cost      180 mana
+ range     40 yd
+ stance exclude Moonkin
+ attrs     periodic can crit
+ labels    24
+ 
+ effect 1  a dummy effect holding 33.6 to the friendly target (at level 60)
+           E_DUMMY base=0 ppl=4.2 variance=0.1 sp=0.214 target=[21,0]
+-effect 2  115 healing every 3 s to the friendly target (5 ticks, +0.1 spell power)
+-          E_APPLY_AURA A_PERIODIC_HEAL base=115 sp=0.1 period=3000ms target=[21,0]
+-effect 3  a dummy aura holding 25 to the friendly target
+-          E_APPLY_AURA A_DUMMY base=25 target=[21,0]
++effect 2  115 healing every 3 s to the friendly target (5 ticks, +0.2 spell power)
++          E_APPLY_AURA A_PERIODIC_HEAL base=115 sp=0.2 period=3000ms target=[21,0]
++effect 3  a dummy aura holding 50 to the friendly target
++          E_APPLY_AURA A_DUMMY base=50 target=[21,0]
+ tooltip   Heals a friendly target for $o2 over $d, and increases the effectiveness of your Chain Heal casts directly on that target by $s3%.
+ aura      Heals $w2 every $t2 sec.
+           Increases the effectiveness of the caster's Chain Heal spells cast directly on this target by $s3%.
+ vars      $damagepower=${7.583798+0.471881*$PL+0.036599*$PL*$PL}
+           $healpower=${29.888200+0.690312*$PL+0.136267*$PL*$PL}
+ 
+ https://www.wowhead.com/forever/spell=1239242
+--- 1239243 Riptide (Rank 3)
++++ 1239243 Riptide (Rank 3)
+@@ -1,25 +1,25 @@
+ 1239243 Riptide (Rank 3)
+ school    nature
+ defense   magic
+ duration  15 s
+-cooldown  12 s (category)
++cooldown  8 s (category)
+ gcd       1.5 s
+ cost      230 mana
+ range     40 yd
+ stance exclude Moonkin
+ attrs     periodic can crit
+ labels    24
+ 
+ effect 1  a dummy effect to the friendly target (at level 60)
+           E_DUMMY base=0 ppl=4.9 variance=0.1 sp=0.214 target=[21,0]
+-effect 2  161 healing every 3 s to the friendly target (5 ticks, at level 60, +0.1 spell power)
+-          E_APPLY_AURA A_PERIODIC_HEAL base=161 ppl=3.7 sp=0.1 period=3000ms target=[21,0]
+-effect 3  a dummy aura holding 25 to the friendly target
+-          E_APPLY_AURA A_DUMMY base=25 target=[21,0]
++effect 2  161 healing every 3 s to the friendly target (5 ticks, at level 60, +0.2 spell power)
++          E_APPLY_AURA A_PERIODIC_HEAL base=161 ppl=3.7 sp=0.2 period=3000ms target=[21,0]
++effect 3  a dummy aura holding 50 to the friendly target
++          E_APPLY_AURA A_DUMMY base=50 target=[21,0]
+ tooltip   Heals a friendly target for $o2 over $d, and increases the effectiveness of your Chain Heal casts directly on that target by $s3%.
+ aura      Heals $w2 every $t2 sec.
+           Increases the effectiveness of the caster's Chain Heal spells cast directly on this target by $s3%.
+ vars      $damagepower=${7.583798+0.471881*$PL+0.036599*$PL*$PL}
+           $healpower=${29.888200+0.690312*$PL+0.136267*$PL*$PL}
+ 
+ https://www.wowhead.com/forever/spell=1239243
+# warrior
+--- 12294 Mortal Strike (Rank 1)
++++ 12294 Mortal Strike (Rank 1)
+@@ -1,20 +1,22 @@
+ 12294 Mortal Strike (Rank 1)
+ school    physical
+ defense   melee
+ duration  10 s
+ cooldown  6 s (category)
+ gcd       1.5 s
+ cost      30 rage
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss
+ labels    25
+ 
+ effect 1  -50% healing taken to the enemy
+           E_APPLY_AURA A_MOD_HEALING_PCT base=-50 misc=127 target=[6,0]
+ effect 2  normalised weapon damage +85 to the enemy
+           E_NORMALIZED_WEAPON_DMG base=85 sp=1 target=[6,0]
+-tooltip   A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
++effect 3  150% weapon damage to the enemy
++          E_WEAPON_PERCENT_DAMAGE base=150 sp=1 target=[6,0]
++tooltip   A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
+ aura      Healing effects reduced by $s1%.
+ 
+ https://www.wowhead.com/forever/spell=12294
+--- 21551 Mortal Strike (Rank 2)
++++ 21551 Mortal Strike (Rank 2)
+@@ -1,20 +1,22 @@
+ 21551 Mortal Strike (Rank 2)
+ school    physical
+ defense   melee
+ duration  10 s
+ cooldown  6 s (category)
+ gcd       1.5 s
+ cost      30 rage
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss
+ labels    25
+ 
+ effect 1  -50% healing taken to the enemy
+           E_APPLY_AURA A_MOD_HEALING_PCT base=-50 misc=127 target=[6,0]
+ effect 2  normalised weapon damage +110 to the enemy
+           E_NORMALIZED_WEAPON_DMG base=110 sp=1 target=[6,0]
+-tooltip   A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
++effect 3  150% weapon damage to the enemy
++          E_WEAPON_PERCENT_DAMAGE base=150 sp=1 target=[6,0]
++tooltip   A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
+ aura      Healing effects reduced by $s1%.
+ 
+ https://www.wowhead.com/forever/spell=21551
+--- 21552 Mortal Strike (Rank 3)
++++ 21552 Mortal Strike (Rank 3)
+@@ -1,20 +1,22 @@
+ 21552 Mortal Strike (Rank 3)
+ school    physical
+ defense   melee
+ duration  10 s
+ cooldown  6 s (category)
+ gcd       1.5 s
+ cost      30 rage
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss
+ labels    25
+ 
+ effect 1  -50% healing taken to the enemy
+           E_APPLY_AURA A_MOD_HEALING_PCT base=-50 misc=127 target=[6,0]
+ effect 2  normalised weapon damage +135 to the enemy
+           E_NORMALIZED_WEAPON_DMG base=135 sp=1 target=[6,0]
+-tooltip   A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
++effect 3  150% weapon damage to the enemy
++          E_WEAPON_PERCENT_DAMAGE base=150 sp=1 target=[6,0]
++tooltip   A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
+ aura      Healing effects reduced by $s1%.
+ 
+ https://www.wowhead.com/forever/spell=21552
+--- 21553 Mortal Strike (Rank 4)
++++ 21553 Mortal Strike (Rank 4)
+@@ -1,20 +1,22 @@
+ 21553 Mortal Strike (Rank 4)
+ school    physical
+ defense   melee
+ duration  10 s
+ cooldown  6 s (category)
+ gcd       1.5 s
+ cost      30 rage
+ range     5 yd
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss
+ labels    25
+ 
+ effect 1  -50% healing taken to the enemy
+           E_APPLY_AURA A_MOD_HEALING_PCT base=-50 misc=127 target=[6,0]
+ effect 2  normalised weapon damage +160 to the enemy
+           E_NORMALIZED_WEAPON_DMG base=160 sp=1 target=[6,0]
+-tooltip   A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
++effect 3  150% weapon damage to the enemy
++          E_WEAPON_PERCENT_DAMAGE base=150 sp=1 target=[6,0]
++tooltip   A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
+ aura      Healing effects reduced by $s1%.
+ 
+ https://www.wowhead.com/forever/spell=21553
+--- 1310222 Spearing Strike
++++ 1310222 Spearing Strike
+@@ -1,21 +1,22 @@
+ 1310222 Spearing Strike
+ school    physical
+ defense   melee
+-cooldown  20 s
++cooldown  15 s
+ gcd       1.5 s
+-cost      15 rage
+ range     5 yd
+ stance    Battle
+ equip     needs a melee weapon in the main hand
+ attrs     refund on miss
+ labels    25
+ 
+ effect 1  normalised weapon damage to the enemy
+           E_NORMALIZED_WEAPON_DMG base=0 sp=1 target=[6,0]
+ effect 2  75% weapon damage to the enemy
+           E_WEAPON_PERCENT_DAMAGE base=75 sp=1 target=[6,0]
+ effect 3  a dummy effect holding 1 to the enemy
+           E_DUMMY base=1 sp=1 target=[6,0]
+-tooltip   A brutal attack that deals $s2% weapon damage. Deals an additional ${$s2*$s3}% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.
++effect 4  restores 15 rage to the caster
++          E_ENERGIZE base=150 sp=1 misc=1 target=[1,0]
++tooltip   A brutal attack that generates ${$s4/10} Rage and deals $s2% weapon damage. Deals an additional ${$s2*$s3}% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted.
+ 
+ https://www.wowhead.com/forever/spell=1310222
