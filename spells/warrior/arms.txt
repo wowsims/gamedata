@@ -1060,7 +1060,9 @@ effect 1  -50% healing taken to the enemy
           E_APPLY_AURA A_MOD_HEALING_PCT base=-50 misc=127 target=[6,0]
 effect 2  normalised weapon damage +85 to the enemy
           E_NORMALIZED_WEAPON_DMG base=85 sp=1 target=[6,0]
-tooltip   A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
+effect 3  150% weapon damage to the enemy
+          E_WEAPON_PERCENT_DAMAGE base=150 sp=1 target=[6,0]
+tooltip   A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
 aura      Healing effects reduced by $s1%.
 
 https://www.wowhead.com/forever/spell=12294
@@ -1081,7 +1083,9 @@ effect 1  -50% healing taken to the enemy
           E_APPLY_AURA A_MOD_HEALING_PCT base=-50 misc=127 target=[6,0]
 effect 2  normalised weapon damage +110 to the enemy
           E_NORMALIZED_WEAPON_DMG base=110 sp=1 target=[6,0]
-tooltip   A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
+effect 3  150% weapon damage to the enemy
+          E_WEAPON_PERCENT_DAMAGE base=150 sp=1 target=[6,0]
+tooltip   A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
 aura      Healing effects reduced by $s1%.
 
 https://www.wowhead.com/forever/spell=21551
@@ -1102,7 +1106,9 @@ effect 1  -50% healing taken to the enemy
           E_APPLY_AURA A_MOD_HEALING_PCT base=-50 misc=127 target=[6,0]
 effect 2  normalised weapon damage +135 to the enemy
           E_NORMALIZED_WEAPON_DMG base=135 sp=1 target=[6,0]
-tooltip   A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
+effect 3  150% weapon damage to the enemy
+          E_WEAPON_PERCENT_DAMAGE base=150 sp=1 target=[6,0]
+tooltip   A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
 aura      Healing effects reduced by $s1%.
 
 https://www.wowhead.com/forever/spell=21552
@@ -1123,7 +1129,9 @@ effect 1  -50% healing taken to the enemy
           E_APPLY_AURA A_MOD_HEALING_PCT base=-50 misc=127 target=[6,0]
 effect 2  normalised weapon damage +160 to the enemy
           E_NORMALIZED_WEAPON_DMG base=160 sp=1 target=[6,0]
-tooltip   A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
+effect 3  150% weapon damage to the enemy
+          E_WEAPON_PERCENT_DAMAGE base=150 sp=1 target=[6,0]
+tooltip   A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
 aura      Healing effects reduced by $s1%.
 
 https://www.wowhead.com/forever/spell=21553
@@ -1535,9 +1543,8 @@ https://www.wowhead.com/forever/spell=1232702
 1310222 Spearing Strike
 school    physical
 defense   melee
-cooldown  20 s
+cooldown  15 s
 gcd       1.5 s
-cost      15 rage
 range     5 yd
 stance    Battle
 equip     needs a melee weapon in the main hand
@@ -1550,7 +1557,9 @@ effect 2  75% weapon damage to the enemy
           E_WEAPON_PERCENT_DAMAGE base=75 sp=1 target=[6,0]
 effect 3  a dummy effect holding 1 to the enemy
           E_DUMMY base=1 sp=1 target=[6,0]
-tooltip   A brutal attack that deals $s2% weapon damage. Deals an additional ${$s2*$s3}% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.
+effect 4  restores 15 rage to the caster
+          E_ENERGIZE base=150 sp=1 misc=1 target=[1,0]
+tooltip   A brutal attack that generates ${$s4/10} Rage and deals $s2% weapon damage. Deals an additional ${$s2*$s3}% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted.
 
 https://www.wowhead.com/forever/spell=1310222
 =======

@@ -1186,8 +1186,8 @@ range     40 yd
 attrs     not a proc
 labels    26
 
-effect 1  369–399 healing to the friendly target (+0.429 spell power)
-          E_HEAL base=384 variance=0.078947365 sp=0.429 target=[21,0]
+effect 1  738–798 healing to the friendly target (+0.429 spell power)
+          E_HEAL base=768 variance=0.078947365 sp=0.429 target=[21,0]
 tooltip   Healed for $s1.
 
 https://www.wowhead.com/forever/spell=25903
@@ -1225,8 +1225,8 @@ range     40 yd
 attrs     not a proc
 labels    26
 
-effect 1  266–286 healing to the friendly target (+0.429 spell power)
-          E_HEAL base=276 variance=0.07586207 sp=0.429 target=[21,0]
+effect 1  531–573 healing to the friendly target (+0.429 spell power)
+          E_HEAL base=552 variance=0.07586207 sp=0.429 target=[21,0]
 tooltip   Healed for $s1.
 
 https://www.wowhead.com/forever/spell=25913
@@ -1238,8 +1238,8 @@ range     40 yd
 attrs     not a proc
 labels    26
 
-effect 1  180–194 healing to the friendly target (+0.429 spell power)
-          E_HEAL base=187 variance=0.0754717 sp=0.429 target=[21,0]
+effect 1  360–388 healing to the friendly target (+0.429 spell power)
+          E_HEAL base=374 variance=0.0754717 sp=0.429 target=[21,0]
 tooltip   Healed for $s1.
 
 https://www.wowhead.com/forever/spell=25914
@@ -1275,8 +1275,8 @@ range     40 yd
 attrs     not a proc
 labels    26
 
-effect 1  132–142 healing to the friendly target (+0.429 spell power)
-          E_HEAL base=137 variance=0.0754717 sp=0.429 target=[21,0]
+effect 1  264–284 healing to the friendly target (+0.429 spell power)
+          E_HEAL base=274 variance=0.0754717 sp=0.429 target=[21,0]
 tooltip   Heals $s1 damage.
 
 https://www.wowhead.com/forever/spell=1311605
@@ -1469,7 +1469,7 @@ refs      437063 Infusion of Light
 
 effect 1  a dummy aura holding -1000
           E_APPLY_AURA A_DUMMY base=-1000 sp=1 target=[1,0]
-tooltip   Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within $437063d by ${$m1/-1000}.1 sec.
+tooltip   Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by ${$m1/-1000}.1 sec for $437063d.
 
 https://www.wowhead.com/forever/spell=426065
 =======
@@ -1490,15 +1490,13 @@ https://www.wowhead.com/forever/spell=426179
 437063 Infusion of Light
 school    physical
 duration  15 s
-charges   1
 attrs     can proc from procs
 labels    26
-proc      hears PROC_FLAG_DEAL_HELPFUL_SPELL; no roll, it fires whenever its condition is met
 
 effect 1  SPELLMOD_CASTING_TIME -1 s on family 10 mask 0x80000000
           E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-1000 sp=1 misc=10 family=10 mask=0x80000000 target=[1,0]
-tooltip   Reduces the cast time of your next Holy Light spell by 1 sec.
-aura      Reduces the cast time of your next Holy Light spell by ${$w/1000}.1 sec.
+tooltip   Reduces the cast time of your Holy Light spell.
+aura      Reduces the cast time of your Holy Light spell by ${$w/1000}.1 sec.
 
 https://www.wowhead.com/forever/spell=437063
 =======
@@ -1990,7 +1988,7 @@ defense   magic
 cast      1.5 s
 cooldown  6 s (category)
 gcd       1.5 s
-cost      730 mana
+cost      585 mana
 range     40 yd
 labels    26
 refs      1310909 Light's Vigil, 1310912 Light's Vigil
@@ -2035,7 +2033,7 @@ defense   magic
 cast      1.5 s
 cooldown  6 s (category)
 gcd       1.5 s
-cost      1000 mana
+cost      800 mana
 range     40 yd
 labels    26
 refs      1311593 Light's Vigil, 1311591 Light's Vigil
@@ -2116,7 +2114,7 @@ defense   magic
 cast      1.5 s
 cooldown  6 s (category)
 gcd       1.5 s
-cost      1340 mana
+cost      1070 mana
 range     40 yd
 labels    26
 refs      1311597 Light's Vigil, 1311596 Light's Vigil
@@ -2206,17 +2204,16 @@ school    holy
 defense   magic
 duration  3600 s
 gcd       1.5 s
-cost      8% of base mana
 range     40 yd
 targets   up to 1
 labels    26
 
 effect 1  a dummy aura holding 600 every 1.5 s to the friendly target (2400 ticks, at level 60)
           E_APPLY_AURA A_PERIODIC_DUMMY base=0 ppl=10 period=1500ms target=[21,0]
-effect 2  a dummy aura holding 175 to the friendly target (at level 60)
-          E_APPLY_AURA A_DUMMY base=0 ppl=2.91667 target=[21,0]
-effect 3  a dummy aura holding 345 to the friendly target (at level 60)
-          E_APPLY_AURA A_DUMMY base=0 ppl=5.75 target=[21,0]
+effect 2  a dummy aura holding 350 to the friendly target (at level 60)
+          E_APPLY_AURA A_DUMMY base=0 ppl=5.83334 target=[21,0]
+effect 3  a dummy aura holding 600 to the friendly target (at level 60)
+          E_APPLY_AURA A_DUMMY base=0 ppl=10 target=[21,0]
 tooltip   Swear an Oath to protect target ally for $d, increasing the healing of your Holy Light on them by up to $s1, your Flash of Light by up to $s2, and your Holy Shock by up to $s3. Only one Oath of Light may be sworn by the Paladin at any one time.
 aura      Receives increased healing from the caster's Holy Light by up to $s1, Flash of Light by up to $s2, and Holy Shock by up to $s3.
 

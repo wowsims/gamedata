@@ -1169,8 +1169,8 @@ attrs     not a proc
 labels    18
 refs      402277 Penance
 
-effect 1  133.83 healing to target 77 (at level 60, +0.19 spell power)
-          E_HEAL base=126 ppl=0.87 sp=0.19 target=[77,0]
+effect 1  259.83 healing to target 77 (at level 60, +0.19 spell power)
+          E_HEAL base=252 ppl=0.87 sp=0.19 target=[77,0]
 tooltip   Healing for $s1 every $402277t2 sec. for $402277d.
 
 https://www.wowhead.com/forever/spell=402289
@@ -1217,8 +1217,8 @@ attrs     not a proc
 labels    18
 refs      1240732 Penance
 
-effect 1  208.82 healing to target 77 (at level 60, +0.19 spell power)
-          E_HEAL base=200 ppl=0.98 sp=0.19 target=[77,0]
+effect 1  408.82 healing to target 77 (at level 60, +0.19 spell power)
+          E_HEAL base=400 ppl=0.98 sp=0.19 target=[77,0]
 tooltip   Healing for $s1 every $1240732t2 sec. for $1240732d.
 
 https://www.wowhead.com/forever/spell=1240723
@@ -1231,8 +1231,8 @@ attrs     not a proc
 labels    18
 refs      1240733 Penance
 
-effect 1  279.43 healing to target 77 (at level 60, +0.19 spell power)
-          E_HEAL base=268 ppl=1.27 sp=0.19 target=[77,0]
+effect 1  547.43 healing to target 77 (at level 60, +0.19 spell power)
+          E_HEAL base=536 ppl=1.27 sp=0.19 target=[77,0]
 tooltip   Healing for $s1 every $1240733t2 sec. for $1240733d.
 
 https://www.wowhead.com/forever/spell=1240724
@@ -1333,8 +1333,8 @@ attrs     not a proc
 labels    18
 refs      1316992 Penance
 
-effect 1  425 healing to target 77 (+0.19 spell power)
-          E_HEAL base=425 sp=0.19 target=[77,0]
+effect 1  850 healing to target 77 (+0.19 spell power)
+          E_HEAL base=850 sp=0.19 target=[77,0]
 tooltip   Healing for $s1 every $1316992t2 sec for $1316992d.
 
 https://www.wowhead.com/forever/spell=1316991
@@ -1412,7 +1412,11 @@ effect 1  +20% healing done to the friendly target
           E_APPLY_AURA A_MOD_HEALING_DONE_PERCENT base=20 sp=1 misc=126 target=[21,0]
 effect 2  +20% holy+fire+nature+frost+shadow+arcane damage done to the friendly target
           E_APPLY_AURA A_MOD_DAMAGE_PERCENT_DONE base=20 sp=1 misc=126 target=[21,0]
-tooltip   Infuses the target with power, increasing their spell damage and healing done by $s2% for $d.
+effect 3  +20% healing done
+          E_APPLY_AURA A_MOD_HEALING_DONE_PERCENT base=20 sp=1 misc=126 target=[1,0]
+effect 4  +20% holy+fire+nature+frost+shadow+arcane damage done
+          E_APPLY_AURA A_MOD_DAMAGE_PERCENT_DONE base=20 sp=1 misc=126 target=[1,0]
+tooltip   Infuses the Priest and their target with power, increasing their spell damage and healing done by $s2% for $d.
 aura      Spell damage and healing done increased by $s2%.
 
 https://www.wowhead.com/forever/spell=10060
@@ -2009,8 +2013,8 @@ labels    18
 
 effect 1  SPELLMOD_COOLDOWN -4 s on family 6 mask 0x1
           E_APPLY_AURA A_ADD_FLAT_MODIFIER base=-4000 misc=11 family=6 mask=0x1 target=[1,0]
-effect 2  SPELLMOD_COST -15% on family 6 mask 0x1
-          E_APPLY_AURA A_ADD_PCT_MODIFIER base=-15 misc=14 family=6 mask=0x1 target=[1,0]
+effect 2  SPELLMOD_COST -60% on family 6 mask 0x1
+          E_APPLY_AURA A_ADD_PCT_MODIFIER base=-60 misc=14 family=6 mask=0x1 target=[1,0]
 tooltip   Reduces the cooldown on your Power Word: Shield spell by ${$m1/-1000} sec and reduces its mana cost by $s2%.
 
 https://www.wowhead.com/forever/spell=402000
