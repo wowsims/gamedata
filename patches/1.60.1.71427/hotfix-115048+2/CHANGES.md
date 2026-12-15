@@ -1,0 +1,347 @@
+# Hotfix: 1.60.1.71427, hotfix pushes 115048, 115095, 115098
+
+- Build: 1.60.1.71427 (`wowf` on Blizzard's CDN)
+- Hotfixes: applied, 6996 pushes (217745 entries)
+- Previous: 1.60.1.71427 with 6994 hotfix pushes (2026-12-15)
+- Exported by wowsims/forever@484de468f824 on 2026-12-15
+
+## Hotfix pushes
+
+- 115048: 2100 entries
+- 115095: 2 entries (was 1)
+- 115098: 1 entries
+
+## Spells
+
+No class spell changed.
+
+## Items
+
+0 added, 0 removed, 318 changed.
+
+- changed 272452 Premier High Warlord's Blade
+- changed 272498 Premier Warlord's Magus Cowl
+- changed 272499 Premier General's Magus Trousers
+- changed 272500 Premier Warlord's Magus Raiment
+- changed 272501 Premier General's Magus Amice
+- changed 272502 Premier Legionnaire's Magus Sash
+- changed 272503 Premier Legionnaire's Magus Cuffs
+- changed 272504 Premier Centurion's Magus Boots
+- changed 272505 Premier Champion's Magus Handguards
+- changed 272506 Premier Warlord's Mortarplate Armor
+- changed 272507 Premier Warlord's Mortarplate Headpiece
+- changed 272508 Premier General's Mortarplate Leggings
+- changed 272509 Premier General's Mortarplate Shoulders
+- changed 272510 Premier Centurion's Mortarplate Boots
+- changed 272511 Premier Legionnaire's Mortarplate Armguards
+- changed 272512 Premier Legionnaire's Mortarplate Girdle
+- changed 272513 Premier Champion's Mortarplate Gauntlets
+- changed 272514 Premier Warlord's Dragonhide Hauberk
+- changed 272515 Premier Warlord's Dragonhide Helmet
+- changed 272516 Premier General's Dragonhide Epaulets
+- changed 272517 Premier General's Dragonhide Leggings
+- changed 272518 Premier Legionnaire's Dragonhide Bracers
+- changed 272519 Premier Centurion's Dragonhide Boots
+- changed 272520 Premier Champion's Dragonhide Gloves
+- changed 272521 Premier Legionnaire's Dragonhide Belt
+- changed 272522 Premier Legionnaire's Shadowhide Girdle
+- changed 272523 Premier Centurion's Shadowhide Treads
+- changed 272524 Premier Legionnaire's Shadowhide Armsplints
+- changed 272525 Premier Champion's Shadowhide Mitts
+- changed 272526 Premier Warlord's Shadowhide Helm
+- changed 272527 Premier General's Shadowhide Spaulders
+- changed 272528 Premier Warlord's Shadowhide Breastplate
+- changed 272529 Premier General's Shadowhide Legguards
+- changed 272530 Premier Warlord's Chain Chestpiece
+- changed 272531 Premier Warlord's Chain Helmet
+- changed 272532 Premier General's Chain Legguards
+- changed 272533 Premier General's Chain Shoulders
+- changed 272534 Premier Centurion's Chain Sabatons
+- changed 272535 Premier Legionnaire's Chain Wristguards
+- changed 272536 Premier Champion's Chain Gloves
+- changed 272537 Premier Legionnaire's Chain Girdle
+- changed 272538 Premier Centurion's Linked Boots
+- changed 272539 Premier Champion's Linked Gauntlets
+- changed 272540 Premier Legionnaire's Linked Waistband
+- changed 272541 Premier Legionnaire's Linked Bracers
+- changed 272542 Premier Warlord's Linked Armor
+- changed 272543 Premier Warlord's Linked Helm
+- changed 272544 Premier General's Linked Leggings
+- changed 272545 Premier General's Linked Spaulders
+- changed 272554 Premier Centurion's Felweave Boots
+- changed 272555 Premier Legionnaire's Felweave Bracers
+- changed 272556 Premier Champion's Felweave Gloves
+- changed 272557 Premier Legionnaire's Felweave Belt
+- changed 272558 Premier General's Felweave Mantle
+- changed 272559 Premier Warlord's Felweave Hood
+- changed 272560 Premier Warlord's Felweave Robe
+- changed 272561 Premier General's Felweave Pants
+- changed 272570 Premier Centurion's Satin Boots
+- changed 272571 Premier Legionnaire's Satin Bracers
+- changed 272572 Premier Champion's Satin Gloves
+- changed 272573 Premier Legionnaire's Satin Cinch
+- changed 272574 Premier General's Satin Mantle
+- changed 272575 Premier Warlord's Satin Cowl
+- changed 272576 Premier Warlord's Satin Robes
+- changed 272577 Premier General's Satin Leggings
+- changed 272591 Premier High Warlord's Shield Wall
+- changed 272592 Premier High Warlord's Cleaver
+- changed 272593 Premier High Warlord's Battle Axe
+- changed 272594 Premier High Warlord's Recurve
+- changed 272595 Premier High Warlord's Crossbow
+- changed 272596 Premier High Warlord's Razor
+- changed 272597 Premier High Warlord's Right Claw
+- changed 272598 Premier High Warlord's Left Claw
+- changed 272599 Premier High Warlord's Street Sweeper
+- changed 272600 Premier High Warlord's Bludgeon
+- changed 272601 Premier High Warlord's Pulverizer
+- changed 272602 Premier High Warlord's Pig Sticker
+- changed 272603 Premier High Warlord's War Staff
+- changed 272604 Premier High Warlord's Greatsword
+- changed 272681 Premier High Warlord's Battle Mace
+- changed 272682 Premier High Warlord's Destroyer
+- changed 272683 Premier High Warlord's Spellblade
+- changed 272684 Premier High Warlord's Quickblade
+- changed 272685 Premier High Warlord's Tome of Destruction
+- changed 272686 Premier High Warlord's Tome of Mending
+- changed 272693 Premier Grand Marshal's Longsword
+- changed 272746 Premier Knight-Champion's Silk Footwraps
+- changed 272747 Premier Knight-Captain's Silk Bracers
+- changed 272748 Premier Knight-Captain's Silk Sash
+- changed 272749 Premier Lieutenant Commander's Silk Gloves
+- changed 272750 Premier Field Marshal's Silk Coronet
+- changed 272751 Premier Marshal's Silk Leggings
+- changed 272752 Premier Field Marshal's Silk Vestments
+- changed 272753 Premier Marshal's Silk Spaulders
+- changed 272754 Premier Knight-Captain's Beasthide Bracers
+- changed 272755 Premier Knight-Champion's Leather Footguards
+- changed 272756 Premier Knight-Captain's Beasthide Waistguard
+- changed 272757 Premier Lieutenant Commander's Beasthide Gauntlets
+- changed 272758 Premier Marshal's Beasthide Spaulders
+- changed 272759 Premier Marshal's Beasthide Legguards
+- changed 272760 Premier Field Marshal's Beasthide Helmet
+- changed 272761 Premier Field Marshal's Beasthide Breastplate
+- changed 272762 Premier Field Marshal's Leather Chestpiece
+- changed 272763 Premier Lieutenant Commander's Leather Handgrips
+- changed 272764 Premier Field Marshal's Leather Mask
+- changed 272765 Premier Marshal's Leather Leggings
+- changed 272766 Premier Marshal's Leather Epaulets
+- changed 272767 Premier Knight-Captain's Leather Cinch
+- changed 272768 Premier Knight-Champion's Beasthide Boots
+- changed 272769 Premier Knight-Captain's Leather Armsplints
+- changed 272770 Premier Knight-Captain's Chainmail Bracers
+- changed 272771 Premier Knight-Champion's Chainmail Boots
+- changed 272772 Premier Lieutenant Commander's Chainmail Grips
+- changed 272773 Premier Knight-Captain's Chainmail Girdle
+- changed 272774 Premier Field Marshal's Chainmail Helm
+- changed 272775 Premier Field Marshal's Chainmail Breastplate
+- changed 272776 Premier Marshal's Chainmail Legguards
+- changed 272777 Premier Marshal's Chainmail Spaulders
+- changed 272778 Premier Knight-Captain's Chevalier Armguards
+- changed 272779 Premier Knight-Captain's Chevalier Belt
+- changed 272780 Premier Lieutenant Commander's Chevalier Gloves
+- changed 272781 Premier Knight-Champion's Chevalier Boots
+- changed 272782 Premier Field Marshal's Chevalier Chestplate
+- changed 272783 Premier Field Marshal's Chevalier Faceguard
+- changed 272784 Premier Marshal's Chevalier Legplates
+- changed 272785 Premier Marshal's Chevalier Pauldrons
+- changed 272786 Premier Field Marshal's Plate Armor
+- changed 272787 Premier Field Marshal's Plate Helm
+- changed 272788 Premier Marshal's Plate Legguards
+- changed 272789 Premier Marshal's Plate Shoulderguards
+- changed 272790 Premier Knight-Captain's Plate Bracers
+- changed 272791 Premier Knight-Captain's Plate Girdle
+- changed 272792 Premier Knight-Champion's Plate Boots
+- changed 272793 Premier Lieutenant Commander's Plate Gauntlets
+- changed 272802 Premier Field Marshal's Dreadweave Coronal
+- changed 272803 Premier Marshal's Dreadweave Leggings
+- changed 272804 Premier Marshal's Dreadweave Shoulders
+- changed 272805 Premier Field Marshal's Dreadweave Robe
+- changed 272806 Premier Knight-Captain's Dreadweave Cuffs
+- changed 272807 Premier Knight-Champion's Dreadweave Boots
+- changed 272808 Premier Lieutenant Commander's Dreadweave Gloves
+- changed 272809 Premier Knight-Captain's Dreadweave Sash
+- changed 272818 Premier Field Marshal's Voidcloth Headdress
+- changed 272819 Premier Marshal's Voidcloth Pants
+- changed 272820 Premier Marshal's Voidcloth Mantle
+- changed 272821 Premier Field Marshal's Voidcloth Vestments
+- changed 272822 Premier Knight-Captain's Voidcloth Bracers
+- changed 272823 Premier Knight-Champion's Voidcloth Sandals
+- changed 272824 Premier Lieutenant Commander's Voidcloth Gloves
+- changed 272825 Premier Knight-Captain's Voidcloth Sash
+- changed 272838 Premier Grand Marshal's Aegis
+- changed 272839 Premier Grand Marshal's Handaxe
+- changed 272840 Premier Grand Marshal's Sunderer
+- changed 272841 Premier Grand Marshal's Bullseye
+- changed 272842 Premier Grand Marshal's Repeater
+- changed 272843 Premier Grand Marshal's Dirk
+- changed 272844 Premier Grand Marshal's Right Hand Blade
+- changed 272845 Premier Grand Marshal's Left Hand Blade
+- changed 272846 Premier Grand Marshal's Hand Cannon
+- changed 272847 Premier Grand Marshal's Punisher
+- changed 272848 Premier Grand Marshal's Battle Hammer
+- changed 272849 Premier Grand Marshal's Glaive
+- changed 272850 Premier Grand Marshal's Stave
+- changed 272851 Premier Grand Marshal's Claymore
+- changed 272856 Premier Grand Marshal's Mageblade
+- changed 272857 Premier Grand Marshal's Warhammer
+- changed 272858 Premier Grand Marshal's Demolisher
+- changed 272859 Premier Grand Marshal's Swiftblade
+- changed 273327 Premier Knight-Captain's Luminous Armguards
+- changed 273328 Premier Knight-Captain's Luminous Belt
+- changed 273329 Premier Lieutenant Commander's Luminous Gloves
+- changed 273330 Premier Knight-Champion's Luminous Boots
+- changed 273331 Premier Field Marshal's Luminous Chestplate
+- changed 273332 Premier Field Marshal's Luminous Faceguard
+- changed 273333 Premier Marshal's Luminous Legplates
+- changed 273334 Premier Marshal's Luminous Pauldrons
+- changed 273336 Premier Centurion's Mail Boots
+- changed 273337 Premier Champion's Mail Gauntlets
+- changed 273338 Premier Legionnaire's Mail Waistband
+- changed 273339 Premier Legionnaire's Mail Bracers
+- changed 273340 Premier Warlord's Mail Armor
+- changed 273341 Premier Warlord's Mail Helm
+- changed 273342 Premier General's Mail Leggings
+- changed 273343 Premier General's Mail Spaulders
+- changed 273344 Premier Centurion's Ringmail Boots
+- changed 273345 Premier Champion's Ringmail Gauntlets
+- changed 273346 Premier Legionnaire's Ringmail Waistband
+- changed 273347 Premier Legionnaire's Ringmail Bracers
+- changed 273348 Premier Warlord's Ringmail Armor
+- changed 273349 Premier Warlord's Ringmail Helm
+- changed 273350 Premier General's Ringmail Leggings
+- changed 273351 Premier General's Ringmail Spaulders
+- changed 273389 Premier Knight-Captain's Lunarhide Bracers
+- changed 273390 Premier Knight-Captain's Lunarhide Waistguard
+- changed 273391 Premier Lieutenant Commander's Lunarhide Gauntlets
+- changed 273392 Premier Marshal's Lunarhide Spaulders
+- changed 273393 Premier Marshal's Lunarhide Legguards
+- changed 273394 Premier Field Marshal's Lunarhide Helmet
+- changed 273395 Premier Field Marshal's Lunarhide Breastplate
+- changed 273396 Premier Knight-Champion's Lunarhide Boots
+- changed 273397 Premier Knight-Captain's Dreamhide Bracers
+- changed 273398 Premier Knight-Captain's Dreamhide Waistguard
+- changed 273399 Premier Lieutenant Commander's Dreamhide Gauntlets
+- changed 273400 Premier Marshal's Dreamhide Spaulders
+- changed 273401 Premier Marshal's Dreamhide Legguards
+- changed 273402 Premier Field Marshal's Dreamhide Helmet
+- changed 273403 Premier Field Marshal's Dreamhide Breastplate
+- changed 273404 Premier Knight-Champion's Dreamhide Boots
+- changed 273405 Premier Warlord's Wyrmhide Hauberk
+- changed 273406 Premier Warlord's Wyrmhide Helmet
+- changed 273407 Premier General's Wyrmhide Epaulets
+- changed 273408 Premier General's Wyrmhide Leggings
+- changed 273409 Premier Legionnaire's Wyrmhide Bracers
+- changed 273410 Premier Centurion's Wyrmhide Boots
+- changed 273411 Premier Champion's Wyrmhide Gloves
+- changed 273412 Premier Legionnaire's Wyrmhide Belt
+- changed 273413 Premier Warlord's Kodohide Hauberk
+- changed 273414 Premier Warlord's Kodohide Helmet
+- changed 273415 Premier General's Kodohide Epaulets
+- changed 273416 Premier General's Kodohide Leggings
+- changed 273417 Premier Legionnaire's Kodohide Bracers
+- changed 273418 Premier Centurion's Kodohide Boots
+- changed 273419 Premier Champion's Kodohide Gloves
+- changed 273420 Premier Legionnaire's Kodohide Belt
+- changed 273421 Premier Field Marshal's Mooncloth Headdress
+- changed 273422 Premier Marshal's Mooncloth Pants
+- changed 273423 Premier Marshal's Mooncloth Mantle
+- changed 273424 Premier Field Marshal's Mooncloth Vestments
+- changed 273425 Premier Knight-Captain's Mooncloth Bracers
+- changed 273426 Premier Knight-Champion's Mooncloth Sandals
+- changed 273427 Premier Lieutenant Commander's Mooncloth Gloves
+- changed 273428 Premier Knight-Captain's Mooncloth Sash
+- changed 273429 Premier Centurion's Silken Boots
+- changed 273430 Premier Legionnaire's Silken Bracers
+- changed 273431 Premier Champion's Silken Gloves
+- changed 273432 Premier Legionnaire's Silken Cinch
+- changed 273433 Premier General's Silken Mantle
+- changed 273434 Premier Warlord's Silken Cowl
+- changed 273435 Premier Warlord's Silken Robes
+- changed 273436 Premier General's Silken Leggings
+- changed 274183 Premier Knight-Champion's Flatmail Boots
+- changed 274184 Premier Lieutenant Commander's Flatmail Gauntlets
+- changed 274185 Premier Knight-Captain's Flatmail Waistband
+- changed 274186 Premier Knight-Captain's Flatmail Bracers
+- changed 274187 Premier Field Marshal's Flatmail Armor
+- changed 274188 Premier Field Marshal's Flatmail Helm
+- changed 274189 Premier Marshal's Flatmail Leggings
+- changed 274190 Premier Marshal's Flatmail Spaulders
+- changed 274198 Premier Knight-Champion's Scalemail Boots
+- changed 274199 Premier Lieutenant Commander's Scalemail Gauntlets
+- changed 274200 Premier Knight-Captain's Scalemail Waistband
+- changed 274201 Premier Knight-Captain's Scalemail Bracers
+- changed 274202 Premier Field Marshal's Scalemail Armor
+- changed 274203 Premier Field Marshal's Scalemail Helm
+- changed 274204 Premier Marshal's Scalemail Leggings
+- changed 274205 Premier Marshal's Scalemail Spaulders
+- changed 274206 Premier Knight-Champion's Linkmail Boots
+- changed 274207 Premier Lieutenant Commander's Linkmail Gauntlets
+- changed 274208 Premier Knight-Captain's Linkmail Waistband
+- changed 274209 Premier Knight-Captain's Linkmail Bracers
+- changed 274210 Premier Field Marshal's Linkmail Armor
+- changed 274211 Premier Field Marshal's Linkmail Helm
+- changed 274212 Premier Marshal's Linkmail Leggings
+- changed 274213 Premier Marshal's Linkmail Spaulders
+- changed 274234 Premier Legionnaire's Scaled Armguards
+- changed 274235 Premier Legionnaire's Scaled Belt
+- changed 274236 Premier Champion's Scaled Gloves
+- changed 274237 Premier Centurion's Scaled Boots
+- changed 274238 Premier Warlord's Scaled Chestplate
+- changed 274239 Premier Warlord's Scaled Faceguard
+- changed 274240 Premier General's Scaled Legplates
+- changed 274241 Premier General's Scaled Pauldrons
+- changed 274248 Premier Legionnaire's Lamellar Armguards
+- changed 274249 Premier Legionnaire's Lamellar Belt
+- changed 274250 Premier Champion's Lamellar Gloves
+- changed 274251 Premier Centurion's Lamellar Boots
+- changed 274252 Premier Warlord's Lamellar Chestplate
+- changed 274253 Premier Warlord's Lamellar Faceguard
+- changed 274254 Premier General's Lamellar Legplates
+- changed 274255 Premier General's Lamellar Pauldrons
+- changed 275229 Premier Emboldened Shoulder Seal
+- changed 275238 Premier Emboldened Chest Seal
+- changed 275239 Premier Emboldened Hands Seal
+- changed 275240 Premier Emboldened Wrist Seal
+- changed 275241 Premier Emboldened Head Seal
+- changed 275242 Premier Emboldened Legs Seal
+- changed 275243 Premier Emboldened Feet Seal
+- changed 275244 Premier Emboldened Belt Seal
+- changed 275981 Warden's Signet of Ferocity
+- changed 275982 Warden's Signet of Brilliance
+- changed 275983 Warden's Signet of Resolve
+- changed 275984 Warden's Signet of Vigilance
+- changed 278157 Premier Grand Marshal's Tome of Restoration
+- changed 278158 Premier Grand Marshal's Tome of Power
+- changed 278468 Premier Grand Marshal's Barricade
+- changed 278469 Premier High Warlord's Barricade
+- changed 280450 Manaflare Robes
+- changed 280455 Manaflare Crown
+- changed 280877 Grimstitch Mask
+- changed 280883 Demonheart Robes
+- changed 280887 Demonheart Skullcap
+- changed 280898 Wildstalker's Helm
+- changed 280904 Helm of Glory
+- changed 280910 Greathelm of Glory
+- changed 280912 Robes of Conviction
+- changed 280918 Halo of Conviction
+- changed 280919 Garb of Conviction
+- changed 280924 Crown of Conviction
+- changed 280930 Justice Crown
+- changed 280936 Justice Headpiece
+- changed 280937 Justice Greathelm
+- changed 280951 Spiritcaller Helmet
+- changed 280957 Spiritcaller Crown
+- changed 280963 Spiritcaller Headdress
+- changed 280977 Grovekeeper Cover
+- changed 280986 Grovekeeper Headdress
+- changed 280992 Grovekeeper Antlers
+- changed 280998 Grovekeeper Cowl
+
+## Tables
+
+No other table changed.
+
+## Files
+
+- [`items-changed.diff`](items-changed.diff)
