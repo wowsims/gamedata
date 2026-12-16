@@ -1,0 +1,172 @@
+# priest
+--- 605 Mind Control (Rank 1)
++++ 605 Mind Control (Rank 1)
+@@ -1,23 +1,23 @@
+ 605 Mind Control (Rank 1)
+ school    shadow
+ defense   magic
+ mechanic  mechanic 1
+ duration  60 s
+ cast      3 s
+ gcd       1.5 s
+ cost      350 mana
+ range     20 yd
+ stance    Shadowform
+ attrs     channeled
+-labels    18
++labels    18, 7691
+ 
+ effect 1  unrecognised shape
+           E_APPLY_AURA A_MOD_POSSESS base=32 ppl=1 radius=100 target=[6,0]
+ effect 2  a dummy aura
+           E_APPLY_AURA A_DUMMY base=0 target=[1,0]
+ effect 3  -25% melee haste to the enemy
+           E_APPLY_AURA A_MOD_MELEE_HASTE_3 base=-25 target=[6,0]
+ tooltip   Controls a humanoid mind up to level $s1, but increases the time between its attacks by $s3%.  Lasts up to $d.
+ aura      Charmed.  Time between attacks increased by $s3%.
+ 
+ https://www.wowhead.com/forever/spell=605
+--- 10911 Mind Control (Rank 2)
++++ 10911 Mind Control (Rank 2)
+@@ -1,23 +1,23 @@
+ 10911 Mind Control (Rank 2)
+ school    shadow
+ defense   magic
+ mechanic  mechanic 1
+ duration  60 s
+ cast      3 s
+ gcd       1.5 s
+ cost      550 mana
+ range     20 yd
+ stance    Shadowform
+ attrs     channeled
+-labels    18
++labels    18, 7691
+ 
+ effect 1  unrecognised shape
+           E_APPLY_AURA A_MOD_POSSESS base=47 ppl=1 radius=100 target=[6,0]
+ effect 2  a dummy aura
+           E_APPLY_AURA A_DUMMY base=0 target=[1,0]
+ effect 3  -25% melee haste to the enemy
+           E_APPLY_AURA A_MOD_MELEE_HASTE_3 base=-25 target=[6,0]
+ tooltip   Controls a humanoid mind up to level $s1, but increases the time between attacks by $s3%.  Lasts up to $d.
+ aura      Charmed.  Time between attacks increased by $s3%.
+ 
+ https://www.wowhead.com/forever/spell=10911
+--- 10912 Mind Control (Rank 3)
++++ 10912 Mind Control (Rank 3)
+@@ -1,23 +1,23 @@
+ 10912 Mind Control (Rank 3)
+ school    shadow
+ defense   magic
+ mechanic  mechanic 1
+ duration  60 s
+ cast      3 s
+ gcd       1.5 s
+ cost      750 mana
+ range     20 yd
+ stance    Shadowform
+ attrs     channeled
+-labels    18
++labels    18, 7691
+ 
+ effect 1  unrecognised shape
+           E_APPLY_AURA A_MOD_POSSESS base=62 ppl=1 radius=100 target=[6,0]
+ effect 2  a dummy aura
+           E_APPLY_AURA A_DUMMY base=0 target=[1,0]
+ effect 3  -25% melee haste to the enemy
+           E_APPLY_AURA A_MOD_MELEE_HASTE_3 base=-25 target=[6,0]
+ tooltip   Controls a humanoid mind up to level $s1, but increases the time between attacks by $s3%.  Lasts up to $d.
+ aura      Charmed.  Increases time between attacks by $s3%.
+ 
+ https://www.wowhead.com/forever/spell=10912
+# shaman
+--- 1299910 Fire Nova
++++ 1299910 Fire Nova
+@@ -1,8 +1,8 @@
+ 1299910 Fire Nova
+ school    fire
+ defense   magic
+ 
+-effect 1  90–100 fire damage to every enemy around the caster (+0.143 spell power)
+-          E_SCHOOL_DAMAGE base=95 variance=0.1097852 sp=0.143 radius=10 target=[22,15]
++effect 1  61–69 fire damage to every enemy around the caster (+0.143 spell power)
++          E_SCHOOL_DAMAGE base=65 variance=0.1097852 sp=0.143 radius=10 target=[22,15]
+ 
+ https://www.wowhead.com/forever/spell=1299910
+# warlock
+--- 1098 Subjugate Demon (Rank 1)
++++ 1098 Subjugate Demon (Rank 1)
+@@ -1,21 +1,21 @@
+ 1098 Subjugate Demon (Rank 1)
+ school    shadow
+ defense   magic
+ mechanic  mechanic 1
+ duration  300 s
+ cast      3 s
+ gcd       1.5 s
+ cost      300 mana
+ range     30 yd
+-labels    19
++labels    19, 7691
+ 
+ effect 1  unrecognised shape
+           E_APPLY_AURA A_MOD_CHARM base=32 ppl=1 target=[6,0]
+ effect 2  -40% melee haste to the enemy
+           E_APPLY_AURA A_MOD_MELEE_HASTE_3 base=-40 target=[6,0]
+ effect 3  -30% cast speed to the enemy
+           E_APPLY_AURA A_MOD_CASTING_SPEED_NOT_STACK base=-30 target=[6,0]
+ tooltip   Subjugates the target demon, up to level $m1, forcing it to do your bidding.  While subjugated, the time between the demon's attacks is increased by $s2% and its casting speed is slowed by $s3%.  Lasts up to $d.  If you repeatedly subjugate the same demon, it will become more difficult to control with each attempt.
+ aura      Enslaved.
+ 
+ https://www.wowhead.com/forever/spell=1098
+--- 11725 Subjugate Demon (Rank 2)
++++ 11725 Subjugate Demon (Rank 2)
+@@ -1,21 +1,21 @@
+ 11725 Subjugate Demon (Rank 2)
+ school    shadow
+ defense   magic
+ mechanic  mechanic 1
+ duration  300 s
+ cast      3 s
+ gcd       1.5 s
+ cost      500 mana
+ range     30 yd
+-labels    19
++labels    19, 7691
+ 
+ effect 1  unrecognised shape
+           E_APPLY_AURA A_MOD_CHARM base=47 ppl=1 target=[6,0]
+ effect 2  -40% melee haste to the enemy
+           E_APPLY_AURA A_MOD_MELEE_HASTE_3 base=-40 target=[6,0]
+ effect 3  -30% cast speed to the enemy
+           E_APPLY_AURA A_MOD_CASTING_SPEED_NOT_STACK base=-30 target=[6,0]
+ tooltip   Subjugates the target demon, up to level $m1, forcing it to do your bidding.  While subjugated, the time between the demon's attacks is increased by $s2% and its casting speed is slowed by $s3%.  Lasts up to $d.  If you repeatedly subjugate the same demon, it will become more difficult to control with each attempt.
+ aura      Enslaved.
+ 
+ https://www.wowhead.com/forever/spell=11725
+--- 11726 Subjugate Demon (Rank 3)
++++ 11726 Subjugate Demon (Rank 3)
+@@ -1,21 +1,21 @@
+ 11726 Subjugate Demon (Rank 3)
+ school    shadow
+ defense   magic
+ mechanic  mechanic 1
+ duration  300 s
+ cast      3 s
+ gcd       1.5 s
+ cost      700 mana
+ range     30 yd
+-labels    19
++labels    19, 7691
+ 
+ effect 1  unrecognised shape
+           E_APPLY_AURA A_MOD_CHARM base=62 ppl=1 target=[6,0]
+ effect 2  -40% melee haste to the enemy
+           E_APPLY_AURA A_MOD_MELEE_HASTE_3 base=-40 target=[6,0]
+ effect 3  -30% cast speed to the enemy
+           E_APPLY_AURA A_MOD_CASTING_SPEED_NOT_STACK base=-30 target=[6,0]
+ tooltip   Subjugates the target demon, up to level $m1, forcing it to do your bidding.  While subjugated, the time between the demon's attacks is increased by $s2% and its casting speed is slowed by $s3%.  Lasts up to $d.  If you repeatedly subjugate the same demon, it will become more difficult to control with each attempt.
+ aura      Enslaved.
+ 
+ https://www.wowhead.com/forever/spell=11726
