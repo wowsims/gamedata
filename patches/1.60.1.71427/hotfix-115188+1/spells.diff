@@ -1,0 +1,60 @@
+# mage
+--- 11222 Arcane Focus
++++ 11222 Arcane Focus
+@@ -1,10 +1,10 @@
+ 11222 Arcane Focus
+ school    arcane
+ attrs     passive
+ labels    17
+ 
+-effect 1  SPELLMOD_RESIST_MISS_CHANCE +2% on family 3 mask 0x20240000,0x8000
+-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=2 misc=16 family=3 mask=0x20240000,0x8000 target=[1,0]
++effect 1  SPELLMOD_RESIST_MISS_CHANCE +2% on family 3 mask 0x20244000,0x8000
++          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=2 misc=16 family=3 mask=0x20244000,0x8000 target=[1,0]
+ tooltip   Improves your chance to hit with Arcane spells by $s1%.
+ 
+ https://www.wowhead.com/forever/spell=11222
+--- 11210 Arcane Subtlety
++++ 11210 Arcane Subtlety
+@@ -1,12 +1,12 @@
+ 11210 Arcane Subtlety
+ school    arcane
+ attrs     passive
+ labels    17
+ 
+-effect 1  SPELLMOD_THREAT -30% on family 3 mask 0x20241800,0x0,0x4,0x80
+-          E_APPLY_AURA A_ADD_PCT_MODIFIER base=-30 misc=2 family=3 mask=0x20241800,0x0,0x4,0x80 target=[1,0]
++effect 1  SPELLMOD_THREAT -30% on family 3 mask 0x20245800,0x8000,0x4,0x80
++          E_APPLY_AURA A_ADD_PCT_MODIFIER base=-30 misc=2 family=3 mask=0x20245800,0x8000,0x4,0x80 target=[1,0]
+ effect 2  unrecognised shape
+           E_APPLY_AURA A_MOD_TARGET_RESISTANCE base=-15 misc=126 target=[1,0]
+ tooltip   Reduces your target's resistance to all your spells by $s2 and reduces the threat caused by your Arcane spells by $s1%.
+ 
+ https://www.wowhead.com/forever/spell=11210
+--- 1259817 Eureka! (Racial)
++++ 1259817 Eureka! (Racial)
+@@ -1,20 +1,20 @@
+ 1259817 Eureka! (Racial)
+ school    nature
+ defense   magic
+ duration  8 s
+ cooldown  120 s
+ attrs     can proc from procs
+ labels    5710
+ 
+-effect 1  SPELLMOD_COST -10% on family 3 mask 0x20c21af7,0x1000
+-          E_APPLY_AURA A_ADD_PCT_MODIFIER base=-10 misc=14 family=3 mask=0x20c21af7,0x1000 target=[1,0]
+-effect 2  SPELLMOD_DAMAGE +10% on family 3 mask 0x20e21af3,0x1000,0x0,0x8
+-          E_APPLY_AURA A_ADD_PCT_MODIFIER base=10 family=3 mask=0x20e21af3,0x1000,0x0,0x8 target=[1,0]
++effect 1  SPELLMOD_COST -10% on family 3 mask 0x20c21af7,0x9000
++          E_APPLY_AURA A_ADD_PCT_MODIFIER base=-10 misc=14 family=3 mask=0x20c21af7,0x9000 target=[1,0]
++effect 2  SPELLMOD_DAMAGE +10% on family 3 mask 0x20e21af3,0x9000,0x0,0x8
++          E_APPLY_AURA A_ADD_PCT_MODIFIER base=10 family=3 mask=0x20e21af3,0x9000,0x0,0x8 target=[1,0]
+ effect 3  SPELLMOD_DOT +10% on every spell of family 3
+           E_APPLY_AURA A_ADD_PCT_MODIFIER base=10 misc=22 target=[1,0]
+ effect 4  a dummy aura holding 1
+           E_APPLY_AURA A_DUMMY base=1 target=[1,0]
+ tooltip   Your damaging abilities have their Mana cost reduced by $s1% and deal $s2% more damage for $d.
+ aura      Damaging abilities cost $w1% less Mana and deal $w2% more damage.
+ 
+ https://www.wowhead.com/forever/spell=1259817

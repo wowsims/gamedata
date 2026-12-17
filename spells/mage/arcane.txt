@@ -431,8 +431,8 @@ school    arcane
 attrs     passive
 labels    17
 
-effect 1  SPELLMOD_RESIST_MISS_CHANCE +2% on family 3 mask 0x20240000,0x8000
-          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=2 misc=16 family=3 mask=0x20240000,0x8000 target=[1,0]
+effect 1  SPELLMOD_RESIST_MISS_CHANCE +2% on family 3 mask 0x20244000,0x8000
+          E_APPLY_AURA A_ADD_FLAT_MODIFIER base=2 misc=16 family=3 mask=0x20244000,0x8000 target=[1,0]
 tooltip   Improves your chance to hit with Arcane spells by $s1%.
 
 https://www.wowhead.com/forever/spell=11222
@@ -990,8 +990,8 @@ school    arcane
 attrs     passive
 labels    17
 
-effect 1  SPELLMOD_THREAT -30% on family 3 mask 0x20241800,0x0,0x4,0x80
-          E_APPLY_AURA A_ADD_PCT_MODIFIER base=-30 misc=2 family=3 mask=0x20241800,0x0,0x4,0x80 target=[1,0]
+effect 1  SPELLMOD_THREAT -30% on family 3 mask 0x20245800,0x8000,0x4,0x80
+          E_APPLY_AURA A_ADD_PCT_MODIFIER base=-30 misc=2 family=3 mask=0x20245800,0x8000,0x4,0x80 target=[1,0]
 effect 2  unrecognised shape
           E_APPLY_AURA A_MOD_TARGET_RESISTANCE base=-15 misc=126 target=[1,0]
 tooltip   Reduces your target's resistance to all your spells by $s2 and reduces the threat caused by your Arcane spells by $s1%.
