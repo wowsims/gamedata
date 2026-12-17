@@ -1064,10 +1064,10 @@ cooldown  120 s
 attrs     can proc from procs
 labels    5710
 
-effect 1  SPELLMOD_COST -10% on family 3 mask 0x20c21af7,0x1000
-          E_APPLY_AURA A_ADD_PCT_MODIFIER base=-10 misc=14 family=3 mask=0x20c21af7,0x1000 target=[1,0]
-effect 2  SPELLMOD_DAMAGE +10% on family 3 mask 0x20e21af3,0x1000,0x0,0x8
-          E_APPLY_AURA A_ADD_PCT_MODIFIER base=10 family=3 mask=0x20e21af3,0x1000,0x0,0x8 target=[1,0]
+effect 1  SPELLMOD_COST -10% on family 3 mask 0x20c21af7,0x9000
+          E_APPLY_AURA A_ADD_PCT_MODIFIER base=-10 misc=14 family=3 mask=0x20c21af7,0x9000 target=[1,0]
+effect 2  SPELLMOD_DAMAGE +10% on family 3 mask 0x20e21af3,0x9000,0x0,0x8
+          E_APPLY_AURA A_ADD_PCT_MODIFIER base=10 family=3 mask=0x20e21af3,0x9000,0x0,0x8 target=[1,0]
 effect 3  SPELLMOD_DOT +10% on every spell of family 3
           E_APPLY_AURA A_ADD_PCT_MODIFIER base=10 misc=22 target=[1,0]
 effect 4  a dummy aura holding 1
