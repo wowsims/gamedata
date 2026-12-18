@@ -1,0 +1,89 @@
+# druid
+--- 1301075 1.60.0 - Item - Tier 1 - Druid - Feral 4P Bonus - AP vs. Demons
++++ 1301075 1.60.0 - Item - Tier 1 - Druid - Feral 4P Bonus - AP vs. Demons
+@@ -1,9 +1,11 @@
+ 1301075 1.60.0 - Item - Tier 1 - Druid - Feral 4P Bonus - AP vs. Demons
+ school    physical
+ attrs     passive
+ 
+ effect 1  unrecognised shape
+           E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=36 misc=4 target=[1,0]
++effect 2  unrecognised shape
++          E_APPLY_AURA A_MOD_RANGED_ATTACK_POWER_VERSUS base=36 misc=4 target=[1,0]
+ tooltip   Increases Attack Power against Demons by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1301075
+--- 1301084 1.60.0 - Item - Tier 1 - Paladin - Retribution 4P Bonus - AP vs. Undead
++++ 1301084 1.60.0 - Item - Tier 1 - Paladin - Retribution 4P Bonus - AP vs. Undead
+@@ -1,9 +1,11 @@
+ 1301084 1.60.0 - Item - Tier 1 - Paladin - Retribution 4P Bonus - AP vs. Undead
+ school    physical
+ attrs     passive
+ 
+ effect 1  unrecognised shape
+           E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=36 misc=32 target=[1,0]
++effect 2  unrecognised shape
++          E_APPLY_AURA A_MOD_RANGED_ATTACK_POWER_VERSUS base=36 misc=32 target=[1,0]
+ tooltip   Increases Attack Power against Undead by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1301084
+# hunter
+--- 1301078 1.60.0 - Item - Tier 1 - Hunter 4P Bonus - AP vs. Beasts
++++ 1301078 1.60.0 - Item - Tier 1 - Hunter 4P Bonus - AP vs. Beasts
+@@ -1,9 +1,11 @@
+ 1301078 1.60.0 - Item - Tier 1 - Hunter 4P Bonus - AP vs. Beasts
+ school    physical
+ attrs     passive
+ 
+ effect 1  unrecognised shape
+           E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=36 misc=1 target=[1,0]
++effect 2  unrecognised shape
++          E_APPLY_AURA A_MOD_RANGED_ATTACK_POWER_VERSUS base=36 misc=1 target=[1,0]
+ tooltip   Increases Attack Power against Beasts by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1301078
+# rogue
+--- 1301088 1.60.0 - Item - Tier 1 - Rogue 4P Bonus - AP vs. Humanoids
++++ 1301088 1.60.0 - Item - Tier 1 - Rogue 4P Bonus - AP vs. Humanoids
+@@ -1,9 +1,11 @@
+ 1301088 1.60.0 - Item - Tier 1 - Rogue 4P Bonus - AP vs. Humanoids
+ school    physical
+ attrs     passive
+ 
+ effect 1  unrecognised shape
+           E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=36 misc=64 target=[1,0]
++effect 2  unrecognised shape
++          E_APPLY_AURA A_MOD_RANGED_ATTACK_POWER_VERSUS base=36 misc=64 target=[1,0]
+ tooltip   Increases Attack Power against Humanoids by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1301088
+# shaman
+--- 1301090 1.60.0 - Item - Tier 1 - Shaman - Enhancement 4P Bonus - AP vs. Elementals
++++ 1301090 1.60.0 - Item - Tier 1 - Shaman - Enhancement 4P Bonus - AP vs. Elementals
+@@ -1,9 +1,11 @@
+ 1301090 1.60.0 - Item - Tier 1 - Shaman - Enhancement 4P Bonus - AP vs. Elementals
+ school    physical
+ attrs     passive
+ 
+ effect 1  unrecognised shape
+           E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=36 misc=8 target=[1,0]
++effect 2  unrecognised shape
++          E_APPLY_AURA A_MOD_RANGED_ATTACK_POWER_VERSUS base=36 misc=8 target=[1,0]
+ tooltip   Increases Attack Power against Elementals by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1301090
+# warrior
+--- 1301095 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 4P Bonus - AP vs. Humanoids
++++ 1301095 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 4P Bonus - AP vs. Humanoids
+@@ -1,9 +1,11 @@
+ 1301095 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 4P Bonus - AP vs. Humanoids
+ school    physical
+ attrs     passive
+ 
+ effect 1  unrecognised shape
+           E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=36 misc=64 target=[1,0]
++effect 2  unrecognised shape
++          E_APPLY_AURA A_MOD_RANGED_ATTACK_POWER_VERSUS base=36 misc=64 target=[1,0]
+ tooltip   Increases Attack Power against Humanoids by $s1.
+ 
+ https://www.wowhead.com/forever/spell=1301095
