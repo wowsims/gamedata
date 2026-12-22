@@ -6,6 +6,10 @@ Stats and weapon damage are worked out the way the client does, from the tables 
 carries (RandPropPoints, ItemDamage*), so a hotfix to a budget or a damage table shows on every
 item it moves.
 
+Each spell an item casts, applies as an enchant (an oil, a sharpening stone) or triggers from there
+adds "casts" lines with its values, so a hotfix to the spell alone shows on the item. The class spell
+cards hold only class spells, which leaves out most consumables and item procs.
+
     export_items.py <wowsims.db> <out.txt>
 """
 import math
@@ -44,6 +48,26 @@ BONDING = {1: "binds when picked up", 2: "binds when equipped", 3: "binds when u
 
 CLASSES = ["warrior", "paladin", "hunter", "rogue", "priest", "death knight", "shaman", "mage",
            "warlock", "monk", "druid"]
+
+LEARN_TRIGGER, LEARN_EFFECT, LEARNING = 6, 36, 402265
+ENCHANT_ITEM = {53, 54}
+# SpellItemEnchantment effects whose argument is a spell: a proc on hit, an equip spell, a use spell.
+ENCHANT_SPELL = {1, 3, 7}
+
+SPELL_EFFECT = {
+    2: "damage", 3: "dummy", 8: "mana drain", 9: "health leech", 10: "heal", 24: "create item", 28: "summon",
+    30: "energize", 38: "dispel", 53: "enchant", 54: "weapon enchant", 58: "weapon damage", 64: "trigger",
+}
+SPELL_AURA = {
+    3: "periodic damage", 4: "dummy aura", 8: "periodic heal", 13: "damage done", 14: "damage taken",
+    15: "damage shield", 20: "percent health regen", 22: "resistance", 23: "periodic trigger",
+    24: "periodic energize", 29: "stat", 34: "health", 35: "mana", 42: "proc", 53: "periodic leech",
+    69: "absorb", 79: "damage done %", 84: "health regen", 85: "mana regen", 99: "attack power",
+    124: "ranged attack power", 135: "healing done", 137: "stat %", 138: "melee haste", 189: "rating",
+    227: "periodic trigger",
+}
+# Whose spell power share shows at 0 too, so a hotfix that removes it reads "sp 0.56 → 0".
+SCALING = {"damage", "health leech", "heal", "periodic damage", "periodic heal", "periodic leech"}
 
 WEAPON, ARMOR = 2, 4
 CASTER_WEAPON = 0x200
@@ -87,6 +111,77 @@ def num(v):
     return str(int(v)) if float(v).is_integer() else f"{v:.2f}".rstrip("0").rstrip(".")
 
 
+def float32(v):
+    """A float32 column's value without the digits it does not hold."""
+    return format(v, ".6g")
+
+
+class Spells:
+    """The values of the spells items cast, read from the spell tables."""
+
+    def __init__(self, db, names):
+        self.names = names
+        self.effects, self.values = {}, {}
+        for r in db.execute("""SELECT SpellID, EffectIndex, Effect, EffectAura, EffectBasePointsF, EffectRealPointsPerLevel, Variance,
+                                      EffectBonusCoefficient, BonusCoefficientFromAP, EffectAuraPeriod, EffectTriggerSpell, EffectMiscValue
+                               FROM SpellEffect WHERE DifficultyID = 0 ORDER BY SpellID, EffectIndex, ID"""):
+            self.effects.setdefault(r["SpellID"], []).append(r)
+        for sql in (
+            """SELECT m.SpellID, 'duration' AS name, d.Duration / 1000.0 AS value FROM SpellMisc m
+               JOIN SpellDuration d ON d.ID = m.DurationIndex WHERE m.DifficultyID = 0 AND d.Duration > 0""",
+            "SELECT SpellID, 'cooldown', RecoveryTime / 1000.0 FROM SpellCooldowns WHERE DifficultyID = 0 AND RecoveryTime > 0",
+            "SELECT SpellID, 'shared-cooldown', CategoryRecoveryTime / 1000.0 FROM SpellCooldowns WHERE DifficultyID = 0 AND CategoryRecoveryTime > 0",
+            # 101 is a spell that states no chance.
+            "SELECT SpellID, 'proc-chance', ProcChance FROM SpellAuraOptions WHERE DifficultyID = 0 AND ProcChance BETWEEN 1 AND 100",
+            """SELECT o.SpellID, 'ppm', p.BaseProcRate FROM SpellAuraOptions o
+               JOIN SpellProcsPerMinute p ON p.ID = o.SpellProcsPerMinuteID WHERE o.DifficultyID = 0""",
+            "SELECT SpellID, 'icd', ProcCategoryRecovery / 1000.0 FROM SpellAuraOptions WHERE DifficultyID = 0 AND ProcCategoryRecovery > 0",
+            "SELECT SpellID, 'charges', ProcCharges FROM SpellAuraOptions WHERE DifficultyID = 0 AND ProcCharges > 0",
+            "SELECT SpellID, 'stacks', CumulativeAura FROM SpellAuraOptions WHERE DifficultyID = 0 AND CumulativeAura > 0",
+        ):
+            for spell, name, value in db.execute(sql):
+                self.values.setdefault(spell, []).append(f"{name}={float32(value)}")
+        self.enchants = {}
+        for r in db.execute("SELECT ID, Effect, EffectArg FROM SpellItemEnchantment"):
+            self.enchants[r["ID"]] = [int(arg) for effect, arg in zip(arr(r["Effect"]), arr(r["EffectArg"])) if effect in ENCHANT_SPELL and arg]
+
+    def casts(self, spell_ids):
+        """The "casts" lines of the spells and of every spell they lead to, each spell once."""
+        lines, queue, seen = [], list(spell_ids), set()
+        while queue:
+            id = queue.pop(0)
+            if id in seen or id == LEARNING:
+                continue
+            seen.add(id)
+            name = self.names.get(id, "?")
+            if id in self.values:
+                lines.append(f"casts {id} {name}: {' '.join(self.values[id])}")
+            for r in self.effects.get(id, []):
+                if r["Effect"] == LEARN_EFFECT:
+                    continue
+                misc = int(arr(r["EffectMiscValue"])[0])
+                if r["Effect"] in ENCHANT_ITEM:
+                    queue += self.enchants.get(misc, [])
+                if r["EffectTriggerSpell"]:
+                    queue.append(r["EffectTriggerSpell"])
+                aura = r["EffectAura"]
+                kind = SPELL_AURA.get(aura, f"aura {aura}") if aura else SPELL_EFFECT.get(r["Effect"], f"effect {r['Effect']}")
+                parts = [f"base={float32(r['EffectBasePointsF'])}"]
+                parts += [f"{key}={float32(r[column])}" for key, column in (("per-level", "EffectRealPointsPerLevel"), ("variance", "Variance")) if r[column]]
+                if r["EffectBonusCoefficient"] or kind in SCALING:
+                    parts.append(f"sp={float32(r['EffectBonusCoefficient'])}")
+                if r["BonusCoefficientFromAP"]:
+                    parts.append(f"ap={float32(r['BonusCoefficientFromAP'])}")
+                if r["EffectTriggerSpell"]:
+                    parts.append(f"trigger={r['EffectTriggerSpell']}")
+                if r["EffectAuraPeriod"]:
+                    parts.append(f"period={num(r['EffectAuraPeriod'] / 1000)}")
+                if misc:
+                    parts.append(f"misc={misc}")
+                lines.append(f"casts {id} effect {r['EffectIndex'] + 1} {name} {kind}: {' '.join(parts)}")
+        return lines
+
+
 def main(db_path, out_path):
     db = sqlite3.connect(db_path)
     db.row_factory = sqlite3.Row
@@ -106,6 +201,8 @@ def main(db_path, out_path):
     sets = {r["ID"]: r["Name_lang"] for r in db.execute("SELECT ID, Name_lang FROM ItemSet")}
     spell_names = {r["ID"]: r["Name_lang"] for r in db.execute("SELECT ID, Name_lang FROM SpellName")}
     name_descs = {r["ID"]: r["Description_lang"] for r in db.execute("SELECT ID, Description_lang FROM ItemNameDescription")}
+
+    spells = Spells(db, spell_names)
 
     effects = {}
     for r in db.execute("""SELECT x.ItemID, e.TriggerType, e.SpellID, e.Charges, e.CoolDownMSec, e.CategoryCoolDownMSec
@@ -187,6 +284,7 @@ def main(db_path, out_path):
             if extra:
                 text += f" ({', '.join(extra)})"
             lines.append(f"{'effect':<9} {text}")
+        lines += spells.casts(e["SpellID"] for e in effects.get(r["ID"], []) if e["TriggerType"] != LEARN_TRIGGER)
 
         if r["ItemSet"] in sets:
             lines.append(f"{'set':<9} {sets[r['ItemSet']]}")
