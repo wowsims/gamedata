@@ -2989,8 +2989,8 @@ duration  12 s
 range     5 yd
 stack     up to 3
 
-effect 1  15 nature damage every 3 s to the enemy (4 ticks, +0.25 spell power)
-          E_APPLY_AURA A_PERIODIC_DAMAGE base=15 sp=0.25 period=3000ms target=[6,0]
+effect 1  15 nature damage every 3 s to the enemy (4 ticks)
+          E_APPLY_AURA A_PERIODIC_DAMAGE base=15 period=3000ms target=[6,0]
 aura      Target takes $s1 nature damage every $t1 seconds.
 
 https://www.wowhead.com/forever/spell=14795

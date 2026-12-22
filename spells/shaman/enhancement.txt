@@ -835,8 +835,8 @@ range     30 yd
 attrs     cannot crit
 labels    24
 
-effect 1  50 nature damage to the enemy (+0.267 spell power)
-          E_SCHOOL_DAMAGE base=50 sp=0.267 target=[6,0]
+effect 1  50 nature damage to the enemy
+          E_SCHOOL_DAMAGE base=50 target=[6,0]
 tooltip   Casts a bolt of lightning at the target for $s1 Nature damage.
 
 https://www.wowhead.com/forever/spell=27635

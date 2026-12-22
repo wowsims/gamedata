@@ -1,0 +1,1256 @@
+# mage
+--- 1337226 Arcane Blast
++++ 1337226 Arcane Blast
+@@ -0,0 +1,14 @@
++1337226 Arcane Blast
++school    arcane
++duration  18 s
++stack     up to 4
++attrs     suppresses weapon procs
++labels    17
++refs      400573 Arcane Blast
++
++effect 1  a dummy aura
++          E_APPLY_AURA A_DUMMY base=0 target=[1,0]
++tooltip   Blasts the target with energy, dealing Arcane damage. Each time you cast Arcane Blast, you gain $s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d.
++aura      Spell damage increased by $400573w1% of Intellect and mana cost of Arcane Blast increased by $400573w2%.
++
++https://www.wowhead.com/forever/spell=1337226
+--- 1337177 Fireball (Rank 1)
++++ 1337177 Fireball (Rank 1)
+@@ -0,0 +1,18 @@
++1337177 Fireball (Rank 1)
++school    fire
++defense   magic
++duration  4 s
++cast      1.5 s
++gcd       1.5 s
++range     35 yd
++attrs     periodic can crit
++labels    17
++
++effect 1  14–23 fire damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=18 ppl=0.2 variance=0.44444445 target=[6,0]
++effect 2  1 fire damage every 2 s to the enemy (2 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=1 period=2000ms target=[6,0]
++tooltip   Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
++aura      $s2 Fire damage every $t2 seconds.
++
++https://www.wowhead.com/forever/spell=1337177
+--- 400574 Arcane Blast (Rank 1)
++++ 400574 Arcane Blast (Rank 1)
+@@ -1,15 +1,15 @@
+ 400574 Arcane Blast (Rank 1)
+ school    arcane
+ defense   magic
+ cast      1.5 s
+ gcd       1.5 s
+ cost      15% of base mana
+ range     30 yd
+ labels    17
+ refs      400573 Arcane Blast
+ 
+-effect 1  34–38 arcane damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=32 ppl=0.5 variance=0.15102041 sp=0.429 target=[6,0]
++effect 1  37–44 arcane damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=36 ppl=0.6 variance=0.15102041 sp=0.429 target=[6,0]
+ tooltip   Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
+ 
+ https://www.wowhead.com/forever/spell=400574
+--- 1239696 Arcane Blast (Rank 2)
++++ 1239696 Arcane Blast (Rank 2)
+@@ -1,15 +1,15 @@
+ 1239696 Arcane Blast (Rank 2)
+ school    arcane
+ defense   magic
+ cast      1.5 s
+ gcd       1.5 s
+ cost      15% of base mana
+ range     30 yd
+ labels    17
+ refs      400573 Arcane Blast
+ 
+-effect 1  78–91 arcane damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=78 ppl=0.8 variance=0.15102041 sp=0.429 target=[6,0]
++effect 1  89–104 arcane damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=89 ppl=0.9 variance=0.15102041 sp=0.429 target=[6,0]
+ tooltip   Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
+ 
+ https://www.wowhead.com/forever/spell=1239696
+--- 1239697 Arcane Blast (Rank 3)
++++ 1239697 Arcane Blast (Rank 3)
+@@ -1,15 +1,15 @@
+ 1239697 Arcane Blast (Rank 3)
+ school    arcane
+ defense   magic
+ cast      1.5 s
+ gcd       1.5 s
+ cost      15% of base mana
+ range     30 yd
+ labels    17
+ refs      400573 Arcane Blast
+ 
+-effect 1  101–117 arcane damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=101 ppl=1 variance=0.15102041 sp=0.429 target=[6,0]
++effect 1  114–133 arcane damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=115 ppl=1.1 variance=0.15102041 sp=0.429 target=[6,0]
+ tooltip   Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
+ 
+ https://www.wowhead.com/forever/spell=1239697
+--- 1239699 Arcane Blast (Rank 4)
++++ 1239699 Arcane Blast (Rank 4)
+@@ -1,15 +1,15 @@
+ 1239699 Arcane Blast (Rank 4)
+ school    arcane
+ defense   magic
+ cast      1.5 s
+ gcd       1.5 s
+ cost      15% of base mana
+ range     30 yd
+ labels    17
+ refs      400573 Arcane Blast
+ 
+-effect 1  165–192 arcane damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=168 ppl=1.3 variance=0.15102041 sp=0.429 target=[6,0]
++effect 1  190–218 arcane damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=192 ppl=1.5 variance=0.15102041 sp=0.429 target=[6,0]
+ tooltip   Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
+ 
+ https://www.wowhead.com/forever/spell=1239699
+--- 1239700 Arcane Blast (Rank 5)
++++ 1239700 Arcane Blast (Rank 5)
+@@ -1,15 +1,15 @@
+ 1239700 Arcane Blast (Rank 5)
+ school    arcane
+ defense   magic
+ cast      1.5 s
+ gcd       1.5 s
+ cost      15% of base mana
+ range     30 yd
+ labels    17
+ refs      400573 Arcane Blast
+ 
+-effect 1  218–254 arcane damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=236 ppl=1.6 variance=0.15102041 sp=0.429 target=[6,0]
++effect 1  249–289 arcane damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=269 ppl=1.8 variance=0.15102041 sp=0.429 target=[6,0]
+ tooltip   Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
+ 
+ https://www.wowhead.com/forever/spell=1239700
+--- 7268 Arcane Missile (Rank 1)
++++ 7268 Arcane Missile (Rank 1)
+@@ -1,12 +1,12 @@
+ 7268 Arcane Missile (Rank 1)
+ school    arcane
+ defense   magic
+ range     30 yd
+ attrs     not a proc
+ labels    17
+ 
+-effect 1  24.8 arcane damage to the enemy (at level 60, +0.286 spell power)
+-          E_SCHOOL_DAMAGE base=24 ppl=0.2 sp=0.286 target=[6,0]
++effect 1  27.8 arcane damage to the enemy (at level 60, +0.286 spell power)
++          E_SCHOOL_DAMAGE base=27 ppl=0.2 sp=0.286 target=[6,0]
+ tooltip   Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
+ 
+ https://www.wowhead.com/forever/spell=7268
+--- 7269 Arcane Missiles (Rank 2)
++++ 7269 Arcane Missiles (Rank 2)
+@@ -1,12 +1,12 @@
+ 7269 Arcane Missiles (Rank 2)
+ school    arcane
+ defense   magic
+ range     30 yd
+ attrs     not a proc
+ labels    17
+ 
+-effect 1  35.2 arcane damage to the enemy (at level 60, +0.286 spell power)
+-          E_SCHOOL_DAMAGE base=34 ppl=0.3 sp=0.286 target=[6,0]
++effect 1  39.2 arcane damage to the enemy (at level 60, +0.286 spell power)
++          E_SCHOOL_DAMAGE base=38 ppl=0.3 sp=0.286 target=[6,0]
+ tooltip   Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
+ 
+ https://www.wowhead.com/forever/spell=7269
+--- 7270 Arcane Missiles (Rank 3)
++++ 7270 Arcane Missiles (Rank 3)
+@@ -1,12 +1,12 @@
+ 7270 Arcane Missiles (Rank 3)
+ school    arcane
+ defense   magic
+ range     30 yd
+ attrs     not a proc
+ labels    17
+ 
+-effect 1  48.6 arcane damage to the enemy (at level 60, +0.286 spell power)
+-          E_SCHOOL_DAMAGE base=47 ppl=0.4 sp=0.286 target=[6,0]
++effect 1  55 arcane damage to the enemy (at level 60, +0.286 spell power)
++          E_SCHOOL_DAMAGE base=53 ppl=0.5 sp=0.286 target=[6,0]
+ tooltip   Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
+ 
+ https://www.wowhead.com/forever/spell=7270
+--- 8418 Arcane Missiles (Rank 5)
++++ 8418 Arcane Missiles (Rank 5)
+@@ -1,12 +1,12 @@
+ 8418 Arcane Missiles (Rank 5)
+ school    arcane
+ defense   magic
+ range     30 yd
+ attrs     not a proc
+ labels    17
+ 
+-effect 1  97.8 arcane damage to the enemy (at level 60, +0.286 spell power)
+-          E_SCHOOL_DAMAGE base=95 ppl=0.7 sp=0.286 target=[6,0]
++effect 1  110.2 arcane damage to the enemy (at level 60, +0.286 spell power)
++          E_SCHOOL_DAMAGE base=107 ppl=0.8 sp=0.286 target=[6,0]
+ tooltip   Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
+ 
+ https://www.wowhead.com/forever/spell=8418
+--- 8419 Arcane Missiles (Rank 4)
++++ 8419 Arcane Missiles (Rank 4)
+@@ -1,12 +1,12 @@
+ 8419 Arcane Missiles (Rank 4)
+ school    arcane
+ defense   magic
+ range     30 yd
+ attrs     not a proc
+ labels    17
+ 
+-effect 1  68.4 arcane damage to the enemy (at level 60, +0.286 spell power)
+-          E_SCHOOL_DAMAGE base=66 ppl=0.6 sp=0.286 target=[6,0]
++effect 1  77.8 arcane damage to the enemy (at level 60, +0.286 spell power)
++          E_SCHOOL_DAMAGE base=75 ppl=0.7 sp=0.286 target=[6,0]
+ tooltip   Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
+ 
+ https://www.wowhead.com/forever/spell=8419
+--- 10273 Arcane Missiles (Rank 6)
++++ 10273 Arcane Missiles (Rank 6)
+@@ -1,12 +1,12 @@
+ 10273 Arcane Missiles (Rank 6)
+ school    arcane
+ defense   magic
+ range     30 yd
+ attrs     not a proc
+ labels    17
+ 
+-effect 1  133.2 arcane damage to the enemy (at level 60, +0.286 spell power)
+-          E_SCHOOL_DAMAGE base=130 ppl=0.8 sp=0.286 target=[6,0]
++effect 1  150.6 arcane damage to the enemy (at level 60, +0.286 spell power)
++          E_SCHOOL_DAMAGE base=147 ppl=0.9 sp=0.286 target=[6,0]
+ tooltip   Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
+ 
+ https://www.wowhead.com/forever/spell=10273
+--- 10274 Arcane Missiles (Rank 7)
++++ 10274 Arcane Missiles (Rank 7)
+@@ -1,12 +1,12 @@
+ 10274 Arcane Missiles (Rank 7)
+ school    arcane
+ defense   magic
+ range     30 yd
+ attrs     not a proc
+ labels    17
+ 
+-effect 1  174.6 arcane damage to the enemy (at level 60, +0.286 spell power)
+-          E_SCHOOL_DAMAGE base=171 ppl=0.9 sp=0.286 target=[6,0]
++effect 1  197 arcane damage to the enemy (at level 60, +0.286 spell power)
++          E_SCHOOL_DAMAGE base=193 ppl=1 sp=0.286 target=[6,0]
+ tooltip   Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
+ 
+ https://www.wowhead.com/forever/spell=10274
+--- 25346 Arcane Missiles (Rank 8)
++++ 25346 Arcane Missiles (Rank 8)
+@@ -1,12 +1,12 @@
+ 25346 Arcane Missiles (Rank 8)
+ school    arcane
+ defense   magic
+ range     30 yd
+ attrs     not a proc
+ labels    17
+ 
+-effect 1  209 arcane damage to the enemy (at level 60, +0.286 spell power)
+-          E_SCHOOL_DAMAGE base=209 ppl=1 sp=0.286 target=[6,0]
++effect 1  236 arcane damage to the enemy (at level 60, +0.286 spell power)
++          E_SCHOOL_DAMAGE base=236 ppl=1.1 sp=0.286 target=[6,0]
+ tooltip   Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
+ 
+ https://www.wowhead.com/forever/spell=25346
+--- 1326079 Arcane Wrath (Rank 1)
++++ 1326079 Arcane Wrath (Rank 1)
+@@ -1,17 +1,17 @@
+ 1326079 Arcane Wrath (Rank 1)
+ school    arcane
+ defense   magic
+ cast      3.5 s
+ cooldown  6 s
+ cooldown  6 s (category)
+ gcd       1.5 s
+ cost      140 mana
+ range     30 yd
+ 
+-effect 1  122–146 arcane damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=120 ppl=1.4 variance=0.20100503 sp=1 target=[6,0]
++effect 1  146–174 arcane damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=143 ppl=1.7 variance=0.20100503 sp=1 target=[6,0]
+ effect 2  a dummy effect holding 5 to the enemy
+           E_DUMMY base=5 target=[6,0]
+ tooltip   Launches a projectile of pure Arcane energy at the enemy target, causing $s1 Arcane damage. This spell gains additional Spell Damage equal to $s2% of your maximum Mana.
+ 
+ https://www.wowhead.com/forever/spell=1326079
+--- 1326080 Arcane Wrath (Rank 2)
++++ 1326080 Arcane Wrath (Rank 2)
+@@ -1,17 +1,17 @@
+ 1326080 Arcane Wrath (Rank 2)
+ school    arcane
+ defense   magic
+ cast      3.5 s
+ cooldown  6 s
+ cooldown  6 s (category)
+ gcd       1.5 s
+ cost      220 mana
+ range     30 yd
+ 
+-effect 1  193–232 arcane damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=187 ppl=2.3 variance=0.20100503 sp=1 target=[6,0]
++effect 1  230–275 arcane damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=223 ppl=2.7 variance=0.20100503 sp=1 target=[6,0]
+ effect 2  a dummy effect holding 5 to the enemy
+           E_DUMMY base=5 target=[6,0]
+ tooltip   Launches a projectile of pure Arcane energy at the enemy target, causing $s1 Arcane damage. This spell gains additional Spell Damage equal to $s2% of your maximum Mana.
+ 
+ https://www.wowhead.com/forever/spell=1326080
+--- 1326081 Arcane Wrath (Rank 3)
++++ 1326081 Arcane Wrath (Rank 3)
+@@ -1,17 +1,17 @@
+ 1326081 Arcane Wrath (Rank 3)
+ school    arcane
+ defense   magic
+ cast      3.5 s
+ cooldown  6 s
+ cooldown  6 s (category)
+ gcd       1.5 s
+ cost      305 mana
+ range     30 yd
+ 
+-effect 1  296–357 arcane damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=300 ppl=2.4 variance=0.20100503 sp=1 target=[6,0]
++effect 1  352–425 arcane damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=357 ppl=2.9 variance=0.20100503 sp=1 target=[6,0]
+ effect 2  a dummy effect holding 5 to the enemy
+           E_DUMMY base=5 target=[6,0]
+ tooltip   Launches a projectile of pure Arcane energy at the enemy target, causing $s1 Arcane damage. This spell gains additional Spell Damage equal to $s2% of your maximum Mana.
+ 
+ https://www.wowhead.com/forever/spell=1326081
+--- 1326082 Arcane Wrath (Rank 4)
++++ 1326082 Arcane Wrath (Rank 4)
+@@ -1,17 +1,17 @@
+ 1326082 Arcane Wrath (Rank 4)
+ school    arcane
+ defense   magic
+ cast      3.5 s
+ cooldown  6 s
+ cooldown  6 s (category)
+ gcd       1.5 s
+ cost      395 mana
+ range     30 yd
+ 
+-effect 1  406–496 arcane damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=451 ppl=3 variance=0.20100503 sp=1 target=[6,0]
++effect 1  483–591 arcane damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=537 ppl=3.6 variance=0.20100503 sp=1 target=[6,0]
+ effect 2  a dummy effect holding 5 to the enemy
+           E_DUMMY base=5 target=[6,0]
+ tooltip   Launches a projectile of pure Arcane energy at the enemy target, causing $s1 Arcane damage. This spell gains additional Spell Damage equal to $s2% of your maximum Mana.
+ 
+ https://www.wowhead.com/forever/spell=1326082
+--- 2136 Fire Blast (Rank 1)
++++ 2136 Fire Blast (Rank 1)
+@@ -1,14 +1,14 @@
+ 2136 Fire Blast (Rank 1)
+ school    fire
+ defense   magic
+ cooldown  8 s (category)
+ gcd       1.5 s
+ cost      40 mana
+ range     20 yd
+ labels    17
+ 
+-effect 1  27–35 fire damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=28 ppl=0.6 variance=0.2857143 sp=0.429 target=[6,0]
++effect 1  30–39 fire damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=31 ppl=0.7 variance=0.2857143 sp=0.429 target=[6,0]
+ tooltip   Blasts the enemy for $s1 Fire damage.
+ 
+ https://www.wowhead.com/forever/spell=2136
+--- 2137 Fire Blast (Rank 2)
++++ 2137 Fire Blast (Rank 2)
+@@ -1,14 +1,14 @@
+ 2137 Fire Blast (Rank 2)
+ school    fire
+ defense   magic
+ cooldown  8 s (category)
+ gcd       1.5 s
+ cost      75 mana
+ range     20 yd
+ labels    17
+ 
+-effect 1  57–69 fire damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=58 ppl=1 variance=0.21875 sp=0.429 target=[6,0]
++effect 1  61–76 fire damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=63 ppl=1.1 variance=0.21875 sp=0.429 target=[6,0]
+ tooltip   Blasts the enemy for $s1 Fire damage.
+ 
+ https://www.wowhead.com/forever/spell=2137
+--- 2138 Fire Blast (Rank 3)
++++ 2138 Fire Blast (Rank 3)
+@@ -1,14 +1,14 @@
+ 2138 Fire Blast (Rank 3)
+ school    fire
+ defense   magic
+ cooldown  8 s (category)
+ gcd       1.5 s
+ cost      115 mana
+ range     20 yd
+ labels    17
+ 
+-effect 1  97–117 fire damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=100 ppl=1.4 variance=0.20869565 sp=0.429 target=[6,0]
++effect 1  105–128 fire damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=109 ppl=1.5 variance=0.20869565 sp=0.429 target=[6,0]
+ tooltip   Blasts the enemy for $s1 Fire damage.
+ 
+ https://www.wowhead.com/forever/spell=2138
+--- 8412 Fire Blast (Rank 4)
++++ 8412 Fire Blast (Rank 4)
+@@ -1,14 +1,14 @@
+ 8412 Fire Blast (Rank 4)
+ school    fire
+ defense   magic
+ cooldown  8 s (category)
+ gcd       1.5 s
+ cost      165 mana
+ range     20 yd
+ labels    17
+ 
+-effect 1  157–187 fire damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=163 ppl=1.8 variance=0.18378378 sp=0.429 target=[6,0]
++effect 1  172–204 fire damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=178 ppl=2 variance=0.18378378 sp=0.429 target=[6,0]
+ tooltip   Blasts the enemy for $s1 Fire damage.
+ 
+ https://www.wowhead.com/forever/spell=8412
+--- 8413 Fire Blast (Rank 5)
++++ 8413 Fire Blast (Rank 5)
+@@ -1,14 +1,14 @@
+ 8413 Fire Blast (Rank 5)
+ school    fire
+ defense   magic
+ cooldown  8 s (category)
+ gcd       1.5 s
+ cost      220 mana
+ range     20 yd
+ labels    17
+ 
+-effect 1  226–268 fire damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=236 ppl=2.2 variance=0.18045112 sp=0.429 target=[6,0]
++effect 1  246–292 fire damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=257 ppl=2.4 variance=0.18045112 sp=0.429 target=[6,0]
+ tooltip   Blasts the enemy for $s1 Fire damage.
+ 
+ https://www.wowhead.com/forever/spell=8413
+--- 10197 Fire Blast (Rank 6)
++++ 10197 Fire Blast (Rank 6)
+@@ -1,14 +1,14 @@
+ 10197 Fire Blast (Rank 6)
+ school    fire
+ defense   magic
+ cooldown  8 s (category)
+ gcd       1.5 s
+ cost      280 mana
+ range     20 yd
+ labels    17
+ 
+-effect 1  316–372 fire damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=331 ppl=2.6 variance=0.1707989 sp=0.429 target=[6,0]
++effect 1  344–406 fire damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=361 ppl=2.8 variance=0.1707989 sp=0.429 target=[6,0]
+ tooltip   Blasts the enemy for $s1 Fire damage.
+ 
+ https://www.wowhead.com/forever/spell=10197
+--- 10199 Fire Blast (Rank 7)
++++ 10199 Fire Blast (Rank 7)
+@@ -1,14 +1,14 @@
+ 10199 Fire Blast (Rank 7)
+ school    fire
+ defense   magic
+ cooldown  8 s (category)
+ gcd       1.5 s
+ cost      340 mana
+ range     20 yd
+ labels    17
+ 
+-effect 1  417–489 fire damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=438 ppl=3 variance=0.16595745 sp=0.429 target=[6,0]
++effect 1  453–534 fire damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=477 ppl=3.3 variance=0.16595745 sp=0.429 target=[6,0]
+ tooltip   Blasts the enemy for $s1 Fire damage.
+ 
+ https://www.wowhead.com/forever/spell=10199
+--- 133 Fireball (Rank 1)
++++ 133 Fireball (Rank 1)
+@@ -1,19 +1,19 @@
+ 133 Fireball (Rank 1)
+ school    fire
+ defense   magic
+ duration  4 s
+ cast      1.5 s
+ gcd       1.5 s
+ cost      30 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  14–23 fire damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=18 ppl=0.2 variance=0.44444445 sp=0.429 target=[6,0]
++effect 1  16–25 fire damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=20 ppl=0.2 variance=0.44444445 sp=0.429 target=[6,0]
+ effect 2  1 fire damage every 2 s to the enemy (2 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=1 period=2000ms target=[6,0]
+ tooltip   Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=133
+--- 143 Fireball (Rank 2)
++++ 143 Fireball (Rank 2)
+@@ -1,19 +1,19 @@
+ 143 Fireball (Rank 2)
+ school    fire
+ defense   magic
+ duration  6 s
+ cast      2 s
+ gcd       1.5 s
+ cost      45 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  27–40 fire damage to the enemy (at level 60, +0.571 spell power)
+-          E_SCHOOL_DAMAGE base=32 ppl=0.3 variance=0.36842105 sp=0.571 target=[6,0]
++effect 1  30–45 fire damage to the enemy (at level 60, +0.571 spell power)
++          E_SCHOOL_DAMAGE base=36 ppl=0.3 variance=0.36842105 sp=0.571 target=[6,0]
+ effect 2  1 fire damage every 2 s to the enemy (3 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=1 period=2000ms target=[6,0]
+ tooltip   Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=143
+--- 145 Fireball (Rank 3)
++++ 145 Fireball (Rank 3)
+@@ -1,19 +1,19 @@
+ 145 Fireball (Rank 3)
+ school    fire
+ defense   magic
+ duration  6 s
+ cast      2.5 s
+ gcd       1.5 s
+ cost      65 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  45–62 fire damage to the enemy (at level 60, +0.714 spell power)
+-          E_SCHOOL_DAMAGE base=51 ppl=0.6 variance=0.31746033 sp=0.714 target=[6,0]
++effect 1  51–70 fire damage to the enemy (at level 60, +0.714 spell power)
++          E_SCHOOL_DAMAGE base=58 ppl=0.7 variance=0.31746033 sp=0.714 target=[6,0]
+ effect 2  2 fire damage every 2 s to the enemy (3 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=2 period=2000ms target=[6,0]
+ tooltip   Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=145
+--- 3140 Fireball (Rank 4)
++++ 3140 Fireball (Rank 4)
+@@ -1,19 +1,19 @@
+ 3140 Fireball (Rank 4)
+ school    fire
+ defense   magic
+ duration  8 s
+ cast      3 s
+ gcd       1.5 s
+ cost      95 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  68–93 fire damage to the enemy (at level 60, +0.857 spell power)
+-          E_SCHOOL_DAMAGE base=77 ppl=0.9 variance=0.32 sp=0.857 target=[6,0]
++effect 1  77–105 fire damage to the enemy (at level 60, +0.857 spell power)
++          E_SCHOOL_DAMAGE base=87 ppl=1 variance=0.32 sp=0.857 target=[6,0]
+ effect 2  3 fire damage every 2 s to the enemy (4 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=3 period=2000ms target=[6,0]
+ tooltip   Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=3140
+--- 8400 Fireball (Rank 5)
++++ 8400 Fireball (Rank 5)
+@@ -1,19 +1,19 @@
+ 8400 Fireball (Rank 5)
+ school    fire
+ defense   magic
+ duration  8 s
+ cast      3.5 s
+ gcd       1.5 s
+ cost      140 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  107–144 fire damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=120 ppl=1.4 variance=0.29447854 sp=1 target=[6,0]
++effect 1  122–163 fire damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=136 ppl=1.6 variance=0.29447854 sp=1 target=[6,0]
+ effect 2  4 fire damage every 2 s to the enemy (4 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=4 period=2000ms target=[6,0]
+ tooltip   Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=8400
+--- 8401 Fireball (Rank 6)
++++ 8401 Fireball (Rank 6)
+@@ -1,19 +1,19 @@
+ 8401 Fireball (Rank 6)
+ school    fire
+ defense   magic
+ duration  8 s
+ cast      3.5 s
+ gcd       1.5 s
+ cost      185 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  138–183 fire damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=153 ppl=1.8 variance=0.28448275 sp=1 target=[6,0]
++effect 1  156–206 fire damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=173 ppl=2 variance=0.28448275 sp=1 target=[6,0]
+ effect 2  6 fire damage every 2 s to the enemy (4 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=6 period=2000ms target=[6,0]
+ tooltip   Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=8401
+--- 8402 Fireball (Rank 7)
++++ 8402 Fireball (Rank 7)
+@@ -1,19 +1,19 @@
+ 8402 Fireball (Rank 7)
+ school    fire
+ defense   magic
+ duration  8 s
+ cast      3.5 s
+ gcd       1.5 s
+ cost      220 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  171–222 fire damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=187 ppl=2.3 variance=0.27118644 sp=1 target=[6,0]
++effect 1  192–251 fire damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=211 ppl=2.6 variance=0.27118644 sp=1 target=[6,0]
+ effect 2  6 fire damage every 2 s to the enemy (4 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=6 period=2000ms target=[6,0]
+ tooltip   Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=8402
+--- 10148 Fireball (Rank 8)
++++ 10148 Fireball (Rank 8)
+@@ -1,19 +1,19 @@
+ 10148 Fireball (Rank 8)
+ school    fire
+ defense   magic
+ duration  8 s
+ cast      3.5 s
+ gcd       1.5 s
+ cost      260 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  212–275 fire damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=235 ppl=2.2 variance=0.26229507 sp=1 target=[6,0]
++effect 1  241–311 fire damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=266 ppl=2.5 variance=0.26229507 sp=1 target=[6,0]
+ effect 2  8 fire damage every 2 s to the enemy (4 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=8 period=2000ms target=[6,0]
+ tooltip   Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=10148
+--- 10149 Fireball (Rank 9)
++++ 10149 Fireball (Rank 9)
+@@ -1,19 +1,19 @@
+ 10149 Fireball (Rank 9)
+ school    fire
+ defense   magic
+ duration  8 s
+ cast      3.5 s
+ gcd       1.5 s
+ cost      305 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  271–348 fire damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=300 ppl=2.4 variance=0.25389755 sp=1 target=[6,0]
++effect 1  306–393 fire damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=339 ppl=2.7 variance=0.25389755 sp=1 target=[6,0]
+ effect 2  10 fire damage every 2 s to the enemy (4 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=10 period=2000ms target=[6,0]
+ tooltip   Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=10149
+--- 10150 Fireball (Rank 10)
++++ 10150 Fireball (Rank 10)
+@@ -1,19 +1,19 @@
+ 10150 Fireball (Rank 10)
+ school    fire
+ defense   magic
+ duration  8 s
+ cast      3.5 s
+ gcd       1.5 s
+ cost      350 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  338–431 fire damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=374 ppl=2.7 variance=0.24723247 sp=1 target=[6,0]
++effect 1  383–488 fire damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=423 ppl=3.1 variance=0.24723247 sp=1 target=[6,0]
+ effect 2  12 fire damage every 2 s to the enemy (4 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=12 period=2000ms target=[6,0]
+ tooltip   Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=10150
+--- 10151 Fireball (Rank 11)
++++ 10151 Fireball (Rank 11)
+@@ -1,19 +1,19 @@
+ 10151 Fireball (Rank 11)
+ school    fire
+ defense   magic
+ duration  8 s
+ cast      3.5 s
+ gcd       1.5 s
+ cost      395 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  397–505 fire damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=451 ppl=3 variance=0.2413793 sp=1 target=[6,0]
++effect 1  448–572 fire damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=510 ppl=3.4 variance=0.2413793 sp=1 target=[6,0]
+ effect 2  14 fire damage every 2 s to the enemy (4 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=14 period=2000ms target=[6,0]
+ tooltip   Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=10151
+--- 25306 Fireball (Rank 12)
++++ 25306 Fireball (Rank 12)
+@@ -1,19 +1,19 @@
+ 25306 Fireball (Rank 12)
+ school    fire
+ defense   magic
+ duration  8 s
+ cast      3.5 s
+ gcd       1.5 s
+ cost      410 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  425–541 fire damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=483 ppl=3 variance=0.24188791 sp=1 target=[6,0]
++effect 1  480–612 fire damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=546 ppl=3.4 variance=0.24188791 sp=1 target=[6,0]
+ effect 2  15 fire damage every 2 s to the enemy (4 ticks)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=15 period=2000ms target=[6,0]
+ tooltip   Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=25306
+--- 11366 Pyroblast (Rank 1)
++++ 11366 Pyroblast (Rank 1)
+@@ -1,19 +1,19 @@
+ 11366 Pyroblast (Rank 1)
+ school    fire
+ defense   magic
+ duration  12 s
+ cast      6 s
+ gcd       1.5 s
+ cost      125 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  101–131 fire damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=110 ppl=1.5 variance=0.2804878 sp=1 target=[6,0]
++effect 1  111–146 fire damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=122 ppl=1.7 variance=0.2804878 sp=1 target=[6,0]
+ effect 2  11 fire damage every 3 s to the enemy (4 ticks, +0.15 spell power)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=11 sp=0.15 period=3000ms target=[6,0]
+ tooltip   Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=11366
+--- 12505 Pyroblast (Rank 2)
++++ 12505 Pyroblast (Rank 2)
+@@ -1,19 +1,19 @@
+ 12505 Pyroblast (Rank 2)
+ school    fire
+ defense   magic
+ duration  12 s
+ cast      6 s
+ gcd       1.5 s
+ cost      150 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  126–163 fire damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=134 ppl=1.7 variance=0.26923078 sp=1 target=[6,0]
++effect 1  140–181 fire damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=149 ppl=1.9 variance=0.26923078 sp=1 target=[6,0]
+ effect 2  14 fire damage every 3 s to the enemy (4 ticks, +0.15 spell power)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=14 sp=0.15 period=3000ms target=[6,0]
+ tooltip   Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=12505
+--- 12522 Pyroblast (Rank 3)
++++ 12522 Pyroblast (Rank 3)
+@@ -1,19 +1,19 @@
+ 12522 Pyroblast (Rank 3)
+ school    fire
+ defense   magic
+ duration  12 s
+ cast      6 s
+ gcd       1.5 s
+ cost      195 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  179–228 fire damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=191 ppl=2.1 variance=0.24742268 sp=1 target=[6,0]
++effect 1  199–252 fire damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=212 ppl=2.3 variance=0.24742268 sp=1 target=[6,0]
+ effect 2  19 fire damage every 3 s to the enemy (4 ticks, +0.15 spell power)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=19 sp=0.15 period=3000ms target=[6,0]
+ tooltip   Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=12522
+--- 12523 Pyroblast (Rank 4)
++++ 12523 Pyroblast (Rank 4)
+@@ -1,19 +1,19 @@
+ 12523 Pyroblast (Rank 4)
+ school    fire
+ defense   magic
+ duration  12 s
+ cast      6 s
+ gcd       1.5 s
+ cost      240 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  230–289 fire damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=245 ppl=2.4 variance=0.24064171 sp=1 target=[6,0]
++effect 1  255–322 fire damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=272 ppl=2.7 variance=0.24064171 sp=1 target=[6,0]
+ effect 2  25 fire damage every 3 s to the enemy (4 ticks, +0.15 spell power)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=25 sp=0.15 period=3000ms target=[6,0]
+ tooltip   Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=12523
+--- 12524 Pyroblast (Rank 5)
++++ 12524 Pyroblast (Rank 5)
+@@ -1,19 +1,19 @@
+ 12524 Pyroblast (Rank 5)
+ school    fire
+ defense   magic
+ duration  12 s
+ cast      6 s
+ gcd       1.5 s
+ cost      285 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  291–364 fire damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=311 ppl=2.7 variance=0.23427331 sp=1 target=[6,0]
++effect 1  323–403 fire damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=345 ppl=3 variance=0.23427331 sp=1 target=[6,0]
+ effect 2  31 fire damage every 3 s to the enemy (4 ticks, +0.15 spell power)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=31 sp=0.15 period=3000ms target=[6,0]
+ tooltip   Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=12524
+--- 12525 Pyroblast (Rank 6)
++++ 12525 Pyroblast (Rank 6)
+@@ -1,19 +1,19 @@
+ 12525 Pyroblast (Rank 6)
+ school    fire
+ defense   magic
+ duration  12 s
+ cast      6 s
+ gcd       1.5 s
+ cost      335 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  368–456 fire damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=394 ppl=3 variance=0.22574955 sp=1 target=[6,0]
++effect 1  407–506 fire damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=437 ppl=3.3 variance=0.22574955 sp=1 target=[6,0]
+ effect 2  38 fire damage every 3 s to the enemy (4 ticks, +0.15 spell power)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=38 sp=0.15 period=3000ms target=[6,0]
+ tooltip   Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=12525
+--- 12526 Pyroblast (Rank 7)
++++ 12526 Pyroblast (Rank 7)
+@@ -1,19 +1,19 @@
+ 12526 Pyroblast (Rank 7)
+ school    fire
+ defense   magic
+ duration  12 s
+ cast      6 s
+ gcd       1.5 s
+ cost      385 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  448–555 fire damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=481 ppl=3.4 variance=0.22222222 sp=1 target=[6,0]
++effect 1  497–616 fire damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=534 ppl=3.8 variance=0.22222222 sp=1 target=[6,0]
+ effect 2  46 fire damage every 3 s to the enemy (4 ticks, +0.15 spell power)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=46 sp=0.15 period=3000ms target=[6,0]
+ tooltip   Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=12526
+--- 18809 Pyroblast (Rank 8)
++++ 18809 Pyroblast (Rank 8)
+@@ -1,19 +1,19 @@
+ 18809 Pyroblast (Rank 8)
+ school    fire
+ defense   magic
+ duration  12 s
+ cast      6 s
+ gcd       1.5 s
+ cost      440 mana
+ range     35 yd
+ attrs     periodic can crit
+ labels    17
+ 
+-effect 1  520–646 fire damage to the enemy (at level 60)
+-          E_SCHOOL_DAMAGE base=583 ppl=4.6 variance=0.21668743 sp=1 target=[6,0]
++effect 1  577–717 fire damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=647 ppl=5.1 variance=0.21668743 sp=1 target=[6,0]
+ effect 2  53 fire damage every 3 s to the enemy (4 ticks, +0.15 spell power)
+           E_APPLY_AURA A_PERIODIC_DAMAGE base=53 sp=0.15 period=3000ms target=[6,0]
+ tooltip   Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+ aura      $s2 Fire damage every $t2 seconds.
+ 
+ https://www.wowhead.com/forever/spell=18809
+--- 2948 Scorch (Rank 1)
++++ 2948 Scorch (Rank 1)
+@@ -1,14 +1,14 @@
+ 2948 Scorch (Rank 1)
+ school    fire
+ defense   magic
+ cast      1.5 s
+ gcd       1.5 s
+ cost      50 mana
+ range     30 yd
+ labels    17
+ 
+-effect 1  38–47 fire damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=39 ppl=0.8 variance=0.20338982 sp=0.429 target=[6,0]
++effect 1  43–52 fire damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=44 ppl=0.9 variance=0.20338982 sp=0.429 target=[6,0]
+ tooltip   Scorch the enemy for $s1 Fire damage.
+ 
+ https://www.wowhead.com/forever/spell=2948
+--- 8444 Scorch (Rank 2)
++++ 8444 Scorch (Rank 2)
+@@ -1,14 +1,14 @@
+ 8444 Scorch (Rank 2)
+ school    fire
+ defense   magic
+ cast      1.5 s
+ gcd       1.5 s
+ cost      65 mana
+ range     30 yd
+ labels    17
+ 
+-effect 1  54–64 fire damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=55 ppl=1 variance=0.1882353 sp=0.429 target=[6,0]
++effect 1  60–73 fire damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=62 ppl=1.1 variance=0.1882353 sp=0.429 target=[6,0]
+ tooltip   Scorch the enemy for $s1 Fire damage.
+ 
+ https://www.wowhead.com/forever/spell=8444
+--- 8445 Scorch (Rank 3)
++++ 8445 Scorch (Rank 3)
+@@ -1,14 +1,14 @@
+ 8445 Scorch (Rank 3)
+ school    fire
+ defense   magic
+ cast      1.5 s
+ gcd       1.5 s
+ cost      80 mana
+ range     30 yd
+ labels    17
+ 
+-effect 1  67–79 fire damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=69 ppl=1 variance=0.18181819 sp=0.429 target=[6,0]
++effect 1  74–89 fire damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=77 ppl=1.1 variance=0.18181819 sp=0.429 target=[6,0]
+ tooltip   Scorch the enemy for $s1 Fire damage.
+ 
+ https://www.wowhead.com/forever/spell=8445
+--- 8446 Scorch (Rank 4)
++++ 8446 Scorch (Rank 4)
+@@ -1,14 +1,14 @@
+ 8446 Scorch (Rank 4)
+ school    fire
+ defense   magic
+ cast      1.5 s
+ gcd       1.5 s
+ cost      100 mana
+ range     30 yd
+ labels    17
+ 
+-effect 1  89–106 fire damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=93 ppl=1.2 variance=0.1780822 sp=0.429 target=[6,0]
++effect 1  100–119 fire damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=104 ppl=1.3 variance=0.1780822 sp=0.429 target=[6,0]
+ tooltip   Scorch the enemy for $s1 Fire damage.
+ 
+ https://www.wowhead.com/forever/spell=8446
+--- 10205 Scorch (Rank 5)
++++ 10205 Scorch (Rank 5)
+@@ -1,14 +1,14 @@
+ 10205 Scorch (Rank 5)
+ school    fire
+ defense   magic
+ cast      1.5 s
+ gcd       1.5 s
+ cost      115 mana
+ range     30 yd
+ labels    17
+ 
+-effect 1  111–132 fire damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=116 ppl=1.4 variance=0.16949153 sp=0.429 target=[6,0]
++effect 1  125–148 fire damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=130 ppl=1.6 variance=0.16949153 sp=0.429 target=[6,0]
+ tooltip   Scorch the enemy for $s1 Fire damage.
+ 
+ https://www.wowhead.com/forever/spell=10205
+--- 10206 Scorch (Rank 6)
++++ 10206 Scorch (Rank 6)
+@@ -1,14 +1,14 @@
+ 10206 Scorch (Rank 6)
+ school    fire
+ defense   magic
+ cast      1.5 s
+ gcd       1.5 s
+ cost      135 mana
+ range     30 yd
+ labels    17
+ 
+-effect 1  143–169 fire damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=150 ppl=1.5 variance=0.1780822 sp=0.429 target=[6,0]
++effect 1  159–190 fire damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=168 ppl=1.7 variance=0.1780822 sp=0.429 target=[6,0]
+ tooltip   Scorch the enemy for $s1 Fire damage.
+ 
+ https://www.wowhead.com/forever/spell=10206
+--- 10207 Scorch (Rank 7)
++++ 10207 Scorch (Rank 7)
+@@ -1,14 +1,14 @@
+ 10207 Scorch (Rank 7)
+ school    fire
+ defense   magic
+ cast      1.5 s
+ gcd       1.5 s
+ cost      150 mana
+ range     30 yd
+ labels    17
+ 
+-effect 1  166–197 fire damage to the enemy (at level 60, +0.429 spell power)
+-          E_SCHOOL_DAMAGE base=178 ppl=1.7 variance=0.16535433 sp=0.429 target=[6,0]
++effect 1  186–219 fire damage to the enemy (at level 60, +0.429 spell power)
++          E_SCHOOL_DAMAGE base=199 ppl=1.9 variance=0.16535433 sp=0.429 target=[6,0]
+ tooltip   Scorch the enemy for $s1 Fire damage.
+ 
+ https://www.wowhead.com/forever/spell=10207
+--- 350025 Frostbolt
++++ 350025 Frostbolt
+@@ -1,16 +1,16 @@
+ 350025 Frostbolt
+ school    frost
+ defense   magic
+ duration  6 s
+ cast      1.8 s
+ cost      35 mana
+ range     30 yd
+ 
+ effect 1  -40% movement speed to the enemy
+           E_APPLY_AURA A_MOD_DECREASE_SPEED base=-40 mechanic=11 target=[6,0]
+-effect 2  39–44 frost damage to the enemy (at level 60, +0.269 spell power)
+-          E_SCHOOL_DAMAGE base=33 ppl=0.7 variance=0.12121212 sp=0.269 target=[6,0]
++effect 2  39–44 frost damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=33 ppl=0.7 variance=0.12121212 target=[6,0]
+ tooltip   Launches a bolt of frost at the enemy, causing $s2 Frost damage and slowing movement speed by $s1% for $d.
+ aura      Movement slowed by $s1%.
+ 
+ https://www.wowhead.com/forever/spell=350025
+# priest
+--- 1337178 Lesser Heal (Rank 2)
++++ 1337178 Lesser Heal (Rank 2)
+@@ -0,0 +1,16 @@
++1337178 Lesser Heal (Rank 2)
++school    holy
++defense   magic
++cast      2 s
++gcd       1.5 s
++cost      45 mana
++range     40 yd
++stance    Spirit of Redemption
++stance exclude Shadowform
++labels    18
++
++effect 1  89–106 healing to the friendly target (at level 60)
++          E_HEAL base=94 ppl=0.7 variance=0.17948718 amplitude=1 target=[21,0]
++tooltip   Heal your target for $s1.
++
++https://www.wowhead.com/forever/spell=1337178
+# rogue
+--- 14795 Venomhide Poison
++++ 14795 Venomhide Poison
+@@ -1,11 +1,11 @@
+ 14795 Venomhide Poison
+ school    nature
+ duration  12 s
+ range     5 yd
+ stack     up to 3
+ 
+-effect 1  15 nature damage every 3 s to the enemy (4 ticks, +0.25 spell power)
+-          E_APPLY_AURA A_PERIODIC_DAMAGE base=15 sp=0.25 period=3000ms target=[6,0]
++effect 1  15 nature damage every 3 s to the enemy (4 ticks)
++          E_APPLY_AURA A_PERIODIC_DAMAGE base=15 period=3000ms target=[6,0]
+ aura      Target takes $s1 nature damage every $t1 seconds.
+ 
+ https://www.wowhead.com/forever/spell=14795
+# shaman
+--- 27635 Lightning Shield
++++ 27635 Lightning Shield
+@@ -1,12 +1,12 @@
+ 27635 Lightning Shield
+ school    nature
+ defense   magic
+ range     30 yd
+ attrs     cannot crit
+ labels    24
+ 
+-effect 1  50 nature damage to the enemy (+0.267 spell power)
+-          E_SCHOOL_DAMAGE base=50 sp=0.267 target=[6,0]
++effect 1  50 nature damage to the enemy
++          E_SCHOOL_DAMAGE base=50 target=[6,0]
+ tooltip   Casts a bolt of lightning at the target for $s1 Nature damage.
+ 
+ https://www.wowhead.com/forever/spell=27635
+# warlock
+--- 350026 Shadow Bolt
++++ 350026 Shadow Bolt
+@@ -1,12 +1,12 @@
+ 350026 Shadow Bolt
+ school    shadow
+ defense   magic
+ cast      2.8 s
+ cost      70 mana
+ range     30 yd
+ 
+-effect 1  63–72 shadow damage to the enemy (at level 60, +0.56 spell power)
+-          E_SCHOOL_DAMAGE base=52 ppl=0.9 variance=0.15384616 sp=0.56 amplitude=1 target=[6,0]
++effect 1  63–72 shadow damage to the enemy (at level 60)
++          E_SCHOOL_DAMAGE base=52 ppl=0.9 variance=0.15384616 amplitude=1 target=[6,0]
+ tooltip   Sends a shadowy bolt at the enemy, causing $s1 Shadow damage.
+ 
+ https://www.wowhead.com/forever/spell=350026
+# warrior
+--- 1337225 Death Wish
++++ 1337225 Death Wish
+@@ -0,0 +1,11 @@
++1337225 Death Wish
++school    physical
++duration  30 s
++labels    25
++
++effect 1  a dummy aura
++          E_APPLY_AURA A_DUMMY base=0 target=[1,0]
++tooltip   When activated, increases your Physical damage done by $s1% and makes you immune to Fear effects, but increases all damage you take by $s3%. Lasts $d.
++aura      Increases physical damage by $12328w1%.  Reduces armor and all resistances by $12328w3%.  Immune to Fear effects.
++
++https://www.wowhead.com/forever/spell=1337225
+--- 1337215 Reckless Swings
++++ 1337215 Reckless Swings
+@@ -0,0 +1,14 @@
++1337215 Reckless Swings
++school    physical
++duration  8 s
++charges   4
++labels    25
++proc      hears PROC_FLAG_DEAL_MELEE_SWING, PROC_FLAG_DEAL_MELEE_ABILITY; no roll, it fires whenever its condition is met
++refs      1329554 Reckless Swings
++
++effect 1  casts nothing on its trigger
++          E_APPLY_AURA A_PROC_TRIGGER_SPELL base=0 target=[1,0]
++tooltip   Your next $n melee attacks generate ${$1329554s1/10/$1329554s2} additional Rage. Lasts $d.
++aura      Melee attacks grant ${$1329554s1/10/$1329554s2} additional Rage.
++
++https://www.wowhead.com/forever/spell=1337215
+--- 1329555 Reckless Swings
++++ 1329555 Reckless Swings
+@@ -1,17 +1,17 @@
+ 1329555 Reckless Swings
+ school    physical
+ duration  8 s
+ cooldown  15 s
+-gcd       1 s
++gcd       1.5 s
+ cost      25% of base health
+ charges   4
+ labels    25
+ proc      hears PROC_FLAG_DEAL_MELEE_SWING, PROC_FLAG_DEAL_MELEE_ABILITY; no roll, it fires whenever its condition is met
+ refs      1329554 Reckless Swings
+ 
+ effect 1  casts 1329554 Reckless Swings on its trigger
+           E_APPLY_AURA A_PROC_TRIGGER_SPELL base=0 trigger=1329554 target=[1,0]
+ tooltip   Your next $n melee attacks generate ${$1329554s1/10/$1329554s2} additional Rage. Lasts $d.
+ aura      Melee attacks grant ${$1329554s1/10/$1329554s2} additional Rage.
+ 
+ https://www.wowhead.com/forever/spell=1329555

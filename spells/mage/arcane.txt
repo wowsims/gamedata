@@ -176,8 +176,8 @@ range     30 yd
 labels    17
 refs      400573 Arcane Blast
 
-effect 1  34–38 arcane damage to the enemy (at level 60, +0.429 spell power)
-          E_SCHOOL_DAMAGE base=32 ppl=0.5 variance=0.15102041 sp=0.429 target=[6,0]
+effect 1  37–44 arcane damage to the enemy (at level 60, +0.429 spell power)
+          E_SCHOOL_DAMAGE base=36 ppl=0.6 variance=0.15102041 sp=0.429 target=[6,0]
 tooltip   Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
 
 https://www.wowhead.com/forever/spell=400574
@@ -220,8 +220,8 @@ range     30 yd
 labels    17
 refs      400573 Arcane Blast
 
-effect 1  78–91 arcane damage to the enemy (at level 60, +0.429 spell power)
-          E_SCHOOL_DAMAGE base=78 ppl=0.8 variance=0.15102041 sp=0.429 target=[6,0]
+effect 1  89–104 arcane damage to the enemy (at level 60, +0.429 spell power)
+          E_SCHOOL_DAMAGE base=89 ppl=0.9 variance=0.15102041 sp=0.429 target=[6,0]
 tooltip   Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
 
 https://www.wowhead.com/forever/spell=1239696
@@ -236,8 +236,8 @@ range     30 yd
 labels    17
 refs      400573 Arcane Blast
 
-effect 1  101–117 arcane damage to the enemy (at level 60, +0.429 spell power)
-          E_SCHOOL_DAMAGE base=101 ppl=1 variance=0.15102041 sp=0.429 target=[6,0]
+effect 1  114–133 arcane damage to the enemy (at level 60, +0.429 spell power)
+          E_SCHOOL_DAMAGE base=115 ppl=1.1 variance=0.15102041 sp=0.429 target=[6,0]
 tooltip   Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
 
 https://www.wowhead.com/forever/spell=1239697
@@ -252,8 +252,8 @@ range     30 yd
 labels    17
 refs      400573 Arcane Blast
 
-effect 1  165–192 arcane damage to the enemy (at level 60, +0.429 spell power)
-          E_SCHOOL_DAMAGE base=168 ppl=1.3 variance=0.15102041 sp=0.429 target=[6,0]
+effect 1  190–218 arcane damage to the enemy (at level 60, +0.429 spell power)
+          E_SCHOOL_DAMAGE base=192 ppl=1.5 variance=0.15102041 sp=0.429 target=[6,0]
 tooltip   Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
 
 https://www.wowhead.com/forever/spell=1239699
@@ -268,8 +268,8 @@ range     30 yd
 labels    17
 refs      400573 Arcane Blast
 
-effect 1  218–254 arcane damage to the enemy (at level 60, +0.429 spell power)
-          E_SCHOOL_DAMAGE base=236 ppl=1.6 variance=0.15102041 sp=0.429 target=[6,0]
+effect 1  249–289 arcane damage to the enemy (at level 60, +0.429 spell power)
+          E_SCHOOL_DAMAGE base=269 ppl=1.8 variance=0.15102041 sp=0.429 target=[6,0]
 tooltip   Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
 
 https://www.wowhead.com/forever/spell=1239700
@@ -303,6 +303,21 @@ tooltip   Blasts the target with energy, dealing Arcane damage. Each time you ca
 aura      Non-Arcane Blast spell damage increased by $s1% and mana cost of Arcane Blast increased by $s2%.
 
 https://www.wowhead.com/forever/spell=1300177
+=======
+1337226 Arcane Blast
+school    arcane
+duration  18 s
+stack     up to 4
+attrs     suppresses weapon procs
+labels    17
+refs      400573 Arcane Blast
+
+effect 1  a dummy aura
+          E_APPLY_AURA A_DUMMY base=0 target=[1,0]
+tooltip   Blasts the target with energy, dealing Arcane damage. Each time you cast Arcane Blast, you gain $s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d.
+aura      Spell damage increased by $400573w1% of Intellect and mana cost of Arcane Blast increased by $400573w2%.
+
+https://www.wowhead.com/forever/spell=1337226
 =======
 23028 Arcane Brilliance
 school    arcane
@@ -617,8 +632,8 @@ range     30 yd
 attrs     not a proc
 labels    17
 
-effect 1  24.8 arcane damage to the enemy (at level 60, +0.286 spell power)
-          E_SCHOOL_DAMAGE base=24 ppl=0.2 sp=0.286 target=[6,0]
+effect 1  27.8 arcane damage to the enemy (at level 60, +0.286 spell power)
+          E_SCHOOL_DAMAGE base=27 ppl=0.2 sp=0.286 target=[6,0]
 tooltip   Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 https://www.wowhead.com/forever/spell=7268
@@ -684,8 +699,8 @@ range     30 yd
 attrs     not a proc
 labels    17
 
-effect 1  35.2 arcane damage to the enemy (at level 60, +0.286 spell power)
-          E_SCHOOL_DAMAGE base=34 ppl=0.3 sp=0.286 target=[6,0]
+effect 1  39.2 arcane damage to the enemy (at level 60, +0.286 spell power)
+          E_SCHOOL_DAMAGE base=38 ppl=0.3 sp=0.286 target=[6,0]
 tooltip   Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 https://www.wowhead.com/forever/spell=7269
@@ -697,8 +712,8 @@ range     30 yd
 attrs     not a proc
 labels    17
 
-effect 1  48.6 arcane damage to the enemy (at level 60, +0.286 spell power)
-          E_SCHOOL_DAMAGE base=47 ppl=0.4 sp=0.286 target=[6,0]
+effect 1  55 arcane damage to the enemy (at level 60, +0.286 spell power)
+          E_SCHOOL_DAMAGE base=53 ppl=0.5 sp=0.286 target=[6,0]
 tooltip   Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 https://www.wowhead.com/forever/spell=7270
@@ -746,8 +761,8 @@ range     30 yd
 attrs     not a proc
 labels    17
 
-effect 1  97.8 arcane damage to the enemy (at level 60, +0.286 spell power)
-          E_SCHOOL_DAMAGE base=95 ppl=0.7 sp=0.286 target=[6,0]
+effect 1  110.2 arcane damage to the enemy (at level 60, +0.286 spell power)
+          E_SCHOOL_DAMAGE base=107 ppl=0.8 sp=0.286 target=[6,0]
 tooltip   Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 https://www.wowhead.com/forever/spell=8418
@@ -759,8 +774,8 @@ range     30 yd
 attrs     not a proc
 labels    17
 
-effect 1  68.4 arcane damage to the enemy (at level 60, +0.286 spell power)
-          E_SCHOOL_DAMAGE base=66 ppl=0.6 sp=0.286 target=[6,0]
+effect 1  77.8 arcane damage to the enemy (at level 60, +0.286 spell power)
+          E_SCHOOL_DAMAGE base=75 ppl=0.7 sp=0.286 target=[6,0]
 tooltip   Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 https://www.wowhead.com/forever/spell=8419
@@ -808,8 +823,8 @@ range     30 yd
 attrs     not a proc
 labels    17
 
-effect 1  133.2 arcane damage to the enemy (at level 60, +0.286 spell power)
-          E_SCHOOL_DAMAGE base=130 ppl=0.8 sp=0.286 target=[6,0]
+effect 1  150.6 arcane damage to the enemy (at level 60, +0.286 spell power)
+          E_SCHOOL_DAMAGE base=147 ppl=0.9 sp=0.286 target=[6,0]
 tooltip   Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 https://www.wowhead.com/forever/spell=10273
@@ -821,8 +836,8 @@ range     30 yd
 attrs     not a proc
 labels    17
 
-effect 1  174.6 arcane damage to the enemy (at level 60, +0.286 spell power)
-          E_SCHOOL_DAMAGE base=171 ppl=0.9 sp=0.286 target=[6,0]
+effect 1  197 arcane damage to the enemy (at level 60, +0.286 spell power)
+          E_SCHOOL_DAMAGE base=193 ppl=1 sp=0.286 target=[6,0]
 tooltip   Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 https://www.wowhead.com/forever/spell=10274
@@ -937,8 +952,8 @@ range     30 yd
 attrs     not a proc
 labels    17
 
-effect 1  209 arcane damage to the enemy (at level 60, +0.286 spell power)
-          E_SCHOOL_DAMAGE base=209 ppl=1 sp=0.286 target=[6,0]
+effect 1  236 arcane damage to the enemy (at level 60, +0.286 spell power)
+          E_SCHOOL_DAMAGE base=236 ppl=1.1 sp=0.286 target=[6,0]
 tooltip   Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 https://www.wowhead.com/forever/spell=25346
@@ -1047,8 +1062,8 @@ gcd       1.5 s
 cost      140 mana
 range     30 yd
 
-effect 1  122–146 arcane damage to the enemy (at level 60)
-          E_SCHOOL_DAMAGE base=120 ppl=1.4 variance=0.20100503 sp=1 target=[6,0]
+effect 1  146–174 arcane damage to the enemy (at level 60)
+          E_SCHOOL_DAMAGE base=143 ppl=1.7 variance=0.20100503 sp=1 target=[6,0]
 effect 2  a dummy effect holding 5 to the enemy
           E_DUMMY base=5 target=[6,0]
 tooltip   Launches a projectile of pure Arcane energy at the enemy target, causing $s1 Arcane damage. This spell gains additional Spell Damage equal to $s2% of your maximum Mana.
@@ -1065,8 +1080,8 @@ gcd       1.5 s
 cost      220 mana
 range     30 yd
 
-effect 1  193–232 arcane damage to the enemy (at level 60)
-          E_SCHOOL_DAMAGE base=187 ppl=2.3 variance=0.20100503 sp=1 target=[6,0]
+effect 1  230–275 arcane damage to the enemy (at level 60)
+          E_SCHOOL_DAMAGE base=223 ppl=2.7 variance=0.20100503 sp=1 target=[6,0]
 effect 2  a dummy effect holding 5 to the enemy
           E_DUMMY base=5 target=[6,0]
 tooltip   Launches a projectile of pure Arcane energy at the enemy target, causing $s1 Arcane damage. This spell gains additional Spell Damage equal to $s2% of your maximum Mana.
@@ -1083,8 +1098,8 @@ gcd       1.5 s
 cost      305 mana
 range     30 yd
 
-effect 1  296–357 arcane damage to the enemy (at level 60)
-          E_SCHOOL_DAMAGE base=300 ppl=2.4 variance=0.20100503 sp=1 target=[6,0]
+effect 1  352–425 arcane damage to the enemy (at level 60)
+          E_SCHOOL_DAMAGE base=357 ppl=2.9 variance=0.20100503 sp=1 target=[6,0]
 effect 2  a dummy effect holding 5 to the enemy
           E_DUMMY base=5 target=[6,0]
 tooltip   Launches a projectile of pure Arcane energy at the enemy target, causing $s1 Arcane damage. This spell gains additional Spell Damage equal to $s2% of your maximum Mana.
@@ -1101,8 +1116,8 @@ gcd       1.5 s
 cost      395 mana
 range     30 yd
 
-effect 1  406–496 arcane damage to the enemy (at level 60)
-          E_SCHOOL_DAMAGE base=451 ppl=3 variance=0.20100503 sp=1 target=[6,0]
+effect 1  483–591 arcane damage to the enemy (at level 60)
+          E_SCHOOL_DAMAGE base=537 ppl=3.6 variance=0.20100503 sp=1 target=[6,0]
 effect 2  a dummy effect holding 5 to the enemy
           E_DUMMY base=5 target=[6,0]
 tooltip   Launches a projectile of pure Arcane energy at the enemy target, causing $s1 Arcane damage. This spell gains additional Spell Damage equal to $s2% of your maximum Mana.
