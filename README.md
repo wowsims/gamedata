@@ -64,10 +64,12 @@ placed spell that triggers it. Anything none of those places is in `other.txt`.
   enchants, maps, difficulties and zones, and `ContentTuning` with `ContentTuningXExpected`, which say
   where an `ExpectedStatMod` applies. A card is the row's columns as the database stores them. A table
   new to the list is recorded as a baseline the first time, with nothing to compare. Spell rows no class
-  card shows (item procs, creature spells) are in neither the cards nor these tables.
+  or item card shows (creature spells) are in neither the cards nor these tables.
 - **Items:** `scripts/export_items.py` over the same database. Stats come from the item's stat
   allocation and the `RandPropPoints` budget for its item level, quality and slot, and weapon damage
   comes from the `ItemDamage*` tables, as the client computes them. Base armor is not computed.
+  A `casts` line gives the values of each spell the item casts, applies as an enchant (Shadow Oil) or
+  triggers from there, so a hotfix to a consumable's or an item proc's spell shows on the item.
 
 ## Running it
 

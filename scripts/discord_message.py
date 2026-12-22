@@ -73,8 +73,12 @@ def header(prefix):
 
 
 def split_field(body):
-    """A card line's field name and value: one word, or "effect N", "stance exclude", "caster aura"."""
+    """A card line's field name and value: one word, or "effect N", "stance exclude", "caster aura", and
+    on an item "casts <spell>" or "casts <spell> effect N"."""
     words = body.split()
+    if len(words) > 1 and words[0] == "casts" and words[1].isdigit():
+        n = 4 if words[2:3] == ["effect"] else 2
+        return " ".join(words[:n]), " ".join(words[n:])
     n = 2 if len(words) > 1 and (words[0] == "effect" and words[1].isdigit() or tuple(words[:2]) in TWO_WORD_FIELDS) else 1
     return " ".join(words[:n]), " ".join(words[n:])
 
@@ -198,6 +202,10 @@ def describe(field, old, new):
         return f"renamed: `{names[0]} → {names[1]}`" if len(names) == 2 else "renamed"
     if field in TEXT_FIELDS:
         return None
+    if field.startswith("casts "):
+        # An item's spell line opens with the spell's name and what the effect does, which name the change.
+        field = (new or old)[0].split(": ", 1)[0]
+        old, new = ([line.split(": ", 1)[-1] for line in lines] for lines in (old, new))
     if not old or not new:
         sign, value = ("+", new[0]) if new else ("−", old[0])
         return f"{sign} {field}: `{value}`" if len(value) <= WHOLE_LIMIT and not unreadable(value) else f"{sign} {field}"
