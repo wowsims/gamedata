@@ -1,0 +1,369 @@
+--- 13724 Enriched Manna Biscuit
++++ 13724 Enriched Manna Biscuit
+@@ -1,11 +1,11 @@
+ 13724 Enriched Manna Biscuit
+ item      common, Food & Drink
+ level     ilvl 55, requires level 45
+ effect    use: 1226814 Enriched Manna Biscuit (1 charge, consumed)
+ casts 1226814 effect 1 Enriched Manna Biscuit trigger: base=0 trigger=25695
+ casts 1226814 effect 2 Enriched Manna Biscuit trigger: base=0 trigger=25696
+ casts 25695 Food: duration=30 shared-cooldown=60
+ casts 25695 effect 1 Food health regen: base=448
+ casts 25696 Drink: duration=30 shared-cooldown=1
+-casts 25696 effect 2 Drink mana regen: base=735 sp=1
++casts 25696 effect 2 Drink mana regen: base=919 sp=1
+ sells     300 copper
+--- 13813 Blessed Sunfruit Juice
++++ 13813 Blessed Sunfruit Juice
+@@ -1,11 +1,11 @@
+ 13813 Blessed Sunfruit Juice
+ item      common, Other
+ level     ilvl 55, requires level 45
+ binds     binds when picked up
+ effect    use: 18140 Blessed Sunfruit Juice (1 charge, consumed, 1 s shared cooldown)
+ casts 18140 Blessed Sunfruit Juice: duration=30 shared-cooldown=1
+-casts 18140 effect 1 Blessed Sunfruit Juice mana regen: base=735
++casts 18140 effect 1 Blessed Sunfruit Juice mana regen: base=919
+ casts 18140 effect 2 Blessed Sunfruit Juice trigger: base=1 trigger=18141
+ casts 18141 Blessed Sunfruit Juice: duration=600
+ casts 18141 effect 1 Blessed Sunfruit Juice stat: base=10 misc=4
+ sells     300 copper
+--- 19060 Warsong Gulch Enriched Ration
++++ 19060 Warsong Gulch Enriched Ration
+@@ -1,12 +1,12 @@
+ 19060 Warsong Gulch Enriched Ration
+ item      common, Other
+ level     ilvl 55, requires level 45
+ binds     binds when picked up
+ effect    use: 23540 Warsong Gulch Enriched Ration (1 charge, consumed)
+ casts 23540 effect 1 Warsong Gulch Enriched Ration trigger: base=0 trigger=25695
+ casts 23540 effect 2 Warsong Gulch Enriched Ration trigger: base=0 trigger=25696
+ casts 25695 Food: duration=30 shared-cooldown=60
+ casts 25695 effect 1 Food health regen: base=448
+ casts 25696 Drink: duration=30 shared-cooldown=1
+-casts 25696 effect 2 Drink mana regen: base=735 sp=1
++casts 25696 effect 2 Drink mana regen: base=919 sp=1
+ sells     100 copper
+--- 19061 Warsong Gulch Iron Ration
++++ 19061 Warsong Gulch Iron Ration
+@@ -1,12 +1,12 @@
+ 19061 Warsong Gulch Iron Ration
+ item      common, Other
+ level     ilvl 45, requires level 35
+ binds     binds when picked up
+ effect    use: 23541 Warsong Gulch Iron Ration (1 charge, consumed)
+ casts 23541 effect 1 Warsong Gulch Iron Ration trigger: base=0 trigger=26474
+ casts 23541 effect 2 Warsong Gulch Iron Ration trigger: base=0 trigger=26475
+ casts 26474 Food: duration=30 shared-cooldown=60
+ casts 26474 effect 1 Food health regen: base=335
+ casts 26475 Drink: duration=30 shared-cooldown=1
+-casts 26475 effect 2 Drink mana regen: base=551 sp=1
++casts 26475 effect 2 Drink mana regen: base=689 sp=1
+ sells     75 copper
+--- 19062 Warsong Gulch Field Ration
++++ 19062 Warsong Gulch Field Ration
+@@ -1,12 +1,12 @@
+ 19062 Warsong Gulch Field Ration
+ item      common, Other
+ level     ilvl 35, requires level 25
+ binds     binds when picked up
+ effect    use: 23542 Warsong Gulch Field Ration (1 charge, consumed)
+ casts 23542 effect 1 Warsong Gulch Field Ration trigger: base=0 trigger=26472
+ casts 23542 effect 2 Warsong Gulch Field Ration trigger: base=0 trigger=26473
+ casts 26472 Food: duration=30 shared-cooldown=60
+ casts 26472 effect 1 Food health regen: base=224
+ casts 26473 Drink: duration=30 shared-cooldown=1
+-casts 26473 effect 2 Drink mana regen: base=367 sp=1
++casts 26473 effect 2 Drink mana regen: base=459 sp=1
+ sells     50 copper
+--- 19301 Alterac Manna Biscuit
++++ 19301 Alterac Manna Biscuit
+@@ -1,12 +1,12 @@
+ 19301 Alterac Manna Biscuit
+ item      common, Food & Drink
+ level     ilvl 60, requires level 51
+ binds     binds when picked up
+ effect    use: 23692 Alterac Manna Biscuit (1 charge, consumed)
+ casts 23692 effect 1 Alterac Manna Biscuit trigger: base=0 trigger=26260
+ casts 23692 effect 2 Alterac Manna Biscuit trigger: base=0 trigger=26261
+ casts 26260 Food: duration=30 shared-cooldown=60
+ casts 26260 effect 1 Food health regen: base=919
+ casts 26261 Drink: duration=30 shared-cooldown=1
+-casts 26261 effect 2 Drink mana regen: base=735 sp=1
++casts 26261 effect 2 Drink mana regen: base=919 sp=1
+ sells     350 copper
+--- 19318 Bottled Alterac Spring Water
++++ 19318 Bottled Alterac Spring Water
+@@ -1,12 +1,12 @@
+ 19318 Bottled Alterac Spring Water
+ item      common, Other
+ level     ilvl 55, requires level 55
+ binds     binds when picked up
+ effect    use: 23698 Alterac Spring Water (1 charge, consumed, 1 s shared cooldown)
+ casts 23698 Alterac Spring Water: duration=30 shared-cooldown=1
+-casts 23698 effect 1 Alterac Spring Water mana regen: base=735
++casts 23698 effect 1 Alterac Spring Water mana regen: base=919
+ casts 23698 effect 2 Alterac Spring Water trigger: base=1 trigger=23697
+ casts 23697 Alterac Spring Water: duration=600
+ casts 23697 effect 1 Alterac Spring Water stat: base=10 misc=4
+ text      "From the mountain springs of Alterac!"
+ sells     250 copper
+--- 20031 Essence Mango
++++ 20031 Essence Mango
+@@ -1,11 +1,11 @@
+ 20031 Essence Mango
+ item      common, Food & Drink
+ level     ilvl 65, requires level 55
+ binds     binds when picked up
+ effect    use: 24384 Essence Mango (1 charge, consumed)
+ casts 24384 effect 1 Essence Mango trigger: base=0 trigger=26401
+ casts 24384 effect 2 Essence Mango trigger: base=0 trigger=26402
+ casts 26401 Food: duration=30 shared-cooldown=60
+ casts 26401 effect 1 Food health regen: base=531
+ casts 26402 Drink: duration=30 shared-cooldown=1
+-casts 26402 effect 2 Drink mana regen: base=735 sp=1
++casts 26402 effect 2 Drink mana regen: base=919 sp=1
+--- 20062 Arathi Basin Enriched Ration
++++ 20062 Arathi Basin Enriched Ration
+@@ -1,12 +1,12 @@
+ 20062 Arathi Basin Enriched Ration
+ item      common, Other
+ level     ilvl 55, requires level 45
+ binds     binds when picked up
+ effect    use: 24411 Arathi Basin Enriched Ration (1 charge, consumed)
+ casts 24411 effect 1 Arathi Basin Enriched Ration trigger: base=0 trigger=25695
+ casts 24411 effect 2 Arathi Basin Enriched Ration trigger: base=0 trigger=25696
+ casts 25695 Food: duration=30 shared-cooldown=60
+ casts 25695 effect 1 Food health regen: base=448
+ casts 25696 Drink: duration=30 shared-cooldown=1
+-casts 25696 effect 2 Drink mana regen: base=735 sp=1
++casts 25696 effect 2 Drink mana regen: base=919 sp=1
+ sells     100 copper
+--- 20063 Arathi Basin Field Ration
++++ 20063 Arathi Basin Field Ration
+@@ -1,12 +1,12 @@
+ 20063 Arathi Basin Field Ration
+ item      common, Other
+ level     ilvl 35, requires level 25
+ binds     binds when picked up
+ effect    use: 24409 Arathi Basin Field Ration (1 charge, consumed)
+ casts 24409 effect 1 Arathi Basin Field Ration trigger: base=0 trigger=26472
+ casts 24409 effect 2 Arathi Basin Field Ration trigger: base=0 trigger=26473
+ casts 26472 Food: duration=30 shared-cooldown=60
+ casts 26472 effect 1 Food health regen: base=224
+ casts 26473 Drink: duration=30 shared-cooldown=1
+-casts 26473 effect 2 Drink mana regen: base=367 sp=1
++casts 26473 effect 2 Drink mana regen: base=459 sp=1
+ sells     50 copper
+--- 20064 Arathi Basin Iron Ration
++++ 20064 Arathi Basin Iron Ration
+@@ -1,12 +1,12 @@
+ 20064 Arathi Basin Iron Ration
+ item      common, Other
+ level     ilvl 45, requires level 35
+ binds     binds when picked up
+ effect    use: 24410 Arathi Basin Iron Ration (1 charge, consumed)
+ casts 24410 effect 1 Arathi Basin Iron Ration trigger: base=0 trigger=26474
+ casts 24410 effect 2 Arathi Basin Iron Ration trigger: base=0 trigger=26475
+ casts 26474 Food: duration=30 shared-cooldown=60
+ casts 26474 effect 1 Food health regen: base=335
+ casts 26475 Drink: duration=30 shared-cooldown=1
+-casts 26475 effect 2 Drink mana regen: base=551 sp=1
++casts 26475 effect 2 Drink mana regen: base=689 sp=1
+ sells     75 copper
+--- 20222 Defiler's Enriched Ration
++++ 20222 Defiler's Enriched Ration
+@@ -1,12 +1,12 @@
+ 20222 Defiler's Enriched Ration
+ item      common, Other
+ level     ilvl 55, requires level 45
+ binds     binds when picked up
+ effect    use: 24411 Arathi Basin Enriched Ration (1 charge, consumed)
+ casts 24411 effect 1 Arathi Basin Enriched Ration trigger: base=0 trigger=25695
+ casts 24411 effect 2 Arathi Basin Enriched Ration trigger: base=0 trigger=25696
+ casts 25695 Food: duration=30 shared-cooldown=60
+ casts 25695 effect 1 Food health regen: base=448
+ casts 25696 Drink: duration=30 shared-cooldown=1
+-casts 25696 effect 2 Drink mana regen: base=735 sp=1
++casts 25696 effect 2 Drink mana regen: base=919 sp=1
+ sells     100 copper
+--- 20223 Defiler's Field Ration
++++ 20223 Defiler's Field Ration
+@@ -1,12 +1,12 @@
+ 20223 Defiler's Field Ration
+ item      common, Other
+ level     ilvl 35, requires level 25
+ binds     binds when picked up
+ effect    use: 24409 Arathi Basin Field Ration (1 charge, consumed)
+ casts 24409 effect 1 Arathi Basin Field Ration trigger: base=0 trigger=26472
+ casts 24409 effect 2 Arathi Basin Field Ration trigger: base=0 trigger=26473
+ casts 26472 Food: duration=30 shared-cooldown=60
+ casts 26472 effect 1 Food health regen: base=224
+ casts 26473 Drink: duration=30 shared-cooldown=1
+-casts 26473 effect 2 Drink mana regen: base=367 sp=1
++casts 26473 effect 2 Drink mana regen: base=459 sp=1
+ sells     50 copper
+--- 20224 Defiler's Iron Ration
++++ 20224 Defiler's Iron Ration
+@@ -1,12 +1,12 @@
+ 20224 Defiler's Iron Ration
+ item      common, Other
+ level     ilvl 45, requires level 35
+ binds     binds when picked up
+ effect    use: 24410 Arathi Basin Iron Ration (1 charge, consumed)
+ casts 24410 effect 1 Arathi Basin Iron Ration trigger: base=0 trigger=26474
+ casts 24410 effect 2 Arathi Basin Iron Ration trigger: base=0 trigger=26475
+ casts 26474 Food: duration=30 shared-cooldown=60
+ casts 26474 effect 1 Food health regen: base=335
+ casts 26475 Drink: duration=30 shared-cooldown=1
+-casts 26475 effect 2 Drink mana regen: base=551 sp=1
++casts 26475 effect 2 Drink mana regen: base=689 sp=1
+ sells     75 copper
+--- 20225 Highlander's Enriched Ration
++++ 20225 Highlander's Enriched Ration
+@@ -1,12 +1,12 @@
+ 20225 Highlander's Enriched Ration
+ item      common, Other
+ level     ilvl 55, requires level 45
+ binds     binds when picked up
+ effect    use: 24411 Arathi Basin Enriched Ration (1 charge, consumed)
+ casts 24411 effect 1 Arathi Basin Enriched Ration trigger: base=0 trigger=25695
+ casts 24411 effect 2 Arathi Basin Enriched Ration trigger: base=0 trigger=25696
+ casts 25695 Food: duration=30 shared-cooldown=60
+ casts 25695 effect 1 Food health regen: base=448
+ casts 25696 Drink: duration=30 shared-cooldown=1
+-casts 25696 effect 2 Drink mana regen: base=735 sp=1
++casts 25696 effect 2 Drink mana regen: base=919 sp=1
+ sells     100 copper
+--- 20226 Highlander's Field Ration
++++ 20226 Highlander's Field Ration
+@@ -1,12 +1,12 @@
+ 20226 Highlander's Field Ration
+ item      common, Other
+ level     ilvl 35, requires level 25
+ binds     binds when picked up
+ effect    use: 24409 Arathi Basin Field Ration (1 charge, consumed)
+ casts 24409 effect 1 Arathi Basin Field Ration trigger: base=0 trigger=26472
+ casts 24409 effect 2 Arathi Basin Field Ration trigger: base=0 trigger=26473
+ casts 26472 Food: duration=30 shared-cooldown=60
+ casts 26472 effect 1 Food health regen: base=224
+ casts 26473 Drink: duration=30 shared-cooldown=1
+-casts 26473 effect 2 Drink mana regen: base=367 sp=1
++casts 26473 effect 2 Drink mana regen: base=459 sp=1
+ sells     50 copper
+--- 20227 Highlander's Iron Ration
++++ 20227 Highlander's Iron Ration
+@@ -1,12 +1,12 @@
+ 20227 Highlander's Iron Ration
+ item      common, Other
+ level     ilvl 45, requires level 35
+ binds     binds when picked up
+ effect    use: 24410 Arathi Basin Iron Ration (1 charge, consumed)
+ casts 24410 effect 1 Arathi Basin Iron Ration trigger: base=0 trigger=26474
+ casts 24410 effect 2 Arathi Basin Iron Ration trigger: base=0 trigger=26475
+ casts 26474 Food: duration=30 shared-cooldown=60
+ casts 26474 effect 1 Food health regen: base=335
+ casts 26475 Drink: duration=30 shared-cooldown=1
+-casts 26475 effect 2 Drink mana regen: base=551 sp=1
++casts 26475 effect 2 Drink mana regen: base=689 sp=1
+ sells     75 copper
+--- 21071 Raw Sagefish
++++ 21071 Raw Sagefish
+@@ -1,11 +1,11 @@
+ 21071 Raw Sagefish
+ item      common, Cooking
+ level     ilvl 20, requires level 10
+ effect    use: 25692 Brain Food (1 charge, consumed)
+ casts 25692 effect 1 Brain Food trigger: base=0 trigger=25700
+ casts 25692 effect 2 Brain Food trigger: base=0 trigger=25701
+ casts 25700 Food: duration=21 shared-cooldown=1
+ casts 25700 effect 1 Food health regen: base=37
+ casts 25701 Brain Food: duration=21
+-casts 25701 effect 1 Brain Food mana regen: base=75
++casts 25701 effect 1 Brain Food mana regen: base=94
+ sells     25 copper
+--- 21153 Raw Greater Sagefish
++++ 21153 Raw Greater Sagefish
+@@ -1,11 +1,11 @@
+ 21153 Raw Greater Sagefish
+ item      common, Cooking
+ level     ilvl 40, requires level 30
+ effect    use: 25693 Brain Food (1 charge, consumed)
+ casts 25693 effect 1 Brain Food trigger: base=0 trigger=25886
+ casts 25693 effect 2 Brain Food trigger: base=0 trigger=25887
+ casts 25886 Food: duration=21 shared-cooldown=1
+ casts 25886 effect 1 Food health regen: base=135
+ casts 25887 Brain Food: duration=21
+-casts 25887 effect 1 Brain Food mana regen: base=210
++casts 25887 effect 1 Brain Food mana regen: base=263
+ sells     125 copper
+--- 227813 Drinkable Stratholme Holy Water
++++ 227813 Drinkable Stratholme Holy Water
+@@ -1,6 +1,6 @@
+ 227813 Drinkable Stratholme Holy Water
+ item      common, Other
+ level     ilvl 60, requires level 55
+ effect    use: 461632 Stratholme Holy Water (1 charge, consumed, 1 s shared cooldown)
+ casts 461632 Stratholme Holy Water: duration=30 shared-cooldown=1
+-casts 461632 effect 1 Stratholme Holy Water mana regen: base=1103
++casts 461632 effect 1 Stratholme Holy Water mana regen: base=1379
+--- 272053 Darkspear Islands Field Ration
++++ 272053 Darkspear Islands Field Ration
+@@ -1,12 +1,12 @@
+ 272053 Darkspear Islands Field Ration
+ item      common, Other
+ level     ilvl 35, requires level 25
+ binds     binds when picked up
+ effect    use: 1290860 Darkspear Islands Field Ration (1 charge, consumed)
+ casts 1290860 effect 1 Darkspear Islands Field Ration trigger: base=0 trigger=26472
+ casts 1290860 effect 2 Darkspear Islands Field Ration trigger: base=0 trigger=26473
+ casts 26472 Food: duration=30 shared-cooldown=60
+ casts 26472 effect 1 Food health regen: base=224
+ casts 26473 Drink: duration=30 shared-cooldown=1
+-casts 26473 effect 2 Drink mana regen: base=367 sp=1
++casts 26473 effect 2 Drink mana regen: base=459 sp=1
+ sells     50 copper
+--- 272054 Darkspear Islands Iron Ration
++++ 272054 Darkspear Islands Iron Ration
+@@ -1,12 +1,12 @@
+ 272054 Darkspear Islands Iron Ration
+ item      common, Other
+ level     ilvl 45, requires level 35
+ binds     binds when picked up
+ effect    use: 1290859 Darkspear Islands Iron Ration (1 charge, consumed)
+ casts 1290859 effect 1 Darkspear Islands Iron Ration trigger: base=0 trigger=26474
+ casts 1290859 effect 2 Darkspear Islands Iron Ration trigger: base=0 trigger=26475
+ casts 26474 Food: duration=30 shared-cooldown=60
+ casts 26474 effect 1 Food health regen: base=335
+ casts 26475 Drink: duration=30 shared-cooldown=1
+-casts 26475 effect 2 Drink mana regen: base=551 sp=1
++casts 26475 effect 2 Drink mana regen: base=689 sp=1
+ sells     75 copper
+--- 272055 Darkspear Islands Enriched Ration
++++ 272055 Darkspear Islands Enriched Ration
+@@ -1,12 +1,12 @@
+ 272055 Darkspear Islands Enriched Ration
+ item      common, Other
+ level     ilvl 55, requires level 45
+ binds     binds when picked up
+ effect    use: 1290861 Darkspear Islands Enriched Ration (1 charge, consumed)
+ casts 1290861 effect 1 Darkspear Islands Enriched Ration trigger: base=0 trigger=25695
+ casts 1290861 effect 2 Darkspear Islands Enriched Ration trigger: base=0 trigger=25696
+ casts 25695 Food: duration=30 shared-cooldown=60
+ casts 25695 effect 1 Food health regen: base=448
+ casts 25696 Drink: duration=30 shared-cooldown=1
+-casts 25696 effect 2 Drink mana regen: base=735 sp=1
++casts 25696 effect 2 Drink mana regen: base=919 sp=1
+ sells     100 copper
+--- 287964 Morning Glory Dew
++++ 287964 Morning Glory Dew
+@@ -1,8 +1,8 @@
+ 287964 Morning Glory Dew
+ item      common, Food & Drink
+ level     ilvl 55, requires level 1
+ binds     binds when picked up
+ effect    use: 1330734 Drink (1 charge, consumed, 1 s shared cooldown)
+ casts 1330734 Drink: duration=30 shared-cooldown=1
+-casts 1330734 effect 1 Drink mana regen: base=489
++casts 1330734 effect 1 Drink mana regen: base=611
+ sells     200 copper
