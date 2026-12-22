@@ -1,0 +1,79 @@
+# hunter
+--- 1310687 Sniper Shot (Rank 1)
++++ 1310687 Sniper Shot (Rank 1)
+@@ -1,22 +1,22 @@
+ 1310687 Sniper Shot (Rank 1)
+ school    physical
+ defense   ranged
+ duration  10 s
+ cast      4 s
+-cooldown  15 s
++cooldown  15 s (category)
+ gcd       1.5 s
+ cost      365 mana
+ range     8-45 yd
+ equip     needs a bow, gun or crossbow
+ charges   3
+ labels    23
+ proc      hears PROC_FLAG_DEAL_RANGED_ATTACK, PROC_FLAG_DEAL_RANGED_ABILITY; no roll, it fires whenever its condition is met
+ 
+ effect 1  normalised weapon damage +320 to the enemy
+           E_NORMALIZED_WEAPON_DMG base=320 sp=1 target=[6,0]
+ effect 2  SPELLMOD_RANGE +10 on family 9 mask 0x61a01
+           E_APPLY_AURA A_ADD_FLAT_MODIFIER base=10 misc=5 family=9 mask=0x61a01 target=[1,0]
+ tooltip   A long-range shot that deals ranged damage plus $s1 and increases the range of your next $n Shots by $s2 yards for $d.
+ aura      Shot range increased by $s2.
+ 
+ https://www.wowhead.com/forever/spell=1310687
+--- 1310785 Sniper Shot (Rank 2)
++++ 1310785 Sniper Shot (Rank 2)
+@@ -1,22 +1,22 @@
+ 1310785 Sniper Shot (Rank 2)
+ school    physical
+ defense   ranged
+ duration  10 s
+ cast      4 s
+-cooldown  15 s
++cooldown  15 s (category)
+ gcd       1.5 s
+ cost      365 mana
+ range     8-45 yd
+ equip     needs a bow, gun or crossbow
+ charges   3
+ labels    23
+ proc      hears PROC_FLAG_DEAL_RANGED_ATTACK, PROC_FLAG_DEAL_RANGED_ABILITY; no roll, it fires whenever its condition is met
+ 
+ effect 1  normalised weapon damage +450 to the enemy
+           E_NORMALIZED_WEAPON_DMG base=450 sp=1 target=[6,0]
+ effect 2  SPELLMOD_RANGE +10 on family 9 mask 0x61a01
+           E_APPLY_AURA A_ADD_FLAT_MODIFIER base=10 misc=5 family=9 mask=0x61a01 target=[1,0]
+ tooltip   A long-range shot that deals ranged damage plus $s1 and increases the range of your next $n Shots by $s2 yards for $d.
+ aura      Shot range increased by $s2.
+ 
+ https://www.wowhead.com/forever/spell=1310785
+--- 1310786 Sniper Shot (Rank 3)
++++ 1310786 Sniper Shot (Rank 3)
+@@ -1,22 +1,22 @@
+ 1310786 Sniper Shot (Rank 3)
+ school    physical
+ defense   ranged
+ duration  10 s
+ cast      4 s
+-cooldown  15 s
++cooldown  15 s (category)
+ gcd       1.5 s
+ cost      365 mana
+ range     8-45 yd
+ equip     needs a bow, gun or crossbow
+ charges   3
+ labels    23
+ proc      hears PROC_FLAG_DEAL_RANGED_ATTACK, PROC_FLAG_DEAL_RANGED_ABILITY; no roll, it fires whenever its condition is met
+ 
+ effect 1  normalised weapon damage +590 to the enemy
+           E_NORMALIZED_WEAPON_DMG base=590 sp=1 target=[6,0]
+ effect 2  SPELLMOD_RANGE +10 on family 9 mask 0x61a01
+           E_APPLY_AURA A_ADD_FLAT_MODIFIER base=10 misc=5 family=9 mask=0x61a01 target=[1,0]
+ tooltip   A long-range shot that deals ranged damage plus $s1 and increases the range of your next $n Shots by $s2 yards for $d.
+ aura      Shot range increased by $s2.
+ 
+ https://www.wowhead.com/forever/spell=1310786
