@@ -1400,8 +1400,8 @@ range     30 yd
 
 effect 1  -40% movement speed to the enemy
           E_APPLY_AURA A_MOD_DECREASE_SPEED base=-40 mechanic=11 target=[6,0]
-effect 2  39–44 frost damage to the enemy (at level 60, +0.269 spell power)
-          E_SCHOOL_DAMAGE base=33 ppl=0.7 variance=0.12121212 sp=0.269 target=[6,0]
+effect 2  39–44 frost damage to the enemy (at level 60)
+          E_SCHOOL_DAMAGE base=33 ppl=0.7 variance=0.12121212 target=[6,0]
 tooltip   Launches a bolt of frost at the enemy, causing $s2 Frost damage and slowing movement speed by $s1% for $d.
 aura      Movement slowed by $s1%.
 

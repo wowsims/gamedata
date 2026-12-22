@@ -374,6 +374,18 @@ aura      Increases physical damage by $s1%.  Reduces armor and all resistances 
 
 https://www.wowhead.com/forever/spell=12328
 =======
+1337225 Death Wish
+school    physical
+duration  30 s
+labels    25
+
+effect 1  a dummy aura
+          E_APPLY_AURA A_DUMMY base=0 target=[1,0]
+tooltip   When activated, increases your Physical damage done by $s1% and makes you immune to Fear effects, but increases all damage you take by $s3%. Lasts $d.
+aura      Increases physical damage by $12328w1%.  Reduces armor and all resistances by $12328w3%.  Immune to Fear effects.
+
+https://www.wowhead.com/forever/spell=1337225
+=======
 1160 Demoralizing Shout (Rank 1)
 school    physical
 defense   magic
@@ -1278,7 +1290,7 @@ https://www.wowhead.com/forever/spell=1329554
 school    physical
 duration  8 s
 cooldown  15 s
-gcd       1 s
+gcd       1.5 s
 cost      25% of base health
 charges   4
 labels    25
@@ -1291,6 +1303,21 @@ tooltip   Your next $n melee attacks generate ${$1329554s1/10/$1329554s2} additi
 aura      Melee attacks grant ${$1329554s1/10/$1329554s2} additional Rage.
 
 https://www.wowhead.com/forever/spell=1329555
+=======
+1337215 Reckless Swings
+school    physical
+duration  8 s
+charges   4
+labels    25
+proc      hears PROC_FLAG_DEAL_MELEE_SWING, PROC_FLAG_DEAL_MELEE_ABILITY; no roll, it fires whenever its condition is met
+refs      1329554 Reckless Swings
+
+effect 1  casts nothing on its trigger
+          E_APPLY_AURA A_PROC_TRIGGER_SPELL base=0 target=[1,0]
+tooltip   Your next $n melee attacks generate ${$1329554s1/10/$1329554s2} additional Rage. Lasts $d.
+aura      Melee attacks grant ${$1329554s1/10/$1329554s2} additional Rage.
+
+https://www.wowhead.com/forever/spell=1337215
 =======
 1719 Recklessness
 school    physical
