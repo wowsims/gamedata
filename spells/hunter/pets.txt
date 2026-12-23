@@ -585,6 +585,22 @@ effect 19 +0% dodge chance
           E_APPLY_AURA A_MOD_DODGE_PERCENT base=0 target=[1,0]
 effect 20 unrecognised shape
           E_APPLY_AURA A_MOD_AUTOATTACK_DAMAGE base=-17 target=[1,0]
+effect 21 unrecognised shape
+          E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=0 misc=1 target=[1,0]
+effect 22 unrecognised shape
+          E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=0 misc=4 target=[1,0]
+effect 23 unrecognised shape
+          E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=0 misc=2 target=[1,0]
+effect 24 unrecognised shape
+          E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=0 misc=8 target=[1,0]
+effect 25 unrecognised shape
+          E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=0 misc=16 target=[1,0]
+effect 26 unrecognised shape
+          E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=0 misc=64 target=[1,0]
+effect 27 unrecognised shape
+          E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=0 misc=256 target=[1,0]
+effect 28 unrecognised shape
+          E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=0 misc=32 target=[1,0]
 
 https://www.wowhead.com/forever/spell=415429
 =======
@@ -1613,8 +1629,48 @@ effect 20 +0 healing power
           E_APPLY_AURA A_MOD_HEALING_DONE base=0 misc=126 target=[1,0]
 effect 21 unrecognised shape
           E_APPLY_AURA A_MOD_AUTOATTACK_DAMAGE base=-17 target=[1,0]
+effect 22 unrecognised shape
+          E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=0 misc=1 target=[1,0]
+effect 23 unrecognised shape
+          E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=0 misc=4 target=[1,0]
+effect 24 unrecognised shape
+          E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=0 misc=2 target=[1,0]
+effect 25 unrecognised shape
+          E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=0 misc=8 target=[1,0]
+effect 26 unrecognised shape
+          E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=0 misc=16 target=[1,0]
+effect 27 unrecognised shape
+          E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=0 misc=64 target=[1,0]
+effect 28 unrecognised shape
+          E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=0 misc=256 target=[1,0]
+effect 29 unrecognised shape
+          E_APPLY_AURA A_MOD_MELEE_ATTACK_POWER_VERSUS base=0 misc=32 target=[1,0]
 
 https://www.wowhead.com/forever/spell=416189
+=======
+1337545 Warlock Pet Scaling
+school    physical
+attrs     passive
+labels    19
+
+effect 1  unrecognised shape
+          E_APPLY_AURA A_MOD_FLAT_SPELL_DAMAGE_VERSUS base=0 misc=1 target=[1,0]
+effect 2  unrecognised shape
+          E_APPLY_AURA A_MOD_FLAT_SPELL_DAMAGE_VERSUS base=0 misc=4 target=[1,0]
+effect 3  unrecognised shape
+          E_APPLY_AURA A_MOD_FLAT_SPELL_DAMAGE_VERSUS base=0 misc=2 target=[1,0]
+effect 4  unrecognised shape
+          E_APPLY_AURA A_MOD_FLAT_SPELL_DAMAGE_VERSUS base=0 misc=8 target=[1,0]
+effect 5  unrecognised shape
+          E_APPLY_AURA A_MOD_FLAT_SPELL_DAMAGE_VERSUS base=0 misc=16 target=[1,0]
+effect 6  unrecognised shape
+          E_APPLY_AURA A_MOD_FLAT_SPELL_DAMAGE_VERSUS base=0 misc=64 target=[1,0]
+effect 7  unrecognised shape
+          E_APPLY_AURA A_MOD_FLAT_SPELL_DAMAGE_VERSUS base=0 misc=256 target=[1,0]
+effect 8  unrecognised shape
+          E_APPLY_AURA A_MOD_FLAT_SPELL_DAMAGE_VERSUS base=0 misc=32 target=[1,0]
+
+https://www.wowhead.com/forever/spell=1337545
 =======
 1265843 Web (Rank 1)
 school    nature
